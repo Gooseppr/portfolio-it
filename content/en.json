@@ -7,12 +7,13 @@
       "role": "Cloud Support Specialist",
       "company": "Scaleway",
       "location": "France",
-      "context": "Elite Support · Cloud and dedicated hosting",
-      "desc": "Technical support for Scaleway customers using cloud infrastructure and dedicated servers. Incident troubleshooting, customer guidance and coordination with product teams when needed.",
+      "context": "Elite Support · Cloud, dedicated servers and web hosting",
+      "desc": "Technical support for Scaleway customers using cloud infrastructure, dedicated servers and web hosting. Incident troubleshooting, customer guidance and coordination with product teams when needed.",
       "missions": [
         "Diagnose and follow up on incidents involving cloud instances and dedicated servers",
-        "Investigate networking issues: IP, DNS, connectivity and configuration",
-        "Investigate block and object storage incidents and system configurations",
+        "Investigate networking and domain issues: IP, DNS, connectivity and configuration",
+        "Investigate block storage, S3 object storage and system configuration incidents",
+        "Support web hosting: cPanel, FTP access and domain configuration",
         "Analyse logs and metrics to isolate possible causes",
         "Guide customers, document escalations and follow up with technical teams",
         "Document troubleshooting methods and deepen cloud product knowledge"
@@ -21,7 +22,9 @@
         "Cloud",
         "Linux",
         "Networking & DNS",
-        "Storage",
+        "Web hosting",
+        "cPanel / FTP",
+        "Block & S3 object storage",
         "Dedicated servers",
         "Customer support"
       ]
@@ -386,6 +389,14 @@
         "Website in production",
         "Working contact form",
         "Operational domain and email"
+      ],
+      "extraDiagrams": [
+        {
+          "diagramId": "mpa2s-infra",
+          "title": "Application architecture: website and email",
+          "diagramAlt": "Squarespace domain DNS: GitHub Pages for the website, Google Workspace for email. The form submits to Apps Script, which emails the Gmail inbox.",
+          "caption": "Simplified diagram of the delivered website and contact form; not proof of live delivery."
+        }
       ]
     },
     {
@@ -486,7 +497,8 @@
       "missions": [
         "Reading Factur-X PDF or XML invoices in the browser",
         "Structured display of parties, lines, amounts and taxes",
-        "Testing reading scenarios with sample files"
+        "Testing reading scenarios with sample files",
+        "Python validation engine developed and tested separately in a local environment; not published or connected to the public reader."
       ],
       "status": "Public reader · no regulatory validation",
       "proof": [
@@ -495,7 +507,15 @@
         "The separate validation engine remains undistributed"
       ],
       "url": "https://facture.ppr-solution.fr/",
-      "linkLabel": "Try the reader"
+      "linkLabel": "Try the reader",
+      "extraDiagrams": [
+        {
+          "diagramId": "invoice-components",
+          "title": "Architecture: reader and validation engine",
+          "diagramAlt": "Two distinct components: published JavaScript web reader and unpublished local Python validation engine. No network connection between them.",
+          "caption": "Diagram of the two e-invoicing components; the public reader does not run the validation engine."
+        }
+      ]
     },
     {
       "featured": true,
@@ -534,17 +554,21 @@
       "name": "PPR-Culture — Atlas & heritage",
       "desc": "Cultural discovery atlas connecting territory, geography and heritage. The documentation component is a practical application of XML interoperability to museum records.",
       "stack": [
+        "Next.js",
+        "Supabase",
+        "Vercel",
+        "GitHub Actions",
         "XML",
         "LIDO",
         "XSLT",
         "SVG",
-        "Mapping",
-        "Next.js"
+        "Mapping"
       ],
       "missions": [
         "Exploring territories on an interactive globe",
         "Transforming public heritage records into LIDO and checking their structure",
-        "Distinguishing places of creation, conservation and documented movements"
+        "Distinguishing places of creation, conservation and documented movements",
+        "Web deployment from GitHub to Vercel, with a territorial reference database in Supabase/PostgreSQL."
       ],
       "status": "Web prototype · evolving",
       "proof": [
@@ -553,7 +577,15 @@
         "The globe and provenance diagrams remain complementary views"
       ],
       "url": "https://ppr-culture.vercel.app/patrimoine",
-      "linkLabel": "Explore the heritage atlas"
+      "linkLabel": "Explore the heritage atlas",
+      "extraDiagrams": [
+        {
+          "diagramId": "culture-infra",
+          "title": "Architecture: repository to live site",
+          "diagramAlt": "GitHub holds the code and checks. Vercel deploys Next.js from main. The application queries Supabase/PostgreSQL; the browser accesses the Vercel site.",
+          "caption": "Simplified architecture: deployment flow is separate from application data exchanges."
+        }
+      ]
     },
     {
       "featured": true,
@@ -644,6 +676,14 @@
         "Automated PostgreSQL backups to S3",
         "Monitoring with Prometheus / Grafana / Loki",
         "GitLab CI/CD pipeline"
+      ],
+      "extraDiagrams": [
+        {
+          "diagramId": "quickdata-infra",
+          "title": "AWS lab architecture",
+          "diagramAlt": "Terraform and Ansible prepare the AWS lab. Traefik routes to NocoDB, which uses PostgreSQL. Backups to S3; monitoring with Prometheus and Grafana.",
+          "caption": "Simplified training lab architecture, not a production reference architecture."
+        }
       ]
     },
     {
@@ -673,6 +713,14 @@
         "Built-in safety protection",
         "Windows Task Scheduler",
         "78 automated tests"
+      ],
+      "extraDiagrams": [
+        {
+          "diagramId": "apporgappr-flow",
+          "title": "File processing workflow",
+          "diagramAlt": "Files and processing rules enter AppOrgappr. Safeguards apply to local actions and optional FTP/SFTP transfers.",
+          "caption": "Workflow diagram; interface screenshots are shown separately."
+        }
       ]
     },
     {
@@ -702,6 +750,14 @@
         "HTML/PDF outputs",
         "Document API",
         "Business-oriented use"
+      ],
+      "extraDiagrams": [
+        {
+          "diagramId": "s1000d-flow",
+          "title": "XML documentation pipeline",
+          "diagramAlt": "S1000D XML modules go through XSD and BREX/Schematron checks. HTML/PDF outputs and API access are shown separately.",
+          "caption": "Workflow diagram of the documentation prototype."
+        }
       ]
     },
     {
@@ -730,6 +786,14 @@
         "Docker orchestration",
         "Dedicated agent",
         "User documentation"
+      ],
+      "extraDiagrams": [
+        {
+          "diagramId": "devlauncher-flow",
+          "title": "Local orchestration",
+          "diagramAlt": "The dashboard starts commands through a local agent in a Docker environment and monitors execution.",
+          "caption": "Functional diagram of the prototype, complemented by its screenshot."
+        }
       ]
     },
     {
@@ -765,7 +829,7 @@
       "title": "Cloud, networking & systems",
       "context": "Professional experience",
       "kind": "work",
-      "description": "Troubleshoot cloud infrastructure and dedicated server incidents: Linux, IP, DNS, connectivity and storage.",
+      "description": "Troubleshoot cloud infrastructure and dedicated server incidents: Linux, IP, DNS, connectivity, block and S3 object storage.",
       "evidence": "Scaleway · Elite Support"
     },
     {
@@ -787,10 +851,10 @@
     {
       "id": "web",
       "title": "Web & hosting",
-      "context": "Freelance + projects",
-      "kind": "mission",
-      "description": "Build and publish brochure websites, configure domains, DNS, HTTPS, email and contact forms.",
-      "evidence": "MPA2S · PPR-Solution"
+      "context": "Work + freelance + projects",
+      "kind": "work",
+      "description": "Support web hosting (cPanel, FTP, domains/DNS) and build brochure websites: HTTPS, email and contact forms.",
+      "evidence": "Scaleway · MPA2S · PPR-Solution"
     },
     {
       "id": "training",
