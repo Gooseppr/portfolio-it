@@ -1,0 +1,812 @@
+{
+  "XP": [
+    {
+      "type": "salarie",
+      "side": "left",
+      "period": "Oct 2026 — Present",
+      "role": "Cloud Support Specialist",
+      "company": "Scaleway",
+      "location": "France",
+      "context": "Elite Support · Cloud and dedicated hosting",
+      "desc": "Technical support for Scaleway customers using cloud infrastructure and dedicated servers. Incident troubleshooting, customer guidance and coordination with product teams when needed.",
+      "missions": [
+        "Diagnose and follow up on incidents involving cloud instances and dedicated servers",
+        "Investigate networking issues: IP, DNS, connectivity and configuration",
+        "Investigate block and object storage incidents and system configurations",
+        "Analyse logs and metrics to isolate possible causes",
+        "Guide customers, document escalations and follow up with technical teams",
+        "Document troubleshooting methods and deepen cloud product knowledge"
+      ],
+      "tags": [
+        "Cloud",
+        "Linux",
+        "Networking & DNS",
+        "Storage",
+        "Dedicated servers",
+        "Customer support"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "right",
+      "period": "Jun 2023 — Aug 2025",
+      "role": "Application Support Technician",
+      "company": "Delsey Paris",
+      "location": "Survilliers",
+      "context": "International luggage group · France, Spain, Italy, China",
+      "desc": "L1/L2 support for Microsoft Dynamics 365 Business Central for approximately 100 users across four countries (10–30 tickets per day). Liaison between business teams, IT and external partners, with a strong focus on knowledge bases and procedures.",
+      "missions": [
+        "L1/L2 functional and technical support for approximately 100 users (France, Spain, Italy, China)",
+        "Incident analysis, bug reproduction and diagnosis with developers",
+        "Functional tests, acceptance testing and regression testing of changes (batch jobs: orders, stock, tracking)",
+        "Work on application servers and SQL Server databases",
+        "Monitoring FTP/SFTP, EDI and inter-application exchanges",
+        "Master data replication (staging company to operational companies FR/ES/IT/CN) and intercompany transfers with stock adjustments",
+        "Monitoring product PIM/PDM imports (fed by manufacturing in China): tracking issues and improving data reliability",
+        "Integration with the spare-parts management tool (GStock)",
+        "Access management, configuration and application settings",
+        "Plugin debugging and investigation of application behaviour",
+        "PowerShell automation: archiving, reporting from logs and generation of test data",
+        "Coordination between business teams, technical teams and external partners",
+        "Collaboration with retail teams outside Business Central on Cegid POS: stock, sales data feeds and communication between Cegid and ERP",
+        "Helping restructure the support team SharePoint workspaces (procedures, documentation)",
+        "User training and support"
+      ],
+      "tags": [
+        "Business Central",
+        "PowerShell",
+        "SQL Server",
+        "ERP",
+        "Document management",
+        "L1/L2 support"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "left",
+      "period": "Feb 2023 — Jun 2023",
+      "role": "Support & After-Sales Service Manager",
+      "company": "Orosound",
+      "location": "Paris",
+      "context": "French manufacturer of professional audio headsets",
+      "desc": "End-to-end technical support for professional audio headsets and their software (Windows/macOS). Ticketing, bug reproduction and after-sales logistics.",
+      "missions": [
+        "B2B/B2C ticketing and incidents via Freshdesk",
+        "Functional and compatibility testing (Teams, Zoom, softphones)",
+        "Log analysis and hardware vs software diagnosis",
+        "After-sales service and product return logistics management",
+        "Rebuilding support documentation in Notion (bringing procedures, issue tracking and Kanban in-house)"
+      ],
+      "tags": [
+        "Freshdesk",
+        "Functional testing",
+        "After-sales service",
+        "Notion",
+        "Windows/macOS"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "right",
+      "period": "Oct 2022 — Feb 2023",
+      "role": "Software Support Technician",
+      "company": "CPI Software",
+      "location": "Croissy-sur-Seine",
+      "context": "Financial software publisher and banking solutions provider",
+      "desc": "L1 support for the Cubicus treasury management solution. Log analysis, SQL queries and securing banking exchanges.",
+      "missions": [
+        "Remote customer support and incident resolution",
+        "Diagnosis through log analysis and SQL queries",
+        "Configuration of payment and treasury modules",
+        "Managing certificates and security keys for banking exchanges (EBICS, SWIFT)",
+        "Customer training and documentation writing"
+      ],
+      "tags": [
+        "SQL",
+        "Log analysis",
+        "Finance",
+        "Cubicus",
+        "EBICS/SWIFT"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "left",
+      "period": "Sep 2020 — Sep 2022",
+      "role": "Technical Writer",
+      "company": "SNCF Voyageurs",
+      "location": "Saint-Denis",
+      "context": "National rail operator · Technicentre du Landy · Work-study placement",
+      "desc": "Authoring S1000D XML maintenance modules, designing user guides and automating tasks with VBA.",
+      "missions": [
+        "Authoring S1000D XML maintenance modules",
+        "Designing user guides and training materials",
+        "Preparing control documents (NPAI, DA, BASL)",
+        "VBA automation: bulk updates of version numbers in XML modules delivered by an external supplier",
+        "Structuring documentation in accordance with the BASL reference framework"
+      ],
+      "tags": [
+        "XML/S1000D",
+        "VBA",
+        "MadCap Flare",
+        "Documentation",
+        "Rail"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "right",
+      "period": "Nov 2019 — Aug 2020",
+      "role": "Parts Catalogue Specialist",
+      "company": "Studia",
+      "location": "Île-de-France",
+      "context": "Technical engineering consultancy",
+      "desc": "Analysis of mechanical and electrical drawings, drafting illustrations and creating spare-parts catalogues.",
+      "missions": [
+        "Analysis of mechanical and electrical drawings",
+        "Analysis of associated 3D models",
+        "Creating and updating spare-parts catalogues",
+        "Integrating and managing references in databases"
+      ],
+      "tags": [
+        "CATIA",
+        "SolidWorks",
+        "Technical documentation",
+        "Parts cataloguing"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "left",
+      "period": "Feb 2019 — Oct 2019",
+      "role": "Aircraft Maintenance Consultant",
+      "company": "Takoma / Dassault Aviation",
+      "location": "Île-de-France",
+      "context": "FCA consultant for Dassault Aviation",
+      "desc": "Reviewing invoice coverage against warranty contracts for Dassault Aviation.",
+      "missions": [
+        "Reviewing invoice coverage under warranty contracts",
+        "Reporting and tracking warranty cases"
+      ],
+      "tags": [
+        "Aviation",
+        "Dassault",
+        "Warranty",
+        "Analysis"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "right",
+      "period": "Jun 2018 — Dec 2018",
+      "role": "Production Team Leader",
+      "company": "Sitour",
+      "location": "Île-de-France",
+      "context": "Production & logistics",
+      "desc": "Production planning and management of a materials-handling team.",
+      "missions": [
+        "Scheduling manufacturing orders",
+        "Managing a team of 8 to 10 materials handlers",
+        "Managing raw material stocks"
+      ],
+      "tags": [
+        "Management",
+        "Production",
+        "Planning"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "left",
+      "period": "Sep 2017 — Mar 2018",
+      "role": "Inventory Management Assistant",
+      "company": "Torregiani",
+      "location": "Île-de-France",
+      "context": "Inventory & material flows",
+      "desc": "Inventory management using Cegid, monitoring inbound and outbound flows and stocktaking.",
+      "missions": [
+        "Managing inventory using Cegid",
+        "Monitoring inbound and outbound flows",
+        "Store stocktaking"
+      ],
+      "tags": [
+        "Cegid",
+        "Inventory management",
+        "Stocktaking"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "right",
+      "period": "Oct 2016 — Sep 2017",
+      "role": "Assistant Operations Manager",
+      "company": "Derichebourg Multiservices",
+      "location": "Île-de-France",
+      "context": "Multiservices & collection",
+      "desc": "Collection route planning and management of a team of drivers.",
+      "missions": [
+        "Planning collection routes",
+        "Tracking routes and waste collected",
+        "Managing a team of drivers"
+      ],
+      "tags": [
+        "Management",
+        "Planning",
+        "Operations"
+      ]
+    }
+  ],
+  "FORMATIONS": [
+    {
+      "featured": true,
+      "year": "Oct 2025 — Jun 2026",
+      "title": "DevOps Systems Administrator",
+      "school": "La Capsule · Paris · RNCP level 6 qualification",
+      "desc": "Intensive hands-on training covering Linux environments, containerisation, orchestration, CI/CD, monitoring and infrastructure security.",
+      "missions": [
+        "Linux system administration",
+        "Containerisation with Docker and Docker Compose",
+        "Kubernetes orchestration",
+        "CI/CD pipelines with GitHub Actions and GitLab",
+        "Infrastructure as Code with Ansible and Terraform",
+        "Monitoring with Prometheus, Loki and Grafana",
+        "Security with BunkerWeb and CrowdSec",
+        "Reverse proxies Nginx and Traefik"
+      ],
+      "skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Ansible",
+        "Terraform",
+        "Vagrant",
+        "AWS",
+        "Prometheus",
+        "Loki",
+        "Grafana",
+        "Nginx",
+        "Traefik",
+        "GitHub Actions",
+        "BunkerWeb",
+        "CrowdSec",
+        "DevContainers",
+        "Shell scripting"
+      ]
+    },
+    {
+      "featured": true,
+      "year": "Oct 2024 — Jan 2025",
+      "title": "Data Analyst",
+      "school": "DataBird",
+      "desc": "Data training focused on modelling, storage and database administration, from advanced SQL to visualisation.",
+      "missions": [
+        "Advanced SQL and query optimisation",
+        "Data modelling (Merise, logical and physical data models)",
+        "PostgreSQL administration",
+        "Python for data (Pandas, NumPy)",
+        "Visualisation with Power BI",
+        "Introduction to Dataverse",
+        "Exploratory analysis and dashboards"
+      ],
+      "skills": [
+        "Advanced SQL",
+        "PostgreSQL",
+        "Data modelling",
+        "Pandas",
+        "Python for data",
+        "Power BI",
+        "Dataverse",
+        "Visualisation"
+      ]
+    },
+    {
+      "featured": false,
+      "year": "2020 — 2021",
+      "title": "Professional Bachelor’s Degree in Communication & Technical Writing",
+      "school": "Université de Paris · SNCF work-study placement",
+      "desc": "Professional bachelor’s degree focused on structured technical writing, specialised tools and industrial documentation standards.",
+      "missions": [
+        "Writing and structuring technical documents",
+        "S1000D standard for maintenance documentation",
+        "MadCap Flare and Adobe FrameMaker tools",
+        "XPath for XML manipulation",
+        "Final-year project during SNCF work-study placement"
+      ],
+      "skills": [
+        "XML/S1000D",
+        "MadCap Flare",
+        "FrameMaker",
+        "Technical writing",
+        "XPath",
+        "Document structuring"
+      ]
+    },
+    {
+      "featured": false,
+      "year": "2014 — 2016",
+      "title": "BTS (Higher Technical Diploma) in Engineering Technical Assistance",
+      "school": "Lycée Jacquard · Paris",
+      "desc": "Technical diploma focused on industry and engineering design, with foundations in 3D modelling, project management and technical analysis.",
+      "missions": [
+        "3D modelling with SolidWorks and CATIA",
+        "Technical and systems analysis",
+        "Project management and industrial documentation"
+      ],
+      "skills": [
+        "SolidWorks",
+        "CATIA",
+        "Technical analysis",
+        "Project management"
+      ]
+    },
+    {
+      "featured": false,
+      "year": "2011 — 2013",
+      "title": "STI2D Technological Baccalaureate — Digital Information Systems",
+      "school": "Lycée Le Corbusier · Aubervilliers",
+      "desc": "Technological baccalaureate focused on digital systems, electronics and sustainable development.",
+      "missions": [
+        "Digital systems",
+        "Applied electronics",
+        "Sustainable development and eco-design"
+      ],
+      "skills": [
+        "Digital systems",
+        "Electronics",
+        "Sustainable development"
+      ]
+    }
+  ],
+  "PROJETS_FREELANCE": [
+    {
+      "wide": true,
+      "badge": "freelance",
+      "category": "Freelance assignment",
+      "icon": "🌐",
+      "type": "Freelance · Client brochure website",
+      "name": "MPA2S — Brochure website",
+      "desc": "Brochure website for an automatic-door installation company. Challenge: contact forms do not work natively on static sites. Bespoke solution using a Google Apps Script web app.",
+      "stack": [
+        "GitHub Pages",
+        "Google Apps Script",
+        "Google Workspace",
+        "Squarespace",
+        "DNS"
+      ],
+      "missions": [
+        "Static brochure website hosted on GitHub Pages (source versioned on GitHub), with a custom domain",
+        "Handling the static-site limitation via a Google Apps Script web app",
+        "Processing form submissions and sending them to the contact mailbox",
+        "Google Workspace: creation of the contact email alias",
+        "DNS configuration on Squarespace: client domain points to GitHub Pages for the website and Google Workspace for email (MX, SPF, DKIM)"
+      ],
+      "status": "Delivered · live",
+      "proof": [
+        "Website in production",
+        "Working contact form",
+        "Operational domain and email"
+      ]
+    },
+    {
+      "wide": true,
+      "badge": "freelance",
+      "category": "Freelance assignment",
+      "icon": "🎧",
+      "type": "Freelance · Customer support & AI assistance",
+      "name": "Orosound — After-sales support & AI assistance",
+      "desc": "After-sales support for professional audio headsets. I combine customer support, product documentation and AI assistance to help handle routine requests. Complex cases remain handled by people.",
+      "stack": [
+        "Freshdesk",
+        "Knowledge base",
+        "AI assistance"
+      ],
+      "missions": [
+        "Daily B2B/B2C after-sales support",
+        "Structure and maintain product knowledge and troubleshooting decision trees",
+        "Assist with drafting responses based on product documentation",
+        "Adapt responses to the customer context and service tone",
+        "Follow up on requests and after-sales operations"
+      ],
+      "status": "Ongoing freelance assignment",
+      "proof": [
+        "Customer support and after-sales follow-up",
+        "Structured product documentation",
+        "Human handling of complex cases"
+      ]
+    },
+    {
+      "wide": false,
+      "badge": "freelance",
+      "category": "Freelance assignment",
+      "icon": "📘",
+      "type": "Freelance · Training",
+      "name": "FrameMaker training",
+      "desc": "Adobe FrameMaker training for structured technical documentation. Teaching a demanding tool used in industrial environments.",
+      "stack": [
+        "Adobe FrameMaker",
+        "Technical documentation"
+      ],
+      "missions": [
+        "Delivering training sessions",
+        "Getting familiar with the interface",
+        "Document templates and styles",
+        "Publishing workflows"
+      ],
+      "status": "Assignments completed",
+      "proof": [
+        "Sessions delivered to professionals",
+        "Structured teaching materials"
+      ]
+    },
+    {
+      "wide": false,
+      "badge": "freelance",
+      "category": "Freelance assignment",
+      "icon": "📐",
+      "type": "Freelance · Technical training",
+      "name": "S1000D training",
+      "desc": "Training in S1000D, the documentation standard used in aviation, defence and heavy industry. Knowledge gained through a work-study placement at SNCF and passed on in training through practical exercises.",
+      "stack": [
+        "S1000D",
+        "XML",
+        "MadCap Flare",
+        "XPath"
+      ],
+      "missions": [
+        "The S1000D standard and its context (aviation / defence / railway)",
+        "Structure of Data Modules and Publications",
+        "S1000D-compliant XML markup",
+        "Practical exercises using maintenance documents"
+      ],
+      "status": "Assignments completed",
+      "proof": [
+        "Training sessions delivered",
+        "Exercises on Data Modules and maintenance documents"
+      ]
+    }
+  ],
+  "PROJETS_PERSO": [
+    {
+      "featured": true,
+      "wide": true,
+      "icon": "📄",
+      "category": "Personal project",
+      "type": "Interoperability · E-invoicing",
+      "name": "Electronic invoice reader",
+      "desc": "A free tool that makes the data in a Factur-X, UBL or CII invoice readable. The core work: understanding formats, structuring information and testing reading scenarios.",
+      "stack": [
+        "XML",
+        "Factur-X",
+        "UBL",
+        "CII",
+        "JavaScript",
+        "QA"
+      ],
+      "missions": [
+        "Reading Factur-X PDF or XML invoices in the browser",
+        "Structured display of parties, lines, amounts and taxes",
+        "Testing reading scenarios with sample files"
+      ],
+      "status": "Public reader · no regulatory validation",
+      "proof": [
+        "Local browser processing: no document upload",
+        "Test suites and acceptance testing using fictional invoices",
+        "The separate validation engine remains undistributed"
+      ],
+      "url": "https://facture.ppr-solution.fr/",
+      "linkLabel": "Try the reader"
+    },
+    {
+      "featured": true,
+      "wide": false,
+      "icon": "🧩",
+      "category": "Personal project",
+      "type": "XML · Data integration",
+      "name": "PPR-XML — Integration workbench",
+      "desc": "Local workbench for checking, transforming and extracting XML data. It explores real needs in ERP integration, documentation and improving the reliability of data exchanges.",
+      "stack": [
+        "XML",
+        "XSD",
+        "XPath",
+        "XSLT",
+        "Python",
+        "CSV/XLSX"
+      ],
+      "missions": [
+        "Structural validation, mapping and transformations",
+        "Extraction and issue reports before import",
+        "Traceability of runs and deliverables, local processing"
+      ],
+      "status": "Local workbench · tested demonstrations",
+      "proof": [
+        "Demonstration on ten fictional rows: five usable candidates and five issues set aside",
+        "Price import into an Odoo test database: one update and four creations; repeated run without duplicates",
+        "No client deployment or certification claimed"
+      ]
+    },
+    {
+      "featured": true,
+      "wide": false,
+      "icon": "🌍",
+      "category": "Personal project",
+      "type": "Cultural data · Heritage",
+      "name": "PPR-Culture — Atlas & heritage",
+      "desc": "Cultural discovery atlas connecting territory, geography and heritage. The documentation component is a practical application of XML interoperability to museum records.",
+      "stack": [
+        "XML",
+        "LIDO",
+        "XSLT",
+        "SVG",
+        "Mapping",
+        "Next.js"
+      ],
+      "missions": [
+        "Exploring territories on an interactive globe",
+        "Transforming public heritage records into LIDO and checking their structure",
+        "Distinguishing places of creation, conservation and documented movements"
+      ],
+      "status": "Web prototype · evolving",
+      "proof": [
+        "Pilot on a sample of public records that were checked or quarantined",
+        "SVG visualisations of provenance and place roles, without inventing coordinates",
+        "The globe and provenance diagrams remain complementary views"
+      ],
+      "url": "https://ppr-culture.vercel.app/patrimoine",
+      "linkLabel": "Explore the heritage atlas"
+    },
+    {
+      "featured": true,
+      "wide": false,
+      "icon": "🛠️",
+      "category": "Personal project",
+      "type": "Web · Infrastructure & teaching",
+      "name": "PPR-Solution — Technical assistance",
+      "desc": "Website and educational content about hosting, domains, DNS, HTTPS and simple web solutions. Showing both how to solve a problem and how to understand it.",
+      "stack": [
+        "GitHub Pages",
+        "DNS",
+        "HTTPS",
+        "Apps Script",
+        "SVG"
+      ],
+      "missions": [
+        "Creating and maintaining a static technical-assistance website",
+        "Documenting hosting problems and their solutions",
+        "Explaining architectures and alternatives through reusable diagrams"
+      ],
+      "status": "Public website · evolving services and content",
+      "proof": [
+        "Published technical articles",
+        "Static-site form and automated delivery",
+        "Focus on simplicity, reliability and operating cost"
+      ],
+      "url": "https://ppr-solution.fr/",
+      "linkLabel": "Explore the website"
+    },
+    {
+      "featured": true,
+      "wide": false,
+      "icon": "📚",
+      "category": "Learning tool",
+      "type": "Training · Documentation",
+      "name": "Coursite — Training materials",
+      "desc": "Library of structured technical content designed for learning, practising and teaching. It builds on my training assignments and my interest in educational diagrams and animations.",
+      "stack": [
+        "Jekyll",
+        "Markdown",
+        "Python",
+        "GitHub Pages"
+      ],
+      "missions": [
+        "Structuring progressive learning paths and modules",
+        "Organising course materials and reusable examples",
+        "Exploring visual teaching: SVG diagrams and animation to support explanations"
+      ],
+      "status": "Educational website · ongoing evolution",
+      "proof": [
+        "Structured learning paths and training materials",
+        "Static publishing and modular organisation",
+        "Advanced animation and diagrams are an area for further development"
+      ],
+      "url": "https://github.com/Gooseppr/GevOps_LC",
+      "linkLabel": "View the public repository"
+    },
+    {
+      "wide": true,
+      "icon": "☁️",
+      "category": "Training project",
+      "type": "Cloud · DevOps",
+      "name": "QuickData / NocoDB on AWS",
+      "desc": "Automated infrastructure for a data- and automation-oriented cloud environment, covering provisioning, containers, routing, databases and observability. A training lab, distinct from professional DevOps experience.",
+      "stack": [
+        "AWS",
+        "Terraform",
+        "Ansible",
+        "Docker Swarm",
+        "Traefik",
+        "PostgreSQL",
+        "S3",
+        "Prometheus",
+        "Grafana"
+      ],
+      "missions": [
+        "Automated provisioning on AWS",
+        "Containerised deployment and routing",
+        "PostgreSQL database and S3 backups",
+        "Observability with Prometheus/Grafana"
+      ],
+      "status": "Infrastructure deployed and verified on AWS",
+      "proof": [
+        "AWS resources provisioned with Terraform",
+        "Machine configuration through Ansible roles",
+        "NocoDB/PostgreSQL orchestration with Docker Swarm",
+        "Automated PostgreSQL backups to S3",
+        "Monitoring with Prometheus / Grafana / Loki",
+        "GitLab CI/CD pipeline"
+      ]
+    },
+    {
+      "wide": true,
+      "icon": "🗂️",
+      "category": "Personal project",
+      "type": "Desktop App · QA",
+      "name": "AppOrgappr",
+      "desc": "PySide6 desktop application for file management, with automated sorting, moving, deletion and archiving; FTP/SFTP transfers are integrated as a move option.",
+      "stack": [
+        "Python",
+        "PySide6",
+        "FastAPI",
+        "FTP/SFTP",
+        "PyTest",
+        "Windows"
+      ],
+      "missions": [
+        "Local file management: sorting, moving, deletion and archiving",
+        "Configurable processing rules based on folders and file types",
+        "Optional FTP/SFTP transfers as part of file moves",
+        "Protection against deletion and overwriting"
+      ],
+      "status": "Usable version",
+      "proof": [
+        "Built-in sorting and archiving rules",
+        "Built-in safety protection",
+        "Windows Task Scheduler",
+        "78 automated tests"
+      ]
+    },
+    {
+      "wide": false,
+      "icon": "📄",
+      "category": "Personal project",
+      "type": "Technical documentation",
+      "name": "S1000D / XML pipeline",
+      "desc": "Document production pipeline based on XML/S1000D standards, with XSD validation, BREX/Schematron rules, HTML/PDF generation and a consultation API.",
+      "stack": [
+        "XML",
+        "XSD",
+        "Schematron",
+        "FastAPI",
+        "Python",
+        "HTML/PDF"
+      ],
+      "missions": [
+        "XML structure validation",
+        "Document compliance rules",
+        "Document generation",
+        "Consultation API and document statuses"
+      ],
+      "status": "Working prototype",
+      "proof": [
+        "XSD validation and BREX rules",
+        "HTML/PDF outputs",
+        "Document API",
+        "Business-oriented use"
+      ]
+    },
+    {
+      "wide": false,
+      "icon": "🧰",
+      "category": "Personal project",
+      "type": "DevOps Tooling",
+      "name": "devlauncher",
+      "desc": "Local control panel for launching and monitoring development commands using a local agent, Docker and a reproducible environment.",
+      "stack": [
+        "Docker",
+        "Docker Compose",
+        "Python",
+        "Flask",
+        "SQLite"
+      ],
+      "missions": [
+        "Multi-service orchestration",
+        "Local monitoring agent",
+        "Project and pipeline management",
+        "Tool import/export"
+      ],
+      "status": "Working prototype",
+      "proof": [
+        "Clear local architecture",
+        "Docker orchestration",
+        "Dedicated agent",
+        "User documentation"
+      ]
+    },
+    {
+      "wide": false,
+      "icon": "🎵",
+      "category": "Prototype",
+      "type": "Web prototype",
+      "name": "Music App",
+      "desc": "Web prototype around the music experience (interface, authentication, third-party service integration). Development stopped because operating costs became too high.",
+      "stack": [
+        "Node.js",
+        "Express",
+        "React",
+        "MySQL"
+      ],
+      "missions": [
+        "Music web interface",
+        "Authentication and sessions",
+        "Third-party API integration",
+        "Content visualisation"
+      ],
+      "status": "Stopped · too costly",
+      "proof": [
+        "Working web application",
+        "Organised routes and back end",
+        "Iterated versions"
+      ]
+    }
+  ],
+  "SKILL_DATA": [
+    {
+      "id": "cloud",
+      "title": "Cloud, networking & systems",
+      "context": "Professional experience",
+      "kind": "work",
+      "description": "Troubleshoot cloud infrastructure and dedicated server incidents: Linux, IP, DNS, connectivity and storage.",
+      "evidence": "Scaleway · Elite Support"
+    },
+    {
+      "id": "erp",
+      "title": "Business applications & ERP",
+      "context": "Professional experience",
+      "kind": "work",
+      "description": "Support users, investigate issues, monitor EDI/FTP flows and carry out functional testing.",
+      "evidence": "Delsey · Business Central, SQL Server"
+    },
+    {
+      "id": "xml",
+      "title": "XML & structured data",
+      "context": "Experience + projects",
+      "kind": "work",
+      "description": "Structure documents, understand schemas, transform and check XML data. Developing skills in electronic invoicing.",
+      "evidence": "SNCF · S1000D · PPR-XML"
+    },
+    {
+      "id": "web",
+      "title": "Web & hosting",
+      "context": "Freelance + projects",
+      "kind": "mission",
+      "description": "Build and publish brochure websites, configure domains, DNS, HTTPS, email and contact forms.",
+      "evidence": "MPA2S · PPR-Solution"
+    },
+    {
+      "id": "training",
+      "title": "Training & documentation",
+      "context": "Freelance + experience",
+      "kind": "mission",
+      "description": "Explain tools, structure learning materials, deliver technical training and share troubleshooting methods.",
+      "evidence": "FrameMaker · S1000D · Coursite"
+    },
+    {
+      "id": "learning",
+      "title": "Areas I am developing",
+      "context": "Training + personal practice",
+      "kind": "learning",
+      "description": "Automation and scripting (Python, PowerShell), DevOps (Docker, Terraform), ERP integration and SVG animation.",
+      "evidence": "Labs · personal projects"
+    }
+  ]
+}

@@ -1,0 +1,1585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Grégoire Elmacin — Cloud Support, ERP & XML Integration</title>
+<meta name="description" content="Cloud and application support, ERP, XML integration, troubleshooting, technical training and documented projects."/>
+<meta name="author" content="Grégoire Elmacin"/>
+<meta name="theme-color" content="#F5F0E8"/>
+<link rel="canonical" href="https://gooseppr.github.io/portfolio-it/index.en.html"/>
+<link rel="alternate" hreflang="fr" href="https://gooseppr.github.io/portfolio-it/"/>
+<link rel="alternate" hreflang="en" href="https://gooseppr.github.io/portfolio-it/index.en.html"/>
+<link rel="alternate" hreflang="x-default" href="https://gooseppr.github.io/portfolio-it/"/>
+<!-- Open Graph / réseaux sociaux -->
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Grégoire Elmacin — Cloud Support, ERP & XML Integration"/>
+<meta property="og:description" content="Cloud and application support, ERP, XML integration, troubleshooting, technical training and documented projects."/>
+<meta property="og:locale" content="en_GB"/>
+<meta name="twitter:card" content="summary"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥭</text></svg>"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --cream:#F5F0E8;--ink:#1A1A18;--gold:#C8A96E;--jade:#2D6A4F;
+  --rust:#C1440E;--muted:#8A8578;--border:rgba(26,26,24,.1);
+  --card-bg:rgba(255,255,255,.55);
+  --serif:'DM Serif Display',Georgia,serif;
+  --mono:'DM Mono',monospace;--sans:'DM Sans',sans-serif;
+  --gap:clamp(1.5rem,5vw,3.5rem);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font-family:var(--sans);cursor:pointer}
+
+body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  background-size:200px;opacity:.35}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1rem var(--gap);background:rgba(245,240,232,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.nav-logo{font-family:var(--mono);font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;display:flex;align-items:center;gap:.5rem}
+.nav-logo .acc{color:var(--gold)}
+.nav-anchors{display:flex;gap:1.6rem;list-style:none}
+.nav-anchors a{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);position:relative;transition:color .2s}
+.nav-anchors a::after{content:'';position:absolute;bottom:-3px;left:0;right:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav-anchors a:hover,.nav-anchors a.active{color:var(--ink)}
+.nav-anchors a:hover::after,.nav-anchors a.active::after{transform:scaleX(1)}
+.nav-burger{display:none;flex-direction:column;gap:4px;background:none;border:1px solid var(--border);border-radius:4px;padding:.5rem .55rem;cursor:pointer}
+.nav-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .2s}
+.nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+/* Focus clavier visible (accessibilité) */
+.tl-row:focus-visible,.edu-card:focus-visible,.proj-card:focus-visible,.nav-burger:focus-visible,.nav-anchors a:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+
+.wrapper{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 var(--gap)}
+
+/* HERO */
+#hero{min-height:100svh;padding-top:5rem;display:flex;align-items:center}
+.hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;width:100%}
+.hero-text{animation:fadeUp .75s ease both}
+.hero-eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem}
+.hero-name{font-family:var(--serif);font-size:clamp(2.8rem,5.5vw,5rem);line-height:1.05;margin-bottom:1.25rem}
+.hero-name em{font-style:italic;color:var(--jade)}
+.hero-role{font-size:1rem;color:var(--muted);max-width:44ch;margin-bottom:1.5rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:2rem}
+.tag{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .65rem;border:1px solid var(--border);border-radius:2px;color:var(--muted);background:rgba(255,255,255,.35)}
+.tag.hi{border-color:var(--gold);color:var(--gold);background:rgba(200,169,110,.07)}
+.tag.gr{border-color:var(--jade);color:var(--jade);background:rgba(45,106,79,.06)}
+/* Méta (langues / localisation) : catégories distinctes des compétences */
+.tag-break{flex-basis:100%;height:0;margin-top:.35rem}
+.tag.lang{border-color:var(--ink);color:var(--ink);background:rgba(26,26,24,.05);font-weight:500}
+.tag.loc{border-style:dashed;border-color:var(--border);background:none;color:var(--muted);text-transform:none;letter-spacing:.05em}
+.hero-cta{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:var(--cream);padding:.8rem 1.7rem;border-radius:2px;transition:background .2s,transform .15s;border:none}
+.hero-cta:hover{background:var(--jade);transform:translateY(-2px)}
+.code-card{width:100%;max-width:360px;background:var(--ink);color:var(--cream);border-radius:4px;padding:1.6rem 1.8rem;font-family:var(--mono);font-size:.75rem;line-height:1.85;animation:fadeUp .75s .18s ease both}
+.code-card .ln{color:#3a3a3a;user-select:none;margin-right:.9rem}
+.code-card .kw{color:var(--gold)}.code-card .str{color:#A8D8A8}.code-card .cm{color:#4a4a5a;font-style:italic}
+
+/* IDENTITÉ & PREUVES */
+.hero-current{display:flex;align-items:center;gap:.45rem;color:var(--jade);font-size:.83rem;font-weight:500;margin-bottom:.75rem}
+.current-dot{width:7px;height:7px;background:var(--jade);border-radius:50%;flex:none}
+.hero-role{color:#59564e;max-width:52ch}
+.profile-card{border:1px solid rgba(45,106,79,.24);background:var(--card-bg);padding:clamp(1.3rem,3vw,2rem);border-radius:5px;animation:fadeUp .75s .18s ease both}
+.profile-kicker,.profile-caption{font-family:var(--mono);font-size:.67rem;letter-spacing:.07em;color:#59564e}
+.profile-card h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.65rem,3vw,2.4rem);line-height:1.04;margin:.7rem 0 1.4rem}
+.profile-card h2 em{color:var(--jade)}
+.profile-axis{display:grid;grid-template-columns:30px 1fr;gap:.65rem;align-items:start;border-top:1px solid var(--border);padding:.75rem 0}
+.axis-num{font-family:var(--mono);font-size:.69rem;color:var(--jade)}
+.profile-axis h3{font-size:.88rem;font-weight:500;line-height:1.3}
+.profile-axis p{font-size:.82rem;color:#59564e;margin-top:.18rem}
+.profile-caption{margin-top:.7rem}
+.project-intro{max-width:72ch;margin:-1.3rem 0 2rem;color:#59564e;font-size:.92rem}
+.project-link{display:inline-flex;align-items:center;gap:.35rem;border-bottom:1px solid var(--jade);color:var(--jade);font-weight:500;font-size:.86rem;padding:.3rem 0;margin-top:1rem}
+.project-link:focus-visible{outline:2px solid var(--jade);outline-offset:3px}
+/* SECTIONS */
+section{padding:5.5rem 0}
+.s-label{font-family:var(--mono);font-size:.67rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem}
+.s-title{font-family:var(--serif);font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.1;margin-bottom:2.5rem}
+.s-title em{font-style:italic;color:var(--jade)}
+hr.sdiv{border:none;height:1px;margin-bottom:2.5rem;background:linear-gradient(to right,var(--gold),transparent)}
+
+/* TABS */
+.tabs-bar{display:flex;gap:0;border-bottom:1px solid var(--border);margin-bottom:2.5rem}
+.tab-btn{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;background:none;border:none;border-bottom:2px solid transparent;padding:.65rem 1.4rem;color:var(--muted);transition:color .2s,border-color .2s;margin-bottom:-1px}
+.tab-btn:hover{color:var(--ink)}
+.tab-btn.active{color:var(--ink);border-bottom-color:var(--gold)}
+.tab-pane{display:none}.tab-pane.active{display:block}
+
+/* TIMELINE */
+.tl-wrap{position:relative}
+.tl-spine{position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,var(--gold) 70%,transparent);transform:translateX(-50%)}
+.tl-row{display:grid;grid-template-columns:1fr 44px 1fr;cursor:pointer}
+.tl-row:hover .tl-dot{background:var(--gold);transform:scale(1.35)}
+.tl-col-l{padding:0 2rem 2.5rem 0;text-align:right;padding-top:.25rem}
+.tl-col-r{padding:0 0 2.5rem 2rem;padding-top:.25rem}
+.tl-mid{display:flex;flex-direction:column;align-items:center;z-index:2;position:relative}
+.tl-dot{width:13px;height:13px;border-radius:50%;background:var(--cream);border:2px solid var(--gold);flex-shrink:0;margin-top:.28rem;transition:background .2s,transform .2s}
+.tl-seg{flex:1;width:1px;background:var(--border);margin-top:3px}
+.tl-period{font-family:var(--mono);font-size:.65rem;letter-spacing:.12em;color:var(--gold);margin-bottom:.2rem}
+.tl-role{font-family:var(--serif);font-size:1.1rem;line-height:1.2;margin-bottom:.12rem}
+.tl-co{font-size:.82rem;color:var(--muted);margin-bottom:.45rem}
+.tl-badge{display:inline-block;font-family:var(--mono);font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;padding:.14rem .48rem;border-radius:2px;margin-bottom:.45rem}
+.tl-badge.salarie{background:rgba(45,106,79,.1);border:1px solid rgba(45,106,79,.3);color:var(--jade)}
+.tl-badge.freelance{background:rgba(200,169,110,.1);border:1px solid rgba(200,169,110,.3);color:var(--gold)}
+.tl-chips{display:flex;flex-wrap:wrap;gap:.28rem;justify-content:flex-end}
+.tl-col-r .tl-chips{justify-content:flex-start}
+.chip{font-family:var(--mono);font-size:.57rem;letter-spacing:.07em;text-transform:uppercase;padding:.14rem .44rem;border:1px solid var(--border);border-radius:2px;color:var(--muted)}
+.tl-more{display:flex;justify-content:center;margin:0 0 1rem;position:relative;z-index:2}
+.tl-more-btn{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;background:none;border:1px solid var(--border);border-radius:2px;color:var(--muted);padding:.5rem 1.2rem;transition:color .2s,border-color .2s;display:flex;align-items:center;gap:.5rem}
+.tl-more-btn:hover{color:var(--gold);border-color:var(--gold)}
+.tl-row.collapsed{display:none}.tl-row.collapsed.shown{display:grid}
+.freelance-note{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;color:var(--muted);border:1px dashed rgba(200,169,110,.3);border-radius:3px;padding:.8rem 1.2rem;margin-bottom:2rem;background:rgba(200,169,110,.03)}
+.freelance-note span{color:var(--gold)}
+.tl-hint{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--muted);text-align:center;margin-bottom:1.2rem;opacity:.6}
+
+/* FORMATIONS */
+.edu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.1rem;margin-bottom:2.5rem}
+.edu-card{border:1px solid var(--border);border-radius:4px;padding:1.4rem;background:var(--card-bg);cursor:pointer;transition:border-color .2s,transform .2s}
+.edu-card:hover{border-color:var(--jade);transform:translateY(-2px)}
+.edu-card.featured{border-color:rgba(200,169,110,.35);background:rgba(200,169,110,.05)}
+.edu-card:hover.featured{border-color:var(--gold)}
+.edu-year{font-family:var(--mono);font-size:.63rem;letter-spacing:.15em;color:var(--jade);margin-bottom:.35rem}
+.edu-card.featured .edu-year{color:var(--gold)}
+.edu-title{font-family:var(--serif);font-size:1.05rem;margin-bottom:.2rem}
+.edu-school{font-size:.82rem;color:var(--muted);margin-bottom:.7rem}
+.edu-skills{display:flex;flex-wrap:wrap;gap:.28rem}
+.edu-pill{font-family:var(--mono);font-size:.57rem;letter-spacing:.07em;text-transform:uppercase;padding:.14rem .44rem;border:1px solid var(--border);border-radius:2px;color:var(--muted)}
+.edu-card.featured .edu-pill{border-color:rgba(200,169,110,.3);color:var(--gold)}
+.edu-more-hint{font-family:var(--mono);font-size:.6rem;color:var(--muted);margin-top:.6rem;opacity:.6;letter-spacing:.08em}
+
+/* PROJETS */
+.proj-sub-label{font-family:var(--mono);font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:1.1rem;padding-bottom:.5rem;border-bottom:1px solid var(--border)}
+.proj-sub-label span{color:var(--gold)}
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-bottom:2.5rem}
+.proj-card{border:1px solid var(--border);border-radius:4px;padding:1.4rem;background:var(--card-bg);display:flex;flex-direction:column;gap:.75rem;cursor:pointer;transition:border-color .25s,transform .2s}
+.proj-card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.proj-card.wide{grid-column:span 2}
+.proj-card.freelance-card{border-color:rgba(200,169,110,.28);background:rgba(200,169,110,.04)}
+.proj-card.freelance-card:hover{border-color:var(--gold)}
+.proj-card.freelance-card .proj-type{color:var(--gold)}
+.proj-card.pro{border-color:rgba(45,106,79,.2);background:rgba(45,106,79,.03)}
+.proj-card.pro:hover{border-color:var(--jade)}
+.proj-type{font-family:var(--mono);font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}
+.proj-card.pro .proj-type{color:var(--jade)}
+.proj-name{font-family:var(--serif);font-size:1.15rem;line-height:1.2}
+.proj-desc{font-size:.86rem;color:var(--muted);flex:1}
+.proj-status{font-family:var(--mono);font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;color:var(--jade);border:1px solid rgba(45,106,79,.2);background:rgba(45,106,79,.05);padding:.3rem .45rem;border-radius:2px;align-self:flex-start}
+.proj-stack{display:flex;flex-wrap:wrap;gap:.3rem}
+.ppill{font-family:var(--mono);font-size:.57rem;letter-spacing:.07em;text-transform:uppercase;padding:.14rem .44rem;border:1px solid rgba(200,169,110,.25);border-radius:2px;color:var(--gold)}
+.proj-card.pro .ppill{border-color:rgba(45,106,79,.2);color:var(--jade)}
+.proj-placeholder{border:1px dashed rgba(200,169,110,.25);border-radius:4px;padding:1.4rem;display:flex;align-items:center;justify-content:center;gap:.6rem;color:var(--muted);font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;background:rgba(200,169,110,.02)}
+
+/* COMPÉTENCES — domaines de pratique, pas des niveaux d'expertise */
+#competences{background:rgba(26,26,24,.02);padding:3.75rem 0}
+#competences .s-title{margin-bottom:1rem}
+.skills-intro{max-width:68ch;font-size:.92rem;color:#59564e;margin-bottom:1.55rem}
+.skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}
+.skill-card{min-width:0;display:flex;flex-direction:column;gap:.45rem;background:var(--card-bg);border:1px solid var(--border);border-left:3px solid var(--jade);border-radius:4px;padding:1rem 1.15rem;overflow-wrap:anywhere}
+.skill-card.mission{border-left-color:#A07C3C}
+.skill-card.learning{border-left-color:#8A8578;background:transparent;border-top-style:dashed;border-right-style:dashed;border-bottom-style:dashed}
+.skill-context-label{font-family:var(--mono);font-size:.64rem;letter-spacing:.04em;color:var(--jade);font-weight:500;line-height:1.4}
+.skill-card.mission .skill-context-label{color:#765923}
+.skill-card.learning .skill-context-label{color:#59564e}
+.skill-name{font-family:var(--serif);font-size:1.16rem;font-weight:400;line-height:1.25}
+.skill-description{font-size:.84rem;color:#59564e;line-height:1.55}
+.skill-evidence{margin-top:auto;padding-top:.45rem;border-top:1px solid var(--border);font-size:.73rem;color:#59564e;font-weight:500;line-height:1.4}
+@media(max-width:850px){.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#competences{padding:3rem 0}.skill-grid{grid-template-columns:minmax(0,1fr);gap:.65rem}.skill-card{padding:.85rem 1rem}}
+/* CONTACT */
+#contact{background:var(--ink);color:var(--cream);text-align:center}
+#contact .s-label{color:var(--gold)}
+.contact-title{font-family:var(--serif);font-size:clamp(2rem,4.5vw,3.5rem);margin:.8rem 0 .6rem;line-height:1.1}
+.contact-title em{font-style:italic;color:var(--gold)}
+.contact-sub{font-size:.95rem;color:rgba(245,240,232,.45);margin-bottom:2.2rem}
+.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:.85rem}
+.cbtn{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;padding:.82rem 1.8rem;border-radius:2px;border:1px solid rgba(255,255,255,.12);color:rgba(245,240,232,.6);transition:border-color .2s,color .2s,background .2s;background:none}
+.cbtn:hover{border-color:var(--gold);color:var(--gold)}
+.cbtn.primary{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.cbtn.primary:hover{background:#d4b87e}
+footer{background:var(--ink);color:rgba(245,240,232,.2);text-align:center;padding:1.4rem var(--gap);font-family:var(--mono);font-size:.65rem;letter-spacing:.1em;border-top:1px solid rgba(255,255,255,.05)}
+
+/* MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(26,26,24,.72);z-index:200;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s;backdrop-filter:blur(6px)}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal-box{background:var(--cream);border-radius:6px;padding:2.5rem;max-width:600px;width:92%;max-height:85vh;overflow-y:auto;transform:translateY(20px);transition:transform .25s;position:relative}
+.modal-overlay.open .modal-box{transform:none}
+.modal-close{position:absolute;top:1rem;right:1rem;background:none;border:1px solid var(--border);border-radius:2px;font-family:var(--mono);font-size:.7rem;color:var(--muted);padding:.28rem .6rem;transition:color .2s,border-color .2s}
+.modal-close:hover{color:var(--ink);border-color:var(--ink)}
+.modal-period{font-family:var(--mono);font-size:.65rem;letter-spacing:.15em;color:var(--gold);margin-bottom:.4rem}
+.modal-role{font-family:var(--serif);font-size:1.55rem;margin-bottom:.2rem}
+.modal-co{font-size:.88rem;color:var(--muted);margin-bottom:.25rem}
+.modal-ctx{font-size:.82rem;color:var(--muted);font-style:italic;margin-bottom:1.1rem}
+.modal-desc{font-size:.9rem;color:var(--muted);line-height:1.7;margin-bottom:1rem}
+.modal-section-title{font-family:var(--mono);font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;margin-top:1rem}
+.modal-list{list-style:none;margin-bottom:1.1rem}
+.modal-list li{font-size:.86rem;padding:.28rem 0 .28rem 1rem;position:relative;color:var(--ink)}
+.modal-list li::before{content:'→';position:absolute;left:0;color:var(--gold);font-family:var(--mono);font-size:.8rem}
+.modal-tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.modal-tag{font-family:var(--mono);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;padding:.18rem .5rem;border:1px solid rgba(45,106,79,.3);border-radius:2px;color:var(--jade)}
+.modal-tag.gold{border-color:rgba(200,169,110,.4);color:var(--gold)}
+.modal-badge{display:inline-block;font-family:var(--mono);font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;padding:.14rem .48rem;border-radius:2px;margin-bottom:.8rem}
+.modal-badge.salarie{background:rgba(45,106,79,.1);border:1px solid rgba(45,106,79,.3);color:var(--jade)}
+.modal-badge.freelance{background:rgba(200,169,110,.1);border:1px solid rgba(200,169,110,.3);color:var(--gold)}
+.modal-gallery{margin:1.5rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.6rem}
+.modal-gallery-item{border:1px solid var(--border);border-radius:3px;overflow:hidden;aspect-ratio:1;background:#f0ebe0;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .2s,border-color .2s}
+.modal-gallery-item:hover{transform:scale(1.03);border-color:var(--gold)}
+.modal-gallery-item img{width:100%;height:100%;object-fit:cover}
+/* LIGHTBOX */
+.lightbox-overlay{position:fixed;inset:0;background:rgba(26,26,24,.85);z-index:300;display:none;align-items:center;justify-content:center;backdrop-filter:blur(8px)}
+.lightbox-overlay.open{display:flex}
+.lightbox-container{position:relative;max-width:90vw;max-height:90vh}
+.lightbox-img{max-width:100%;max-height:100%;border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.lightbox-close{position:absolute;top:-40px;right:0;background:none;border:none;font-size:2rem;color:var(--cream);cursor:pointer;padding:0;width:40px;height:40px;display:flex;align-items:center;justify-content:center;transition:opacity .2s}
+.lightbox-close:hover{opacity:.7}
+.lightbox-prev,.lightbox-next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:var(--cream);font-size:1.5rem;padding:.6rem 1rem;cursor:pointer;border-radius:3px;transition:background .2s;display:none}
+.lightbox-prev:hover,.lightbox-next:hover{background:rgba(255,255,255,.25)}
+.lightbox-prev{left:-80px}
+.lightbox-next{right:-80px}
+.modal-badge.perso{background:rgba(26,26,24,.06);border:1px solid var(--border);color:var(--muted)}
+.modal-badge.pro-proj{background:rgba(45,106,79,.08);border:1px solid rgba(45,106,79,.25);color:var(--jade)}
+.modal-badge.formation{background:rgba(200,169,110,.08);border:1px solid rgba(200,169,110,.25);color:var(--gold)}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes fadeCard{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:820px){
+  .hero-inner{grid-template-columns:1fr;padding:7rem 0 4rem}.code-card{display:none}
+  .proj-grid{grid-template-columns:1fr}.proj-card.wide{grid-column:auto}
+  .nav-burger{display:flex}
+  .nav-anchors{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(245,240,232,.98);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);padding:.4rem var(--gap) .8rem;transform:translateY(-8px);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+  .nav-anchors.open{opacity:1;transform:none;pointer-events:auto}
+  .nav-anchors li{padding:.75rem 0;border-bottom:1px solid var(--border)}
+  .nav-anchors li:last-child{border-bottom:none}
+  .nav-anchors a{font-size:.8rem}
+  /* Timeline single column */
+  .tl-spine{left:16px;transform:none}
+  .tl-row{grid-template-columns:32px 1fr;gap:0}
+  .tl-col-l{display:none}
+  .tl-col-r{padding-left:1rem;padding-right:0;text-align:left}
+  .tl-chips{justify-content:flex-start}
+}
+/* Also fix timeline for medium screens where alternation starts to break */
+@media(max-width:1000px) and (min-width:821px){
+  .tl-col-l,.tl-col-r{padding-left:1rem;padding-right:1rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1!important;transform:none!important}
+}
+
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem}
+.hero-secondary{font-family:var(--mono);font-size:.77rem;color:var(--jade);font-weight:500;padding:.75rem .4rem}
+.hero-cta:focus-visible,.hero-secondary:focus-visible,.modal-close:focus-visible{outline:2px solid var(--jade);outline-offset:3px}
+.proj-desc{color:#59564e}
+@media(max-width:820px){#hero{padding-top:4.5rem;min-height:auto}.hero-inner{padding:3rem 0 2.5rem;gap:1.75rem}}
+
+.nav-actions{display:flex;align-items:center;gap:.65rem;order:3}
+.lang-switch{font-family:var(--mono);font-size:.72rem;color:var(--jade);font-weight:500;letter-spacing:.08em;border:1px solid rgba(45,106,79,.24);padding:.38rem .55rem;border-radius:3px;white-space:nowrap}
+.lang-switch:hover{background:rgba(45,106,79,.08)}
+.lang-switch:focus-visible{outline:2px solid var(--jade);outline-offset:3px}
+.proj-illustration{margin:.05rem 0 .1rem;border:1px solid var(--border);border-radius:4px;overflow:hidden;background:var(--cream)}
+.proj-illustration img{display:block;width:100%;height:auto;object-fit:contain}
+.proj-illustration figcaption{font-family:var(--mono);font-size:.63rem;line-height:1.35;color:#59564e;padding:.4rem .55rem;border-top:1px solid var(--border)}
+.modal-diagram{margin:.8rem 0 1.1rem}
+.modal-diagram img{width:100%;height:auto;display:block;border:1px solid var(--border);border-radius:4px}
+.modal-diagram figcaption{font-size:.77rem;color:#59564e;margin-top:.4rem}
+.modal-diagram a{color:var(--jade);text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:820px){.nav-logo{font-size:.68rem;letter-spacing:.06em}.nav-actions{order:initial}}
+.modal-gallery-item:focus-visible{outline:2px solid var(--jade);outline-offset:3px}.modal-gallery-item{width:100%;padding:0}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo"><span>🥭</span> <span class="acc">//</span> Grégoire Elmacin</div>
+  <div class="nav-actions">
+    <a class="lang-switch" href="index.html" lang="fr" hreflang="fr" aria-label="Voir ce portfolio en français">FR <span aria-hidden="true">↗</span></a>
+  <button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-anchors" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+  </div>
+  <ul class="nav-anchors" id="nav-anchors">
+    <li><a href="#parcours" onclick="closeMenu()">Experience</a></li>
+    <li><a href="#projets" onclick="closeMenu()">Projects</a></li>
+    <li><a href="#competences" onclick="closeMenu()">Skills</a></li>
+    <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+<div class="wrapper">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="hero-eyebrow">// Cloud support · Business applications · XML</p>
+      <h1 class="hero-name">Grégoire<br/><em>Elmacin</em></h1>
+      <p class="hero-current"><span class="current-dot" aria-hidden="true"></span> Cloud Support Specialist at Scaleway</p>
+      <p class="hero-role">My background spans ERP support and XML data flows through to cloud infrastructure. Alongside my job, I build websites, support clients and have delivered technical training. As a self-directed learner, I use code and automation to solve practical problems and deepen my knowledge.</p>
+      <div class="hero-tags">
+        <span class="tag gr">Cloud support</span><span class="tag gr">ERP · Business applications</span>
+        <span class="tag hi">XML · EDI</span><span class="tag hi">Technical training</span>
+        <span class="tag-break"></span>
+        <span class="tag lang">🇫🇷 Native French</span><span class="tag lang">🇬🇧 English (B2)</span>
+      </div>
+      <div class="hero-actions">
+        <a class="hero-cta" href="#parcours">View my experience <span aria-hidden="true">→</span></a>
+        <a class="hero-secondary" href="#projets">My projects <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <aside class="profile-card" aria-label="My professional approach">
+      <p class="profile-kicker">// What connects my experience</p>
+      <h2>Understand.<br/>Troubleshoot.<br/>Integrate. <em>Teach.</em></h2>
+      <div class="profile-axis"><span class="axis-num">01</span><div><h3>Infrastructure & applications</h3><p>Cloud support, networking, storage, ERP and incident resolution.</p></div></div>
+      <div class="profile-axis"><span class="axis-num">02</span><div><h3>Data & interoperability</h3><p>XML, SQL, EDI, transformation, validation and traceability.</p></div></div>
+      <div class="profile-axis"><span class="axis-num">03</span><div><h3>Teaching & visualisation</h3><p>Technical training, documentation, SVG diagrams and exploring animation.</p></div></div>
+      <p class="profile-caption">I learn by doing, document my work and check that it works.</p>
+    </aside>
+  </div>
+</div>
+</section>
+
+<section id="parcours">
+<div class="wrapper">
+  <div class="reveal">
+    <p class="s-label">// 01 — My background</p>
+    <h2 class="s-title">Expe<em>rience</em> & education</h2>
+  </div>
+  <div class="tabs-bar reveal">
+    <button class="tab-btn active" onclick="switchTab('xp',this)">Experience</button>
+    <button class="tab-btn" onclick="switchTab('formation',this)">Education</button>
+  </div>
+
+  <!-- EXPÉRIENCES -->
+  <div class="tab-pane active" id="tab-xp">
+    <p class="tl-hint reveal">Select a role to see details</p>
+    <div class="tl-wrap" id="tl-xp"><div class="tl-spine"></div></div>
+    <div class="tl-more">
+      <button class="tl-more-btn" id="tl-more-btn" onclick="toggleTl()">
+        <span id="tl-more-label">··· Show full experience</span>
+        <svg id="tl-more-icon" width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6l4 4 4-4"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- FORMATIONS -->
+  <div class="tab-pane" id="tab-formation">
+    <p class="tl-hint reveal">Select a qualification to see details</p>
+    <div class="edu-grid" id="edu-grid"></div>
+  </div>
+
+  <div style="display:flex;justify-content:flex-end;padding:.5rem 0 0;opacity:.14;font-size:1.3rem;user-select:none">👻 👻 👻</div>
+</div>
+</section>
+
+<section id="projets">
+<div class="wrapper">
+  <div class="reveal">
+    <p class="s-label">// 02 — What I build</p>
+    <h2 class="s-title">Pro<em>jects</em> & work</h2>
+    <p class="project-intro">Tools and demonstrations that address practical problems. I distinguish professional work from personal projects, prototypes and subjects I am still exploring.</p>
+  </div>
+  <p class="tl-hint reveal">Select a project to see details</p>
+
+  <p class="proj-sub-label reveal"><span>// Featured projects · evidence of skills</span></p>
+  <div class="proj-grid" id="proj-featured-grid"></div>
+
+  <p class="proj-sub-label reveal"><span>// Freelance engagements</span></p>
+  <div class="proj-grid" id="proj-freelance-grid"></div>
+
+  <p class="proj-sub-label reveal" style="margin-top:1.6rem"><span>// Other projects and experiments</span></p>
+  <div class="proj-grid" id="proj-perso-grid"></div>
+</div>
+</section>
+
+<section id="competences">
+<div class="wrapper">
+  <div class="reveal">
+    <p class="s-label">// 03 — Areas of practice</p>
+    <h2 class="s-title">Ski<em>lls</em></h2>
+    <p class="skills-intro">My areas of practice, from day-to-day work to personal experiments. Each is connected to a concrete context.</p>
+  </div>
+  <div class="skill-grid reveal" id="skill-grid"></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrapper">
+  <div class="reveal">
+    <p class="s-label">// 04 — Get in touch</p>
+    <h2 class="contact-title">Let’s work <em>together</em></h2>
+    <p class="contact-sub">Let’s talk about cloud support, business application integration, XML documentation or technical training.</p>
+    <div class="contact-links">
+      <a href="mailto:gregoire.elmacin@gmail.com" class="cbtn primary">
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h12l-6 6-6-6zM2 3v10h12V3"/></svg>
+        gregoire.elmacin@gmail.com
+      </a>
+      <a href="https://www.linkedin.com/in/grégoiree-9a9062110" target="_blank" rel="noopener" class="cbtn">
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://github.com/Gooseppr" target="_blank" rel="noopener" class="cbtn">
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</div>
+</section>
+
+<footer><p>Grégoire Elmacin · <span id="yr"></span> 🥭</p></footer>
+
+<div class="modal-overlay" id="modal-overlay" inert onclick="closeModal(event)">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+    <button class="modal-close" aria-label="Close details" onclick="closeModal({forceClose:true})">✕ close</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<div class="lightbox-overlay" id="lightbox-overlay" onclick="closeLightbox(event)">
+  <div class="lightbox-container" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <button class="lightbox-close" aria-label="Close screenshot" onclick="closeLightbox({target:{id:'lightbox-overlay'}})">✕</button>
+    <img id="lightbox-img" class="lightbox-img" src="" alt=""/>
+    <button class="lightbox-prev" id="lightbox-prev" onclick="prevLightbox()">← Previous</button>
+    <button class="lightbox-next" id="lightbox-next" onclick="nextLightbox()">Next →</button>
+  </div>
+</div>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// ══════════════════════════════════════════════
+// DATA
+// ══════════════════════════════════════════════
+const XP = [
+  {
+    "type": "salarie",
+    "side": "left",
+    "period": "Oct 2026 — Present",
+    "role": "Cloud Support Specialist",
+    "company": "Scaleway",
+    "location": "France",
+    "context": "Elite Support · Cloud and dedicated hosting",
+    "desc": "Technical support for Scaleway customers using cloud infrastructure and dedicated servers. Incident troubleshooting, customer guidance and coordination with product teams when needed.",
+    "missions": [
+      "Diagnose and follow up on incidents involving cloud instances and dedicated servers",
+      "Investigate networking issues: IP, DNS, connectivity and configuration",
+      "Investigate block and object storage incidents and system configurations",
+      "Analyse logs and metrics to isolate possible causes",
+      "Guide customers, document escalations and follow up with technical teams",
+      "Document troubleshooting methods and deepen cloud product knowledge"
+    ],
+    "tags": [
+      "Cloud",
+      "Linux",
+      "Networking & DNS",
+      "Storage",
+      "Dedicated servers",
+      "Customer support"
+    ]
+  },
+  {
+    "type": "salarie",
+    "side": "right",
+    "period": "Jun 2023 — Aug 2025",
+    "role": "Application Support Technician",
+    "company": "Delsey Paris",
+    "location": "Survilliers",
+    "context": "International luggage group · France, Spain, Italy, China",
+    "desc": "L1/L2 support for Microsoft Dynamics 365 Business Central for approximately 100 users across four countries (10–30 tickets per day). Liaison between business teams, IT and external partners, with a strong focus on knowledge bases and procedures.",
+    "missions": [
+      "L1/L2 functional and technical support for approximately 100 users (France, Spain, Italy, China)",
+      "Incident analysis, bug reproduction and diagnosis with developers",
+      "Functional tests, acceptance testing and regression testing of changes (batch jobs: orders, stock, tracking)",
+      "Work on application servers and SQL Server databases",
+      "Monitoring FTP/SFTP, EDI and inter-application exchanges",
+      "Master data replication (staging company to operational companies FR/ES/IT/CN) and intercompany transfers with stock adjustments",
+      "Monitoring product PIM/PDM imports (fed by manufacturing in China): tracking issues and improving data reliability",
+      "Integration with the spare-parts management tool (GStock)",
+      "Access management, configuration and application settings",
+      "Plugin debugging and investigation of application behaviour",
+      "PowerShell automation: archiving, reporting from logs and generation of test data",
+      "Coordination between business teams, technical teams and external partners",
+      "Collaboration with retail teams outside Business Central on Cegid POS: stock, sales data feeds and communication between Cegid and ERP",
+      "Helping restructure the support team SharePoint workspaces (procedures, documentation)",
+      "User training and support"
+    ],
+    "tags": [
+      "Business Central",
+      "PowerShell",
+      "SQL Server",
+      "ERP",
+      "Document management",
+      "L1/L2 support"
+    ]
+  },
+  {
+    "type": "salarie",
+    "side": "left",
+    "period": "Feb 2023 — Jun 2023",
+    "role": "Support & After-Sales Service Manager",
+    "company": "Orosound",
+    "location": "Paris",
+    "context": "French manufacturer of professional audio headsets",
+    "desc": "End-to-end technical support for professional audio headsets and their software (Windows/macOS). Ticketing, bug reproduction and after-sales logistics.",
+    "missions": [
+      "B2B/B2C ticketing and incidents via Freshdesk",
+      "Functional and compatibility testing (Teams, Zoom, softphones)",
+      "Log analysis and hardware vs software diagnosis",
+      "After-sales service and product return logistics management",
+      "Rebuilding support documentation in Notion (bringing procedures, issue tracking and Kanban in-house)"
+    ],
+    "tags": [
+      "Freshdesk",
+      "Functional testing",
+      "After-sales service",
+      "Notion",
+      "Windows/macOS"
+    ]
+  },
+  {
+    "type": "salarie",
+    "side": "right",
+    "period": "Oct 2022 — Feb 2023",
+    "role": "Software Support Technician",
+    "company": "CPI Software",
+    "location": "Croissy-sur-Seine",
+    "context": "Financial software publisher and banking solutions provider",
+    "desc": "L1 support for the Cubicus treasury management solution. Log analysis, SQL queries and securing banking exchanges.",
+    "missions": [
+      "Remote customer support and incident resolution",
+      "Diagnosis through log analysis and SQL queries",
+      "Configuration of payment and treasury modules",
+      "Managing certificates and security keys for banking exchanges (EBICS, SWIFT)",
+      "Customer training and documentation writing"
+    ],
+    "tags": [
+      "SQL",
+      "Log analysis",
+      "Finance",
+      "Cubicus",
+      "EBICS/SWIFT"
+    ]
+  },
+  {
+    "type": "salarie",
+    "side": "left",
+    "period": "Sep 2020 — Sep 2022",
+    "role": "Technical Writer",
+    "company": "SNCF Voyageurs",
+    "location": "Saint-Denis",
+    "context": "National rail operator · Technicentre du Landy · Work-study placement",
+    "desc": "Authoring S1000D XML maintenance modules, designing user guides and automating tasks with VBA.",
+    "missions": [
+      "Authoring S1000D XML maintenance modules",
+      "Designing user guides and training materials",
+      "Preparing control documents (NPAI, DA, BASL)",
+      "VBA automation: bulk updates of version numbers in XML modules delivered by an external supplier",
+      "Structuring documentation in accordance with the BASL reference framework"
+    ],
+    "tags": [
+      "XML/S1000D",
+      "VBA",
+      "MadCap Flare",
+      "Documentation",
+      "Rail"
+    ]
+  },
+  {
+    "type": "salarie",
+    "side": "right",
+    "period": "Nov 2019 — Aug 2020",
+    "role": "Parts Catalogue Specialist",
+    "company": "Studia",
+    "location": "Île-de-France",
+    "context": "Technical engineering consultancy",
+    "desc": "Analysis of mechanical and electrical drawings, drafting illustrations and creating spare-parts catalogues.",
+    "missions": [
+      "Analysis of mechanical and electrical drawings",
+      "Analysis of associated 3D models",
+      "Creating and updating spare-parts catalogues",
+      "Integrating and managing references in databases"
+    ],
+    "tags": [
+      "CATIA",
+      "SolidWorks",
+      "Technical documentation",
+      "Parts cataloguing"
+    ]
+  },
+  {
+    "type": "salarie",
+    "side": "left",
+    "period": "Feb 2019 — Oct 2019",
+    "role": "Aircraft Maintenance Consultant",
+    "company": "Takoma / Dassault Aviation",
+    "location": "Île-de-France",
+    "context": "FCA consultant for Dassault Aviation",
+    "desc": "Reviewing invoice coverage against warranty contracts for Dassault Aviation.",
+    "missions": [
+      "Reviewing invoice coverage under warranty contracts",
+      "Reporting and tracking warranty cases"
+    ],
+    "tags": [
+      "Aviation",
+      "Dassault",
+      "Warranty",
+      "Analysis"
+    ]
+  },
+  {
+    "type": "salarie",
+    "side": "right",
+    "period": "Jun 2018 — Dec 2018",
+    "role": "Production Team Leader",
+    "company": "Sitour",
+    "location": "Île-de-France",
+    "context": "Production & logistics",
+    "desc": "Production planning and management of a materials-handling team.",
+    "missions": [
+      "Scheduling manufacturing orders",
+      "Managing a team of 8 to 10 materials handlers",
+      "Managing raw material stocks"
+    ],
+    "tags": [
+      "Management",
+      "Production",
+      "Planning"
+    ]
+  },
+  {
+    "type": "salarie",
+    "side": "left",
+    "period": "Sep 2017 — Mar 2018",
+    "role": "Inventory Management Assistant",
+    "company": "Torregiani",
+    "location": "Île-de-France",
+    "context": "Inventory & material flows",
+    "desc": "Inventory management using Cegid, monitoring inbound and outbound flows and stocktaking.",
+    "missions": [
+      "Managing inventory using Cegid",
+      "Monitoring inbound and outbound flows",
+      "Store stocktaking"
+    ],
+    "tags": [
+      "Cegid",
+      "Inventory management",
+      "Stocktaking"
+    ]
+  },
+  {
+    "type": "salarie",
+    "side": "right",
+    "period": "Oct 2016 — Sep 2017",
+    "role": "Assistant Operations Manager",
+    "company": "Derichebourg Multiservices",
+    "location": "Île-de-France",
+    "context": "Multiservices & collection",
+    "desc": "Collection route planning and management of a team of drivers.",
+    "missions": [
+      "Planning collection routes",
+      "Tracking routes and waste collected",
+      "Managing a team of drivers"
+    ],
+    "tags": [
+      "Management",
+      "Planning",
+      "Operations"
+    ]
+  }
+];
+
+const FORMATIONS = [
+  {
+    "featured": true,
+    "year": "Oct 2025 — Jun 2026",
+    "title": "DevOps Systems Administrator",
+    "school": "La Capsule · Paris · RNCP level 6 qualification",
+    "desc": "Intensive hands-on training covering Linux environments, containerisation, orchestration, CI/CD, monitoring and infrastructure security.",
+    "missions": [
+      "Linux system administration",
+      "Containerisation with Docker and Docker Compose",
+      "Kubernetes orchestration",
+      "CI/CD pipelines with GitHub Actions and GitLab",
+      "Infrastructure as Code with Ansible and Terraform",
+      "Monitoring with Prometheus, Loki and Grafana",
+      "Security with BunkerWeb and CrowdSec",
+      "Reverse proxies Nginx and Traefik"
+    ],
+    "skills": [
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Ansible",
+      "Terraform",
+      "Vagrant",
+      "AWS",
+      "Prometheus",
+      "Loki",
+      "Grafana",
+      "Nginx",
+      "Traefik",
+      "GitHub Actions",
+      "BunkerWeb",
+      "CrowdSec",
+      "DevContainers",
+      "Shell scripting"
+    ]
+  },
+  {
+    "featured": true,
+    "year": "Oct 2024 — Jan 2025",
+    "title": "Data Analyst",
+    "school": "DataBird",
+    "desc": "Data training focused on modelling, storage and database administration, from advanced SQL to visualisation.",
+    "missions": [
+      "Advanced SQL and query optimisation",
+      "Data modelling (Merise, logical and physical data models)",
+      "PostgreSQL administration",
+      "Python for data (Pandas, NumPy)",
+      "Visualisation with Power BI",
+      "Introduction to Dataverse",
+      "Exploratory analysis and dashboards"
+    ],
+    "skills": [
+      "Advanced SQL",
+      "PostgreSQL",
+      "Data modelling",
+      "Pandas",
+      "Python for data",
+      "Power BI",
+      "Dataverse",
+      "Visualisation"
+    ]
+  },
+  {
+    "featured": false,
+    "year": "2020 — 2021",
+    "title": "Professional Bachelor’s Degree in Communication & Technical Writing",
+    "school": "Université de Paris · SNCF work-study placement",
+    "desc": "Professional bachelor’s degree focused on structured technical writing, specialised tools and industrial documentation standards.",
+    "missions": [
+      "Writing and structuring technical documents",
+      "S1000D standard for maintenance documentation",
+      "MadCap Flare and Adobe FrameMaker tools",
+      "XPath for XML manipulation",
+      "Final-year project during SNCF work-study placement"
+    ],
+    "skills": [
+      "XML/S1000D",
+      "MadCap Flare",
+      "FrameMaker",
+      "Technical writing",
+      "XPath",
+      "Document structuring"
+    ]
+  },
+  {
+    "featured": false,
+    "year": "2014 — 2016",
+    "title": "BTS (Higher Technical Diploma) in Engineering Technical Assistance",
+    "school": "Lycée Jacquard · Paris",
+    "desc": "Technical diploma focused on industry and engineering design, with foundations in 3D modelling, project management and technical analysis.",
+    "missions": [
+      "3D modelling with SolidWorks and CATIA",
+      "Technical and systems analysis",
+      "Project management and industrial documentation"
+    ],
+    "skills": [
+      "SolidWorks",
+      "CATIA",
+      "Technical analysis",
+      "Project management"
+    ]
+  },
+  {
+    "featured": false,
+    "year": "2011 — 2013",
+    "title": "STI2D Technological Baccalaureate — Digital Information Systems",
+    "school": "Lycée Le Corbusier · Aubervilliers",
+    "desc": "Technological baccalaureate focused on digital systems, electronics and sustainable development.",
+    "missions": [
+      "Digital systems",
+      "Applied electronics",
+      "Sustainable development and eco-design"
+    ],
+    "skills": [
+      "Digital systems",
+      "Electronics",
+      "Sustainable development"
+    ]
+  }
+];
+
+const PROJETS_FREELANCE = [
+  {
+    "wide": true,
+    "badge": "freelance",
+    "category": "Freelance assignment",
+    "icon": "🌐",
+    "type": "Freelance · Client brochure website",
+    "name": "MPA2S — Brochure website",
+    "desc": "Brochure website for an automatic-door installation company. Challenge: contact forms do not work natively on static sites. Bespoke solution using a Google Apps Script web app.",
+    "stack": [
+      "GitHub Pages",
+      "Google Apps Script",
+      "Google Workspace",
+      "Squarespace",
+      "DNS"
+    ],
+    "missions": [
+      "Static brochure website hosted on GitHub Pages (source versioned on GitHub), with a custom domain",
+      "Handling the static-site limitation via a Google Apps Script web app",
+      "Processing form submissions and sending them to the contact mailbox",
+      "Google Workspace: creation of the contact email alias",
+      "DNS configuration on Squarespace: client domain points to GitHub Pages for the website and Google Workspace for email (MX, SPF, DKIM)"
+    ],
+    "status": "Delivered · live",
+    "proof": [
+      "Website in production",
+      "Working contact form",
+      "Operational domain and email"
+    ]
+  },
+  {
+    "wide": true,
+    "badge": "freelance",
+    "category": "Freelance assignment",
+    "icon": "🎧",
+    "type": "Freelance · Customer support & AI assistance",
+    "name": "Orosound — After-sales support & AI assistance",
+    "desc": "After-sales support for professional audio headsets. I combine customer support, product documentation and AI assistance to help handle routine requests. Complex cases remain handled by people.",
+    "stack": [
+      "Freshdesk",
+      "Knowledge base",
+      "AI assistance"
+    ],
+    "missions": [
+      "Daily B2B/B2C after-sales support",
+      "Structure and maintain product knowledge and troubleshooting decision trees",
+      "Assist with drafting responses based on product documentation",
+      "Adapt responses to the customer context and service tone",
+      "Follow up on requests and after-sales operations"
+    ],
+    "status": "Ongoing freelance assignment",
+    "proof": [
+      "Customer support and after-sales follow-up",
+      "Structured product documentation",
+      "Human handling of complex cases"
+    ]
+  },
+  {
+    "wide": false,
+    "badge": "freelance",
+    "category": "Freelance assignment",
+    "icon": "📘",
+    "type": "Freelance · Training",
+    "name": "FrameMaker training",
+    "desc": "Adobe FrameMaker training for structured technical documentation. Teaching a demanding tool used in industrial environments.",
+    "stack": [
+      "Adobe FrameMaker",
+      "Technical documentation"
+    ],
+    "missions": [
+      "Delivering training sessions",
+      "Getting familiar with the interface",
+      "Document templates and styles",
+      "Publishing workflows"
+    ],
+    "status": "Assignments completed",
+    "proof": [
+      "Sessions delivered to professionals",
+      "Structured teaching materials"
+    ]
+  },
+  {
+    "wide": false,
+    "badge": "freelance",
+    "category": "Freelance assignment",
+    "icon": "📐",
+    "type": "Freelance · Technical training",
+    "name": "S1000D training",
+    "desc": "Training in S1000D, the documentation standard used in aviation, defence and heavy industry. Knowledge gained through a work-study placement at SNCF and passed on in training through practical exercises.",
+    "stack": [
+      "S1000D",
+      "XML",
+      "MadCap Flare",
+      "XPath"
+    ],
+    "missions": [
+      "The S1000D standard and its context (aviation / defence / railway)",
+      "Structure of Data Modules and Publications",
+      "S1000D-compliant XML markup",
+      "Practical exercises using maintenance documents"
+    ],
+    "status": "Assignments completed",
+    "proof": [
+      "Training sessions delivered",
+      "Exercises on Data Modules and maintenance documents"
+    ]
+  }
+];
+
+const PROJETS_PERSO = [
+  {
+    "featured": true,
+    "wide": true,
+    "icon": "📄",
+    "category": "Personal project",
+    "type": "Interoperability · E-invoicing",
+    "name": "Electronic invoice reader",
+    "desc": "A free tool that makes the data in a Factur-X, UBL or CII invoice readable. The core work: understanding formats, structuring information and testing reading scenarios.",
+    "stack": [
+      "XML",
+      "Factur-X",
+      "UBL",
+      "CII",
+      "JavaScript",
+      "QA"
+    ],
+    "missions": [
+      "Reading Factur-X PDF or XML invoices in the browser",
+      "Structured display of parties, lines, amounts and taxes",
+      "Testing reading scenarios with sample files"
+    ],
+    "status": "Public reader · no regulatory validation",
+    "proof": [
+      "Local browser processing: no document upload",
+      "Test suites and acceptance testing using fictional invoices",
+      "The separate validation engine remains undistributed"
+    ],
+    "url": "https://facture.ppr-solution.fr/",
+    "linkLabel": "Try the reader",
+    "diagramId": "invoice",
+    "diagramAlt": "Factur-X, UBL or CII files are read in the browser, then displayed in an understandable format. No server upload."
+  },
+  {
+    "featured": true,
+    "wide": false,
+    "icon": "🧩",
+    "category": "Personal project",
+    "type": "XML · Data integration",
+    "name": "PPR-XML — Integration workbench",
+    "desc": "Local workbench for checking, transforming and extracting XML data. It explores real needs in ERP integration, documentation and improving the reliability of data exchanges.",
+    "stack": [
+      "XML",
+      "XSD",
+      "XPath",
+      "XSLT",
+      "Python",
+      "CSV/XLSX"
+    ],
+    "missions": [
+      "Structural validation, mapping and transformations",
+      "Extraction and issue reports before import",
+      "Traceability of runs and deliverables, local processing"
+    ],
+    "status": "Local workbench · tested demonstrations",
+    "proof": [
+      "Demonstration on ten fictional rows: five usable candidates and five issues set aside",
+      "Price import into an Odoo test database: one update and four creations; repeated run without duplicates",
+      "No client deployment or certification claimed"
+    ],
+    "diagramId": "xml",
+    "diagramAlt": "An XML catalogue is checked and transformed. Accepted data is sent to a test Odoo import; anomalies are reported separately."
+  },
+  {
+    "featured": true,
+    "wide": false,
+    "icon": "🌍",
+    "category": "Personal project",
+    "type": "Cultural data · Heritage",
+    "name": "PPR-Culture — Atlas & heritage",
+    "desc": "Cultural discovery atlas connecting territory, geography and heritage. The documentation component is a practical application of XML interoperability to museum records.",
+    "stack": [
+      "XML",
+      "LIDO",
+      "XSLT",
+      "SVG",
+      "Mapping",
+      "Next.js"
+    ],
+    "missions": [
+      "Exploring territories on an interactive globe",
+      "Transforming public heritage records into LIDO and checking their structure",
+      "Distinguishing places of creation, conservation and documented movements"
+    ],
+    "status": "Web prototype · evolving",
+    "proof": [
+      "Pilot on a sample of public records that were checked or quarantined",
+      "SVG visualisations of provenance and place roles, without inventing coordinates",
+      "The globe and provenance diagrams remain complementary views"
+    ],
+    "url": "https://ppr-culture.vercel.app/patrimoine",
+    "linkLabel": "Explore the heritage atlas",
+    "diagramId": "culture",
+    "diagramAlt": "Public cultural records are transformed into LIDO, checked and displayed in an atlas with documented locations."
+  },
+  {
+    "featured": true,
+    "wide": false,
+    "icon": "🛠️",
+    "category": "Personal project",
+    "type": "Web · Infrastructure & teaching",
+    "name": "PPR-Solution — Technical assistance",
+    "desc": "Website and educational content about hosting, domains, DNS, HTTPS and simple web solutions. Showing both how to solve a problem and how to understand it.",
+    "stack": [
+      "GitHub Pages",
+      "DNS",
+      "HTTPS",
+      "Apps Script",
+      "SVG"
+    ],
+    "missions": [
+      "Creating and maintaining a static technical-assistance website",
+      "Documenting hosting problems and their solutions",
+      "Explaining architectures and alternatives through reusable diagrams"
+    ],
+    "status": "Public website · evolving services and content",
+    "proof": [
+      "Published technical articles",
+      "Static-site form and automated delivery",
+      "Focus on simplicity, reliability and operating cost"
+    ],
+    "url": "https://ppr-solution.fr/",
+    "linkLabel": "Explore the website",
+    "diagramId": "solution",
+    "diagramAlt": "A static website form sends a contact request to Google Apps Script, which forwards it to the contact mailbox."
+  },
+  {
+    "featured": true,
+    "wide": false,
+    "icon": "📚",
+    "category": "Learning tool",
+    "type": "Training · Documentation",
+    "name": "Coursite — Training materials",
+    "desc": "Library of structured technical content designed for learning, practising and teaching. It builds on my training assignments and my interest in educational diagrams and animations.",
+    "stack": [
+      "Jekyll",
+      "Markdown",
+      "Python",
+      "GitHub Pages"
+    ],
+    "missions": [
+      "Structuring progressive learning paths and modules",
+      "Organising course materials and reusable examples",
+      "Exploring visual teaching: SVG diagrams and animation to support explanations"
+    ],
+    "status": "Educational website · ongoing evolution",
+    "proof": [
+      "Structured learning paths and training materials",
+      "Static publishing and modular organisation",
+      "Advanced animation and diagrams are an area for further development"
+    ],
+    "url": "https://github.com/Gooseppr/GevOps_LC",
+    "linkLabel": "View the public repository",
+    "diagramId": "coursite",
+    "diagramAlt": "A learning goal is broken into modules, examples, exercises and revision materials."
+  },
+  {
+    "wide": true,
+    "icon": "☁️",
+    "category": "Training project",
+    "type": "Cloud · DevOps",
+    "name": "QuickData / NocoDB on AWS",
+    "desc": "Automated infrastructure for a data- and automation-oriented cloud environment, covering provisioning, containers, routing, databases and observability. A training lab, distinct from professional DevOps experience.",
+    "stack": [
+      "AWS",
+      "Terraform",
+      "Ansible",
+      "Docker Swarm",
+      "Traefik",
+      "PostgreSQL",
+      "S3",
+      "Prometheus",
+      "Grafana"
+    ],
+    "missions": [
+      "Automated provisioning on AWS",
+      "Containerised deployment and routing",
+      "PostgreSQL database and S3 backups",
+      "Observability with Prometheus/Grafana"
+    ],
+    "status": "Infrastructure deployed and verified on AWS",
+    "proof": [
+      "AWS resources provisioned with Terraform",
+      "Machine configuration through Ansible roles",
+      "NocoDB/PostgreSQL orchestration with Docker Swarm",
+      "Automated PostgreSQL backups to S3",
+      "Monitoring with Prometheus / Grafana / Loki",
+      "GitLab CI/CD pipeline"
+    ],
+    "galleryId": "quickdata"
+  },
+  {
+    "wide": true,
+    "icon": "🗂️",
+    "category": "Personal project",
+    "type": "Desktop App · QA",
+    "name": "AppOrgappr",
+    "desc": "PySide6 desktop application for file management, with automated sorting, moving, deletion and archiving; FTP/SFTP transfers are integrated as a move option.",
+    "stack": [
+      "Python",
+      "PySide6",
+      "FastAPI",
+      "FTP/SFTP",
+      "PyTest",
+      "Windows"
+    ],
+    "missions": [
+      "Local file management: sorting, moving, deletion and archiving",
+      "Configurable processing rules based on folders and file types",
+      "Optional FTP/SFTP transfers as part of file moves",
+      "Protection against deletion and overwriting"
+    ],
+    "status": "Usable version",
+    "proof": [
+      "Built-in sorting and archiving rules",
+      "Built-in safety protection",
+      "Windows Task Scheduler",
+      "78 automated tests"
+    ],
+    "galleryId": "apporgappr"
+  },
+  {
+    "wide": false,
+    "icon": "📄",
+    "category": "Personal project",
+    "type": "Technical documentation",
+    "name": "S1000D / XML pipeline",
+    "desc": "Document production pipeline based on XML/S1000D standards, with XSD validation, BREX/Schematron rules, HTML/PDF generation and a consultation API.",
+    "stack": [
+      "XML",
+      "XSD",
+      "Schematron",
+      "FastAPI",
+      "Python",
+      "HTML/PDF"
+    ],
+    "missions": [
+      "XML structure validation",
+      "Document compliance rules",
+      "Document generation",
+      "Consultation API and document statuses"
+    ],
+    "status": "Working prototype",
+    "proof": [
+      "XSD validation and BREX rules",
+      "HTML/PDF outputs",
+      "Document API",
+      "Business-oriented use"
+    ]
+  },
+  {
+    "wide": false,
+    "icon": "🧰",
+    "category": "Personal project",
+    "type": "DevOps Tooling",
+    "name": "devlauncher",
+    "desc": "Local control panel for launching and monitoring development commands using a local agent, Docker and a reproducible environment.",
+    "stack": [
+      "Docker",
+      "Docker Compose",
+      "Python",
+      "Flask",
+      "SQLite"
+    ],
+    "missions": [
+      "Multi-service orchestration",
+      "Local monitoring agent",
+      "Project and pipeline management",
+      "Tool import/export"
+    ],
+    "status": "Working prototype",
+    "proof": [
+      "Clear local architecture",
+      "Docker orchestration",
+      "Dedicated agent",
+      "User documentation"
+    ],
+    "galleryId": "devlauncher"
+  },
+  {
+    "wide": false,
+    "icon": "🎵",
+    "category": "Prototype",
+    "type": "Web prototype",
+    "name": "Music App",
+    "desc": "Web prototype around the music experience (interface, authentication, third-party service integration). Development stopped because operating costs became too high.",
+    "stack": [
+      "Node.js",
+      "Express",
+      "React",
+      "MySQL"
+    ],
+    "missions": [
+      "Music web interface",
+      "Authentication and sessions",
+      "Third-party API integration",
+      "Content visualisation"
+    ],
+    "status": "Stopped · too costly",
+    "proof": [
+      "Working web application",
+      "Organised routes and back end",
+      "Iterated versions"
+    ]
+  }
+];
+
+const SKILL_DATA = [
+  {
+    "id": "cloud",
+    "title": "Cloud, networking & systems",
+    "context": "Professional experience",
+    "kind": "work",
+    "description": "Troubleshoot cloud infrastructure and dedicated server incidents: Linux, IP, DNS, connectivity and storage.",
+    "evidence": "Scaleway · Elite Support"
+  },
+  {
+    "id": "erp",
+    "title": "Business applications & ERP",
+    "context": "Professional experience",
+    "kind": "work",
+    "description": "Support users, investigate issues, monitor EDI/FTP flows and carry out functional testing.",
+    "evidence": "Delsey · Business Central, SQL Server"
+  },
+  {
+    "id": "xml",
+    "title": "XML & structured data",
+    "context": "Experience + projects",
+    "kind": "work",
+    "description": "Structure documents, understand schemas, transform and check XML data. Developing skills in electronic invoicing.",
+    "evidence": "SNCF · S1000D · PPR-XML"
+  },
+  {
+    "id": "web",
+    "title": "Web & hosting",
+    "context": "Freelance + projects",
+    "kind": "mission",
+    "description": "Build and publish brochure websites, configure domains, DNS, HTTPS, email and contact forms.",
+    "evidence": "MPA2S · PPR-Solution"
+  },
+  {
+    "id": "training",
+    "title": "Training & documentation",
+    "context": "Freelance + experience",
+    "kind": "mission",
+    "description": "Explain tools, structure learning materials, deliver technical training and share troubleshooting methods.",
+    "evidence": "FrameMaker · S1000D · Coursite"
+  },
+  {
+    "id": "learning",
+    "title": "Areas I am developing",
+    "context": "Training + personal practice",
+    "kind": "learning",
+    "description": "Automation and scripting (Python, PowerShell), DevOps (Docker, Terraform), ERP integration and SVG animation.",
+    "evidence": "Labs · personal projects"
+  }
+];
+
+function renderSkills() {
+  document.getElementById('skill-grid').innerHTML = SKILL_DATA.map(skill=>`
+    <article class="skill-card ${skill.kind}">
+      <p class="skill-context-label">${skill.context}</p>
+      <h3 class="skill-name">${skill.title}</h3>
+      <p class="skill-description">${skill.description}</p>
+      <p class="skill-evidence">${skill.evidence}</p>
+    </article>`).join('');
+}
+
+// ══════════════════════════════════════════════
+// NAV MOBILE (menu burger)
+// ══════════════════════════════════════════════
+function toggleMenu(){
+  const anchors=document.getElementById('nav-anchors');
+  const burger=document.getElementById('nav-burger');
+  const open=anchors.classList.toggle('open');
+  burger.setAttribute('aria-expanded',open?'true':'false');
+  burger.setAttribute('aria-label',open?'Close menu':'Open menu');
+}
+function closeMenu(){
+  const anchors=document.getElementById('nav-anchors');
+  if(!anchors.classList.contains('open'))return;
+  anchors.classList.remove('open');
+  const burger=document.getElementById('nav-burger');
+  burger.setAttribute('aria-expanded','false');
+  burger.setAttribute('aria-label','Open menu');
+}
+// Close menu si clic hors nav ou touche Échap
+document.addEventListener('click',e=>{if(!e.target.closest('nav'))closeMenu();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+
+// Activation clavier des cartes cliquables (Enter / Espace)
+function cardKey(e,el){if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click();}}
+
+// ══════════════════════════════════════════════
+// TABS (Expériences / Formations / Projets)
+// ══════════════════════════════════════════════
+function switchTab(key,btn){
+  document.querySelectorAll('.tabs-bar .tab-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('active'));
+  const pane=document.getElementById('tab-'+key);
+  if(pane){
+    pane.classList.add('active');
+    // (re)déclenche l'animation reveal sur le contenu qui devient visible
+    pane.querySelectorAll('.reveal:not(.visible)').forEach(el=>revealObs.observe(el));
+  }
+}
+
+// ══════════════════════════════════════════════
+// TIMELINE
+// ══════════════════════════════════════════════
+const VISIBLE_DEFAULT=4; let tlExpanded=false;
+function renderTimeline(){
+  const wrap=document.getElementById('tl-xp');
+  wrap.querySelectorAll('.tl-row').forEach(r=>r.remove());
+  const mobile=window.innerWidth<=820;
+  XP.forEach((item,i)=>{
+    const collapsed=i>=VISIBLE_DEFAULT;
+    const div=document.createElement('div');
+    div.className='tl-row reveal'+(collapsed?' collapsed'+(tlExpanded?' shown':''):'');
+    div.onclick=()=>openModal('xp',item);
+    div.setAttribute('role','button');
+    div.tabIndex=0;
+    div.setAttribute('aria-label',`${item.role} — ${item.company}, view details`);
+    div.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openModal('xp',item);}};
+    const card=`<span class="tl-badge ${item.type}">${item.type==='freelance'?'Freelance':'Employee'}</span>
+      <p class="tl-period">${item.period}</p>
+      <h3 class="tl-role">${item.role}</h3>
+      <p class="tl-co">${item.company} · ${item.location}</p>
+      <div class="tl-chips">${item.tags.slice(0,3).map(t=>`<span class="chip">${t}</span>`).join('')}</div>`;
+    // On mobile everything goes right; on desktop alternate left/right
+    const L = (!mobile && item.side==='left') ? card : '';
+    const R = (mobile || item.side==='right') ? card : '';
+    div.innerHTML=`<div class="tl-col-l">${L}</div><div class="tl-mid"><div class="tl-dot"></div><div class="tl-seg"></div></div><div class="tl-col-r">${R}</div>`;
+    wrap.appendChild(div);
+    if(!collapsed||tlExpanded) revealObs.observe(div);
+  });
+}
+function toggleTl(){
+  tlExpanded=!tlExpanded;
+  document.querySelectorAll('.tl-row.collapsed').forEach(el=>{
+    if(tlExpanded){el.classList.add('shown');revealObs.observe(el);}
+    else el.classList.remove('shown');
+  });
+  document.getElementById('tl-more-label').textContent=tlExpanded?'↑ Show less':'··· Show full experience';
+  document.getElementById('tl-more-icon').style.transform=tlExpanded?'rotate(180deg)':'';
+}
+// Re-render timeline on resize so left/right swap correctly
+let resizeTimer;
+window.addEventListener('resize',()=>{
+  clearTimeout(resizeTimer);
+  resizeTimer=setTimeout(()=>renderTimeline(),200);
+});
+
+// ══════════════════════════════════════════════
+// FORMATIONS
+// ══════════════════════════════════════════════
+function renderFormations(){
+  document.getElementById('edu-grid').innerHTML=FORMATIONS.map((f,i)=>`
+    <div class="edu-card ${f.featured?'featured':''} reveal" role="button" tabindex="0" aria-label="${f.title.replace(/"/g,'&quot;')} — view details" onclick="openModal('formation',FORMATIONS[${i}])" onkeydown="cardKey(event,this)">
+      <p class="edu-year">${f.year}</p>
+      <h3 class="edu-title">${f.title}</h3>
+      <p class="edu-school">${f.school}</p>
+      <div class="edu-skills">${f.skills.slice(0,5).map(s=>`<span class="edu-pill">${s}</span>`).join('')}${f.skills.length>5?`<span class="edu-pill">+${f.skills.length-5}</span>`:''}</div>
+      <p class="edu-more-hint">↗ view details</p>
+    </div>`).join('');
+}
+
+// ══════════════════════════════════════════════
+// PROJETS
+// ══════════════════════════════════════════════
+function diagramPath(p){return `assets/diagrams/${p.diagramId}.${document.documentElement.lang==='en'?'en':'fr'}.svg`;}
+function projCard(p,arr,i){
+  const fl = p.badge==='freelance' ? ' freelance-card' : '';
+  return `<div class="proj-card${p.wide?' wide':''}${fl} reveal" role="button" tabindex="0" aria-label="${p.name.replace(/"/g,'&quot;')} — view details" onclick="openModal('projet',${arr}[${i}])" onkeydown="cardKey(event,this)">
+      <p class="proj-type">${p.icon} ${p.type}</p>
+      <h3 class="proj-name">${p.name}</h3>
+      <p class="proj-desc">${p.desc}</p>
+      ${p.diagramId?`<figure class="proj-illustration"><img src="${diagramPath(p)}" alt="" loading="lazy" decoding="async"/><figcaption>How it works</figcaption></figure>`:""}
+      <div class="proj-status">${p.status}</div>
+      <div class="proj-stack">${p.stack.map(s=>`<span class="ppill">${s}</span>`).join('')}</div>
+    </div>`;
+}
+function renderProjets(){
+  document.getElementById('proj-freelance-grid').innerHTML=PROJETS_FREELANCE.map((p,i)=>projCard(p,'PROJETS_FREELANCE',i)).join('');
+  document.getElementById('proj-featured-grid').innerHTML=PROJETS_PERSO.map((p,i)=>p.featured?projCard(p,'PROJETS_PERSO',i):'').join('');
+  document.getElementById('proj-perso-grid').innerHTML=PROJETS_PERSO.map((p,i)=>!p.featured?projCard(p,'PROJETS_PERSO',i):'').join('');
+}
+
+// ══════════════════════════════════════════════
+// MODAL UNIFIÉE
+// ══════════════════════════════════════════════
+let modalReturnFocus=null;
+function openModal(type,data){
+  modalReturnFocus=document.activeElement;
+  let html='';
+  if(type==='xp'){
+    html=`<span class="modal-badge ${data.type}">${data.type==='freelance'?'Freelance':'Employee'}</span>
+      <p class="modal-period">${data.period}</p>
+      <h2 class="modal-role">${data.role}</h2>
+      <p class="modal-co">${data.company} · ${data.location}</p>
+      <p class="modal-ctx">${data.context}</p>
+      <p class="modal-desc">${data.desc}</p>
+      <p class="modal-section-title">Responsibilities</p>
+      <ul class="modal-list">${data.missions.map(m=>`<li>${m}</li>`).join('')}</ul>
+      <p class="modal-section-title">Technologies</p>
+      <div class="modal-tags">${data.tags.map(t=>`<span class="modal-tag">${t}</span>`).join('')}</div>`;
+  } else if(type==='formation'){
+    html=`<span class="modal-badge formation">Education</span>
+      <p class="modal-period">${data.year}</p>
+      <h2 class="modal-role">${data.title}</h2>
+      <p class="modal-co">${data.school}</p>
+      <p class="modal-desc">${data.desc}</p>
+      <p class="modal-section-title">What I learned</p>
+      <ul class="modal-list">${data.missions.map(m=>`<li>${m}</li>`).join('')}</ul>
+      <p class="modal-section-title">Skills developed</p>
+      <div class="modal-tags">${data.skills.map(s=>`<span class="modal-tag gold">${s}</span>`).join('')}</div>`;
+  } else if(type==='projet'){
+    let gallery='';
+    const projectImages={'apporgappr':['apporgappr-ui-1.png','apporgappr-ui-2.png','apporgappr-ui-3.png'],'quickdata':['quickdata-grafana.png','quickdata-prometheus.png'],'devlauncher':['devlauncher-dashboard.png']};
+    const projKey=data.galleryId;
+    if(projKey&&projectImages[projKey]){
+      gallery=`<p class="modal-section-title">Screenshots</p><div class="modal-gallery">${projectImages[projKey].map((img,i)=>`<button type="button" class="modal-gallery-item" aria-label="Open screenshot ${i+1}" onclick="openLightbox('${projKey}',${i})"><img src="assets/projects/${projKey}/${img}" alt="${data.name}, screenshot ${i+1}"/></button>`).join('')}</div>`;
+      window.currentGallery={project:projKey,images:projectImages[projKey]};
+    }
+    const badgeCls = data.badge==='freelance' ? 'freelance' : data.category==='Training project' ? 'formation' : 'perso';
+    const badgeLbl = data.badge==='freelance' ? 'Freelance engagement' : (data.category||'Personal project');
+    html=`<span class="modal-badge ${badgeCls}">${badgeLbl}</span>
+      <h2 class="modal-role" style="margin-top:.5rem">${data.icon} ${data.name}</h2>
+      <p class="modal-co" style="margin-bottom:.3rem">${data.type}</p>
+      <p class="modal-co">Status: <strong style="color:var(--ink)">${data.status}</strong></p>
+      <p class="modal-desc" style="margin-top:.8rem">${data.desc}</p>
+      <p class="modal-section-title">${data.badge==='freelance'?'What I delivered':'What it does'}</p>
+      <ul class="modal-list">${data.missions.map(m=>`<li>${m}</li>`).join('')}</ul>
+      ${data.diagramId?`<p class="modal-section-title">Explanatory diagram</p><figure class="modal-diagram"><img src="${diagramPath(data)}" alt="${data.diagramAlt}"/><figcaption>Illustration of the workflow, not a screenshot. <a href="${diagramPath(data)}" target="_blank" rel="noopener noreferrer">Open full-size diagram ↗</a></figcaption></figure>`:""}
+      ${gallery}
+      ${data.diagramId==='xml'?`<p class="modal-section-title">Verified demonstration result</p><figure class="modal-diagram"><img src="assets/diagrams/odoo-result.${document.documentElement.lang}.svg" alt="Ten synthetic rows: five importable, five held. One price is updated with the same record ID, four are created and no duplicates appear on replay."/><figcaption>Summary of the 9 December 2026 test, using a local Odoo database and synthetic data. <a href="assets/evidence/odoo-demo.json" target="_blank" rel="noopener noreferrer">Read the test results (JSON) ↗</a></figcaption></figure>`:""}
+      <p class="modal-section-title">Evidence and outcomes</p>
+      <ul class="modal-list">${(data.proof||[]).map(m=>`<li>${m}</li>`).join('')}</ul>
+      <p class="modal-section-title">Stack</p>
+      <div class="modal-tags">${data.stack.map(s=>`<span class="modal-tag gold">${s}</span>`).join('')}</div>
+      ${data.url?`<a class="project-link" href="${data.url}" target="_blank" rel="noopener noreferrer">${data.linkLabel||"View the project"} ↗</a>`:""}`;
+  }
+  document.getElementById('modal-body').innerHTML=html;
+  document.querySelector('#modal-body .modal-role').id='modal-heading';
+  document.getElementById('modal-overlay').inert=false;
+  document.getElementById('modal-overlay').classList.add('open');
+  document.body.style.overflow='hidden';
+  document.querySelector('.modal-close').focus();
+}
+function closeModal(e){
+  const overlay=document.getElementById('modal-overlay');
+  if(!overlay.classList.contains('open'))return;
+  if(e&&!e.forceClose&&e.target&&e.target.id!=='modal-overlay')return;
+  overlay.classList.remove('open');
+  document.body.style.overflow='';
+  if(modalReturnFocus?.isConnected)modalReturnFocus.focus();
+  modalReturnFocus=null;
+  overlay.inert=true;
+}
+document.addEventListener('keydown',e=>{
+  if(!document.getElementById('modal-overlay').classList.contains('open')||document.getElementById('lightbox-overlay').classList.contains('open'))return;
+  if(e.key==='Escape'){e.preventDefault();closeModal({forceClose:true});}
+  if(e.key==='Tab'){
+    const focusables=[...document.querySelectorAll('.modal-box button,.modal-box a[href],.modal-box [tabindex="0"]')];
+    const first=focusables[0],last=focusables[focusables.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+  }
+});
+
+// ══════════════════════════════════════════════
+// LIGHTBOX
+// ══════════════════════════════════════════════
+let currentLightboxIndex=0,lightboxReturnFocus=null;
+function openLightbox(project,index){
+  lightboxReturnFocus=document.activeElement;
+  currentLightboxIndex=index;
+  const images=window.currentGallery.images;
+  const img=images[index];
+  const lightboxImg=document.getElementById('lightbox-img');
+  lightboxImg.src=`assets/projects/${project}/${img}`;
+  lightboxImg.alt=`${project} screenshot ${index+1}`;
+  document.getElementById('lightbox-overlay').classList.add('open');
+  updateLightboxNav();
+  document.querySelector('.lightbox-close').focus();
+}
+function closeLightbox(e){
+  if(e&&e.target.id==='lightbox-overlay'){
+    document.getElementById('lightbox-overlay').classList.remove('open');
+    if(lightboxReturnFocus?.isConnected)lightboxReturnFocus.focus();
+    lightboxReturnFocus=null;
+  }
+}
+function nextLightbox(){
+  const images=window.currentGallery.images;
+  currentLightboxIndex=(currentLightboxIndex+1)%images.length;
+  const img=images[currentLightboxIndex];
+  const lightboxImg=document.getElementById('lightbox-img');
+  lightboxImg.src=`assets/projects/${window.currentGallery.project}/${img}`;
+  updateLightboxNav();
+}
+function prevLightbox(){
+  const images=window.currentGallery.images;
+  currentLightboxIndex=(currentLightboxIndex-1+images.length)%images.length;
+  const img=images[currentLightboxIndex];
+  const lightboxImg=document.getElementById('lightbox-img');
+  lightboxImg.src=`assets/projects/${window.currentGallery.project}/${img}`;
+  updateLightboxNav();
+}
+function updateLightboxNav(){
+  const images=window.currentGallery.images;
+  document.getElementById('lightbox-prev').style.display=images.length>1?'block':'none';
+  document.getElementById('lightbox-next').style.display=images.length>1?'block':'none';
+}
+document.addEventListener('keydown',e=>{
+  if(document.getElementById('lightbox-overlay').classList.contains('open')){
+    if(e.key==='Escape')closeLightbox({target:{id:'lightbox-overlay'}});
+    if(e.key==='ArrowLeft')prevLightbox();
+    if(e.key==='ArrowRight')nextLightbox();
+  }
+});
+
+// ══════════════════════════════════════════════
+// SCROLL REVEAL + NAV
+// ══════════════════════════════════════════════
+const revealObs=new IntersectionObserver(entries=>{
+  entries.forEach((e,i)=>{
+    if(e.isIntersecting){
+      e.target.style.transitionDelay=(i*.06)+'s';
+      e.target.classList.add('visible');
+      revealObs.unobserve(e.target);
+    }
+  });
+},{threshold:.08});
+
+let navTicking=false;
+window.addEventListener('scroll',()=>{
+  if(navTicking)return;
+  navTicking=true;
+  requestAnimationFrame(()=>{
+    let cur='';
+    document.querySelectorAll('section[id]').forEach(s=>{if(window.scrollY>=s.offsetTop-130)cur=s.id});
+    document.querySelectorAll('.nav-anchors a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
+    navTicking=false;
+  });
+},{passive:true});
+
+renderTimeline();
+renderFormations();
+renderProjets();
+renderSkills();
+document.querySelectorAll('.reveal').forEach(el=>revealObs.observe(el));
+</script>
+</body>
+</html>

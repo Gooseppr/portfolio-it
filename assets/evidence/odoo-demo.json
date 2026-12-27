@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-09",
+  "environment": "Odoo 19.0-20261209 (local sandbox)",
+  "data": "synthetic",
+  "source": "Summary derived from local Odoo CSV importer verification; not a screenshot or production record.",
+  "input_rows": 10,
+  "accepted_rows": 5,
+  "held_rows": 5,
+  "dry_run_no_write": true,
+  "example": {
+    "reference": "PD-002",
+    "currency": "EUR",
+    "before": "10.00",
+    "after": "12.50",
+    "same_record_id": true
+  },
+  "created": 4,
+  "after_import": 5,
+  "after_replay": 5,
+  "replay_equal": true,
+  "duplicates_on_replay": 0
+}
