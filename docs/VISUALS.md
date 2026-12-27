@@ -21,7 +21,11 @@ Le principe reprend celui de l'atelier visuel de PPR-Solution (rayons cohérents
 
 Pour chaque graphique, supprimer ce qui ne répond pas à la question du lecteur. Espacer les blocs pour laisser le temps de suivre le chemin (flèches qui atteignent clairement leur destination, aucun texte au-dessus d'un connecteur, aucune ambiguïté entre deux branches). Vérifier que le sens reste évident sans légende extérieure et sans dépendre de la couleur. À l'échelle d'un téléphone, prévoir une vue agrandie pour les détails.
 
-Les vues FR et EN partagent la même composition. Les cinq schémas sont générés par `python3 scripts/generate-diagrams.py`, à partir de primitives XML/SVG réutilisables. Ils ne nécessitent aucune bibliothèque côté navigateur. Le code est utilisable comme base de nouvelles illustrations pédagogiques, avec adaptation des couleurs et des pictogrammes au site cible.
+Les vues FR et EN partagent la même composition. Les schémas et la preuve de démonstration sont générés par `python3 scripts/generate-diagrams.py`, à partir de primitives XML/SVG réutilisables. Ils ne nécessitent aucune bibliothèque côté navigateur. Le code est utilisable comme base de nouvelles illustrations pédagogiques, avec adaptation des couleurs et des pictogrammes au site cible.
+
+## Intégration dans le portfolio
+
+Les cartes de projet restent légères (titre, texte, statut et cinq technologies au maximum). Les SVG, preuves et captures ne sont insérés qu’à l’ouverture du détail. Les diagrammes supplémentaires montrent l’architecture ou le fonctionnement lorsque cela apporte une information utile : lecteur et moteur e-facturation distincts, déploiement GitHub/Vercel et données Supabase, site et messagerie MPA2S, laboratoire QuickData, AppOrgappr, chaîne S1000D et Devlauncher. Ils s’appuient sur les descriptions de projet existantes ou la documentation de leurs dépôts ; aucun secret, identifiant d’infrastructure ni détail de l’IA Orosound n’est publié. Les missions de formation et Orosound ne reçoivent pas de schéma générique.
 
 ## Résultat de démonstration
 

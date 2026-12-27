@@ -30,6 +30,12 @@ for(let i=0;i<fr.PROJETS_PERSO.length;i++){
   if(p.galleryId)v.galleryId=p.galleryId;
   if(p.diagramId){v.diagramId=p.diagramId;v.diagramAlt=alt[p.diagramId];if(!v.diagramAlt)throw Error('No alt text for '+p.diagramId);}
 }
+for(const key of ['PROJETS_PERSO','PROJETS_FREELANCE']){
+  for(let i=0;i<fr[key].length;i++){
+    const p=fr[key][i],v=en[key][i],extras=p.extraDiagrams||[],translated=v.extraDiagrams||[];
+    if(extras.length!==translated.length||extras.some((d,n)=>d.diagramId!==translated[n]?.diagramId||!translated[n].title||!translated[n].caption||!translated[n].diagramAlt))throw Error('Missing translated diagram: '+p.name);
+  }
+}
 const dataSource=keys.map(k=>'const '+k+' = '+JSON.stringify(en[k],null,2)+';').join('\n\n')+'\n\n';
 h=h.slice(0,start)+dataSource+h.slice(end);
 
@@ -43,7 +49,8 @@ const labels=[
 ['Support cloud et applicatif, ERP, intégration XML, diagnostic, formation technique et projets documentés.','Cloud and application support, ERP, XML integration, troubleshooting, technical training and documented projects.'],
 ['<link rel="canonical" href="https://gooseppr.github.io/portfolio-it/"/>','<link rel="canonical" href="https://gooseppr.github.io/portfolio-it/index.en.html"/>'],
 ['content="fr_FR"','content="en_GB"'],
-['href="index.en.html" lang="en" hreflang="en" aria-label="View this portfolio in English">EN','href="index.html" lang="fr" hreflang="fr" aria-label="Voir ce portfolio en français">FR'],
+['aria-label="Langue du portfolio"','aria-label="Portfolio language"'],
+['<span class="lang-option active" lang="fr" aria-current="page" aria-label="Français (langue actuelle)">FR</span>\n      <a class="lang-option lang-switch" href="index.en.html" lang="en" hreflang="en" aria-label="View this portfolio in English">EN</a>','<a class="lang-option lang-switch" href="index.html" lang="fr" hreflang="fr" aria-label="Voir ce portfolio en français">FR</a>\n      <span class="lang-option active" lang="en" aria-current="page" aria-label="English (current language)">EN</span>'], 
 ['>Parcours</a>','>Experience</a>'],
 ['>Réalisations</a>','>Projects</a>'],
 ['>Compétences</a>','>Skills</a>'],
@@ -91,7 +98,6 @@ const labels=[
 ['Fermer le détail','Close details'],['✕ fermer','✕ close'],['← Prec','← Previous'],['Suiv →','Next →'],
 ['Ouvrir le menu','Open menu'],['Fermer le menu','Close menu'],
 ['voir le détail','view details'],['Salarié','Employee'],['↑ Réduire','↑ Show less'],['↗ cliquer pour le détail','↗ view details'],
-['>Schéma de fonctionnement</figcaption>','>How it works</figcaption>'],
 ['>Missions</p>','>Responsibilities</p>'],
 ['>Technologies</p>','>Technologies</p>'],
 ['>Formation</span>','>Education</span>'],

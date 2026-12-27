@@ -56,7 +56,7 @@ def base(id,title,desc,body,h=600):
 {body}
 </svg>'''
 def save(name,lang,title,desc,body,h=600):
-    filename={'invoice-reader':'invoice','ppr-xml':'xml','ppr-culture':'culture','ppr-solution':'solution','coursite':'coursite','odoo-result':'odoo-result'}[name]
+    filename={'invoice-reader':'invoice','ppr-xml':'xml','ppr-culture':'culture','ppr-solution':'solution','coursite':'coursite','odoo-result':'odoo-result'}.get(name,name)
     p=OUT/f'{filename}.{lang}.svg'
     s=base(name+'-'+lang,title,desc,body,h)
     ET.fromstring(s)
@@ -200,7 +200,121 @@ def odoo_result(L):
     desc=f"{r['input_rows']} lignes fictives : {r['accepted_rows']} acceptées, {r['held_rows']} écartées. Un tarif est mis à jour avec le même identifiant et quatre sont créés. Le rejeu ne crée aucun doublon." if fr else f"{r['input_rows']} synthetic rows: {r['accepted_rows']} accepted, {r['held_rows']} held. One price is updated with the same record ID and four are created. Replay creates no duplicates."
     save('odoo-result',L,title,desc,b,685)
 
+def invoice_components(L):
+    fr=L=='fr'; title='Deux composants, deux usages' if fr else 'Two components, two purposes'
+    b=titlebar(title,'E-facturation • périmètres distincts' if fr else 'E-invoicing • separate scopes')
+    b+=rect(40,105,600,70,'white')+text(340,134,'Factur-X PDF · UBL · CII',25,700,'ink','middle')+text(340,158,'Fichier de facture' if fr else 'Invoice file',18,500,'muted','middle')
+    b+=path('M340 175 V201 H177 V236',True)+path('M340 201 H503 V236',True)
+    b+=group(28,243,302,300,'pale','jade')+group(350,243,302,300,'white','gold')
+    b+=text(179,271,'LECTEUR PUBLIC' if fr else 'PUBLIC READER',17,700,'jade','middle')
+    b+=text(501,271,'MOTEUR LOCAL' if fr else 'LOCAL ENGINE',17,700,'ink','middle')
+    b+=rect(45,291,268,62,'white')+text(179,318,'Navigateur / JS' if fr else 'Browser / JS',22,650,'ink','middle')+text(179,341,'Lecture des champs' if fr else 'Read invoice fields',17,500,'muted','middle')
+    b+=rect(367,291,268,62,'white')+text(501,318,'Python / CLI',22,650,'ink','middle')+text(501,341,'Contrôles techniques' if fr else 'Technical checks',17,500,'muted','middle')
+    b+=line(179,353,179,388,True)+line(501,353,501,388,True)
+    b+=rect(45,395,268,70,'white')+text(179,424,'Facture lisible' if fr else 'Readable invoice',22,650,'ink','middle')+text(179,449,'Sans envoi serveur' if fr else 'No server upload',18,500,'muted','middle')
+    b+=rect(367,395,268,70,'white')+text(501,424,'Rapport de contrôle' if fr else 'Validation report',21,650,'ink','middle')+text(501,449,'JSON ou texte' if fr else 'JSON or text',18,500,'muted','middle')
+    b+=text(179,510,'En ligne' if fr else 'Published',21,700,'jade','middle')+text(501,510,'Non publié' if fr else 'Not published',21,700,'ink','middle')
+    b+=text(340,579,'Le lecteur n’appelle pas le moteur Python.' if fr else 'The reader does not call the Python engine.',18,600,'muted','middle')
+    save('invoice-components',L,title,'Lecteur web et moteur local indépendants ; le premier ne réalise pas les contrôles du second.' if fr else 'Independent web reader and local engine; the former does not run the latter’s checks.',b,607)
+
+def culture_infra(L):
+    fr=L=='fr'; title='PPR-Culture : architecture' if fr else 'PPR-Culture: architecture'
+    b=titlebar(title,'Déploiement et échanges de données' if fr else 'Deployment and data exchange')
+    b+=group(32,105,616,182,'white','border')+text(52,134,'1. LIVRAISON DU CODE' if fr else '1. CODE DELIVERY',19,700,'muted')
+    b+=box(55,149,570,70,'GitHub','Code · PR · contrôles CI' if fr else 'Code · PRs · CI checks','code')
+    b+=text(355,257,'Fusion dans main' if fr else 'Merge into main',18,600,'muted')+text(355,279,'Déploiement' if fr else 'Deployment',16,450,'muted')
+    b+=group(32,309,616,317,'pale','jade')+text(52,339,'2. APPLICATION EN LIGNE' if fr else '2. LIVE APPLICATION',18,700,'jade')
+    b+=line(340,219,340,349,True,True)
+    b+=box(55,356,570,76,'Vercel / Next.js','Site et logique applicative' if fr else 'Website and application logic','browser')
+    # Show separate user and database relations with no misleading sequential data path.
+    b+=path('M190 479 V439',True)+text(202,457,'HTTPS',17,600,'muted')
+    b+=path('M490 432 V472',True)+text(502,457,'API',17,600,'muted')
+    b+=rect(55,479,270,95,'white')+icon(174,489,'browser')+text(190,548,'Visiteur' if fr else 'Visitor',22,650,'ink','middle')
+    b+=rect(355,479,270,95,'white')+icon(474,489,'data')+text(490,548,'Supabase / PostgreSQL',20,650,'ink','middle')
+    b+=text(490,569,'Territoires et ressources' if fr else 'Territories and resources',16,500,'muted','middle')
+    save('culture-infra',L,title,'Le code est livré via GitHub vers Vercel. Le site et les données Supabase sont reliés à l’application; le visiteur accède au site.' if fr else 'Code is delivered through GitHub to Vercel. The app connects to Supabase data; the visitor accesses the website.',b,650)
+
+def quickdata_infra(L):
+    fr=L=='fr'; title='QuickData : laboratoire AWS' if fr else 'QuickData: AWS training lab'
+    b=titlebar(title,'Infrastructure et observabilité' if fr else 'Infrastructure and observability')
+    b+=box(62,104,556,70,'Terraform + Ansible','Provisionnement et configuration' if fr else 'Provisioning and configuration','code')
+    b+=line(340,174,340,219,True,True)+text(352,202,'Prépare' if fr else 'Prepares',17,500,'muted')
+    b+=group(30,226,620,358,'pale','jade')+text(50,254,'ENVIRONNEMENT AWS' if fr else 'AWS ENVIRONMENT',18,700,'jade')
+    b+=box(50,270,580,65,'Traefik','Routage des requêtes' if fr else 'Request routing','browser')
+    b+=group(50,365,580,108,'white','border')+text(613,388,'DOCKER SWARM',16,650,'muted','end')
+    b+=path('M340 335 V350 H180 V394',True)
+    b+=rect(65,400,230,54)+text(180,433,'NocoDB',23,650,'ink','middle')+line(295,427,370,427,True)+rect(376,400,238,54)+text(495,433,'PostgreSQL',23,650,'ink','middle')
+    b+=line(495,454,495,507,True)+text(505,495,'Sauvegarde' if fr else 'Backup',16,500,'muted')
+    b+=rect(376,514,238,52,'white')+text(495,547,'S3',23,650,'ink','middle')
+    b+=rect(50,514,294,52,'white')+text(197,538,'Prometheus / Grafana',19,650,'ink','middle')+text(197,557,'Supervision du lab' if fr else 'Lab monitoring',15,500,'muted','middle')
+    b+=text(340,614,'Laboratoire de formation · pas un site client' if fr else 'Training lab · not a customer deployment',18,500,'muted','middle')
+    save('quickdata-infra',L,title,'Terraform et Ansible préparent la configuration AWS; Traefik, NocoDB et PostgreSQL; sauvegardes S3 et observabilité.' if fr else 'Terraform and Ansible prepare AWS; Traefik, NocoDB and PostgreSQL; S3 backups and monitoring.',b,637)
+
+def apporgappr_flow(L):
+    fr=L=='fr'; title='AppOrgappr : organiser les fichiers' if fr else 'AppOrgappr: organise files'
+    b=titlebar(title,'Règles et protections' if fr else 'Rules and safeguards')
+    b+=box(80,107,520,70,'Dossiers et fichiers' if fr else 'Folders and files','Sélection et règles configurables' if fr else 'Selection and configurable rules','file')
+    b+=line(340,177,340,213,True)
+    b+=box(80,220,520,70,'Règles de traitement' if fr else 'Processing rules','Protections contre les erreurs' if fr else 'Overwrite and deletion safeguards','check','pale')
+    b+=path('M340 290 V314 H195 V351',True)+path('M340 314 H503 V351',True)
+    b+=group(27,358,336,163,'pale','jade')+group(385,358,268,163,'white','border')
+    b+=text(195,387,'ACTIONS LOCALES' if fr else 'LOCAL ACTIONS',18,700,'jade','middle')
+    b+=text(195,427,'Tri · déplacement' if fr else 'Sort · move',23,650,'ink','middle')+text(195,465,'Archivage · suppression' if fr else 'Archive · delete',20,550,'ink','middle')
+    b+=text(519,387,'OPTION' if fr else 'OPTIONAL',18,700,'muted','middle')
+    b+=icon(503,401,'file')+text(519,462,'FTP / SFTP',23,650,'ink','middle')
+    b+=text(340,559,'Application desktop · opérations paramétrables' if fr else 'Desktop application · configurable actions',17,500,'muted','middle')
+    save('apporgappr-flow',L,title,'Les règles et protections s’appliquent aux opérations locales et aux transferts optionnels.' if fr else 'Rules and safeguards apply to local actions and optional transfers.',b,584)
+
+def s1000d_flow(L):
+    fr=L=='fr'; title='Du XML à la documentation' if fr else 'From XML to documentation'
+    b=titlebar(title,'Prototype S1000D' if fr else 'S1000D prototype')
+    b+=box(80,106,520,70,'Modules XML S1000D','Documents structurés' if fr else 'Structured documents','file')
+    b+=line(340,176,340,217,True)
+    b+=group(60,224,560,148,'pale','jade')+text(340,251,'CONTRÔLES' if fr else 'CHECKS',18,700,'jade','middle')
+    b+=rect(78,267,245,80,'white')+text(200,299,'XSD',23,650,'ink','middle')+text(200,325,'Structure' if fr else 'Structure',18,500,'muted','middle')
+    b+=rect(357,267,245,80,'white')+text(479,299,'BREX / Schematron',21,650,'ink','middle')+text(479,325,'Règles documentaires' if fr else 'Document rules',17,500,'muted','middle')
+    b+=path('M340 372 V397 H179 V431',True)+path('M340 397 H501 V431',True)
+    b+=rect(35,438,288,94,'white')+text(179,474,'HTML / PDF',25,700,'ink','middle')+text(179,504,'Generation' if not fr else 'Génération',19,500,'muted','middle')
+    b+=rect(357,438,288,94,'white')+text(501,474,'API FastAPI',25,700,'ink','middle')+text(501,504,'Consultation / statuts' if fr else 'Access / status',18,500,'muted','middle')
+    b+=text(340,565,'Prototype fonctionnel · schéma simplifié' if fr else 'Working prototype · simplified workflow',18,500,'muted','middle')
+    save('s1000d-flow',L,title,'Modules XML, contrôles XSD et BREX/Schematron, génération et consultation.' if fr else 'XML modules, XSD and BREX/Schematron checks, generation and access.',b,591)
+
+def devlauncher_flow(L):
+    fr=L=='fr'; title='Devlauncher : piloter en local' if fr else 'Devlauncher: local control'
+    b=titlebar(title,'Prototype d’orchestration' if fr else 'Orchestration prototype')
+    b+=box(80,106,520,76,'Panneau de pilotage' if fr else 'Dashboard','Projets et commandes' if fr else 'Projects and commands','browser')
+    b+=line(340,182,340,227,True)+text(354,209,'Lancement' if fr else 'Start',18,500,'muted')
+    b+=group(40,234,600,258,'pale','jade')+text(60,262,'ENVIRONNEMENT LOCAL' if fr else 'LOCAL ENVIRONMENT',18,700,'jade')
+    b+=box(70,278,500,70,'Agent local' if fr else 'Local agent','Exécution et supervision' if fr else 'Execution and monitoring','code')
+    b+=line(340,348,340,389,True)
+    b+=box(70,396,500,70,'Docker / Compose','Services et commandes' if fr else 'Services and commands','layers')
+    b+=path('M570 313 H615 V144 H605',True)
+    b+=text(600,228,'État' if fr else 'Status',16,600,'jade','end')
+    b+=text(340,526,'Schéma fonctionnel · prototype local' if fr else 'Functional diagram · local prototype',18,500,'muted','middle')
+    save('devlauncher-flow',L,title,'Le panneau lance des commandes via un agent local dans un environnement Docker et suit leur état.' if fr else 'The dashboard starts commands through a local agent in a Docker environment and monitors their status.',b,552)
+
+def mpa2s_infra(L):
+    fr=L=='fr'; title='MPA2S : site et messagerie' if fr else 'MPA2S: website and email'
+    b=titlebar(title,'Hébergement statique et formulaire de contact' if fr else 'Static hosting and contact form')
+    b+=rect(40,105,600,70,'white')+text(340,132,'Domaine client / DNS' if fr else 'Client domain / DNS',24,650,'ink','middle')+text(340,157,'Squarespace • enregistrements DNS' if fr else 'Squarespace • DNS records',18,500,'muted','middle')
+    b+=path('M340 175 V195 H190 V243',True)+text(200,218,'Site web' if fr else 'Website',17,600,'muted')
+    b+=path('M340 195 H508 V243',True)+text(518,218,'MX',17,600,'muted')
+    b+=group(28,250,324,335,'pale','jade')+group(376,250,276,335,'white','border')
+    b+=text(190,278,'SITE & FORMULAIRE' if fr else 'SITE & FORM',18,700,'jade','middle')
+    b+=text(514,278,'MESSAGERIE' if fr else 'EMAIL',18,700,'ink','middle')
+    b+=rect(45,294,290,80,'white')+text(190,324,'GitHub Pages',24,650,'ink','middle')+text(190,351,'Site vitrine statique' if fr else 'Static brochure website',17,500,'muted','middle')
+    b+=line(190,374,190,430,True)+text(203,405,'Formulaire' if fr else 'Form submission',17,600,'muted')
+    b+=rect(45,437,290,88,'white')+text(190,470,'Google Apps Script',22,650,'ink','middle')+text(190,498,'Traite la demande' if fr else 'Processes submission',17,500,'muted','middle')
+    b+=rect(393,294,242,80,'white')+text(514,324,'Google Workspace',20,650,'ink','middle')+text(514,351,'Messagerie du domaine' if fr else 'Domain email service',17,500,'muted','middle')
+    b+=line(514,374,514,430,True)+text(527,405,'Alias',17,600,'muted')
+    b+=rect(393,437,242,88,'white')+text(514,470,'Gmail',24,650,'ink','middle')+text(514,498,'Boîte de contact' if fr else 'Contact mailbox',17,500,'muted','middle')
+    # Separate form submission from DNS and mail routing. Only Apps Script sends the form message.
+    b+=path('M190 525 V563 H514 V531',True)
+    b+=rect(237,541,230,32,'white','border',7)+text(352,563,'Message du formulaire' if fr else 'Message from form',16,600,'jade','middle')
+    b+=text(340,616,'Schéma d’architecture · pas une preuve d’envoi' if fr else 'Architecture diagram · not proof of delivery',17,500,'muted','middle')
+    save('mpa2s-infra',L,title,'Le DNS du domaine relie le site GitHub Pages et la messagerie Google Workspace. Le formulaire transmet les données à Apps Script qui envoie le message à la boîte Gmail.' if fr else 'Domain DNS connects GitHub Pages and Google Workspace mail. The contact form submits data to Apps Script, which emails the Gmail mailbox.',b,641)
+
 for L in ('fr','en'):
-    for maker in (reader,xml,culture,solution,coursite,odoo_result):
+    for maker in (reader,xml,culture,solution,coursite,odoo_result,invoice_components,culture_infra,quickdata_infra,apporgappr_flow,s1000d_flow,devlauncher_flow,mpa2s_infra):
         maker(L)
 print('Generated',len(list(OUT.glob('*.svg'))),'SVG files')
