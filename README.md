@@ -30,3 +30,17 @@ Ces tests ne remplacent pas la recette visuelle sur navigateur réel.
 GitHub Pages : branche `main`, dossier racine. [Portfolio](https://gooseppr.github.io/portfolio-it/).
 
 🥭 Fait avec attention.
+
+## Français et anglais
+
+`index.html` est la page française de référence. `index.en.html` est sa version anglaise statique, avec traduction des données de parcours, projets, compétences et détails située dans `content/en.json`. Les visiteurs passent d'une version à l'autre via FR/EN, sans dépendance de traduction en ligne.
+
+Après modification du contenu ou des composants, mettre la traduction à jour puis lancer :
+
+```sh
+node scripts/build-en.cjs
+node scripts/build-en.cjs --check
+node --test tests/portfolio.test.cjs
+```
+
+Schémas SVG bilingues : `python3 scripts/generate-diagrams.py`. Voir [conventions visuelles et preuve de démonstration](docs/VISUALS.md).

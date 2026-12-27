@@ -1,0 +1,1390 @@
+{
+  "XP": [
+    {
+      "type": "salarie",
+      "side": "left",
+      "period": "Oct 2026 — Present",
+      "role": "Cloud Support Technician",
+      "company": "Scaleway",
+      "location": "France",
+      "context": "Elite Support · Cloud infrastructure and dedicated servers",
+      "desc": "Technical customer support for cloud services and dedicated infrastructure. Incident investigation, context clarification and coordination with technical teams.",
+      "missions": [
+        "Incident diagnosis and follow-up for instances, dedicated servers, networks and storage services",
+        "Analysis of symptoms, configuration, logs and metrics to isolate possible causes",
+        "Guiding customers through checks and resolution of technical issues",
+        "Documented escalation and follow-up with technical teams when necessary",
+        "Knowledge capture and deeper understanding of cloud products"
+      ],
+      "tags": [
+        "Scaleway",
+        "Cloud",
+        "Linux",
+        "Networking",
+        "Storage",
+        "Technical support"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "right",
+      "period": "Jun 2023 — Aug 2025",
+      "role": "Application Support Technician",
+      "company": "Delsey Paris",
+      "location": "Survilliers",
+      "context": "International luggage group · France, Spain, Italy, China",
+      "desc": "L1/L2 support for Microsoft Dynamics 365 Business Central for approximately 100 users across four countries (10–30 tickets per day). Liaison between business teams, IT and external partners, with a strong focus on knowledge bases and procedures.",
+      "missions": [
+        "L1/L2 functional and technical support for approximately 100 users (France, Spain, Italy, China)",
+        "Incident analysis, bug reproduction and diagnosis with developers",
+        "Functional tests, acceptance testing and regression testing of changes (batch jobs: orders, stock, tracking)",
+        "Work on application servers and SQL Server databases",
+        "Monitoring FTP/SFTP, EDI and inter-application exchanges",
+        "Master data replication (staging company to operational companies FR/ES/IT/CN) and intercompany transfers with stock adjustments",
+        "Monitoring product PIM/PDM imports (fed by manufacturing in China): tracking issues and improving data reliability",
+        "Integration with the spare-parts management tool (GStock)",
+        "Access management, configuration and application settings",
+        "Plugin debugging and investigation of application behaviour",
+        "PowerShell automation: archiving, reporting from logs and generation of test data",
+        "Coordination between business teams, technical teams and external partners",
+        "Collaboration with retail teams outside Business Central on Cegid POS: stock, sales data feeds and communication between Cegid and ERP",
+        "Helping restructure the support team SharePoint workspaces (procedures, documentation)",
+        "User training and support"
+      ],
+      "tags": [
+        "Business Central",
+        "PowerShell",
+        "SQL Server",
+        "ERP",
+        "Document management",
+        "L1/L2 support"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "left",
+      "period": "Feb 2023 — Jun 2023",
+      "role": "Support & After-Sales Service Manager",
+      "company": "Orosound",
+      "location": "Paris",
+      "context": "French manufacturer of professional audio headsets",
+      "desc": "End-to-end technical support for professional audio headsets and their software (Windows/macOS). Ticketing, bug reproduction and after-sales logistics.",
+      "missions": [
+        "B2B/B2C ticketing and incidents via Freshdesk",
+        "Functional and compatibility testing (Teams, Zoom, softphones)",
+        "Log analysis and hardware vs software diagnosis",
+        "After-sales service and product return logistics management",
+        "Rebuilding support documentation in Notion (bringing procedures, issue tracking and Kanban in-house)"
+      ],
+      "tags": [
+        "Freshdesk",
+        "Functional testing",
+        "After-sales service",
+        "Notion",
+        "Windows/macOS"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "right",
+      "period": "Oct 2022 — Feb 2023",
+      "role": "Software Support Technician",
+      "company": "CPI Software",
+      "location": "Croissy-sur-Seine",
+      "context": "Financial software publisher and banking solutions provider",
+      "desc": "L1 support for the Cubicus treasury management solution. Log analysis, SQL queries and securing banking exchanges.",
+      "missions": [
+        "Remote customer support and incident resolution",
+        "Diagnosis through log analysis and SQL queries",
+        "Configuration of payment and treasury modules",
+        "Managing certificates and security keys for banking exchanges (EBICS, SWIFT)",
+        "Customer training and documentation writing"
+      ],
+      "tags": [
+        "SQL",
+        "Log analysis",
+        "Finance",
+        "Cubicus",
+        "EBICS/SWIFT"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "left",
+      "period": "Sep 2020 — Sep 2022",
+      "role": "Technical Writer",
+      "company": "SNCF Voyageurs",
+      "location": "Saint-Denis",
+      "context": "National rail operator · Technicentre du Landy · Work-study placement",
+      "desc": "Authoring S1000D XML maintenance modules, designing user guides and automating tasks with VBA.",
+      "missions": [
+        "Authoring S1000D XML maintenance modules",
+        "Designing user guides and training materials",
+        "Preparing control documents (NPAI, DA, BASL)",
+        "VBA automation: bulk updates of version numbers in XML modules delivered by an external supplier",
+        "Structuring documentation in accordance with the BASL reference framework"
+      ],
+      "tags": [
+        "XML/S1000D",
+        "VBA",
+        "MadCap Flare",
+        "Documentation",
+        "Rail"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "right",
+      "period": "Nov 2019 — Aug 2020",
+      "role": "Parts Catalogue Specialist",
+      "company": "Studia",
+      "location": "Île-de-France",
+      "context": "Technical engineering consultancy",
+      "desc": "Analysis of mechanical and electrical drawings, drafting illustrations and creating spare-parts catalogues.",
+      "missions": [
+        "Analysis of mechanical and electrical drawings",
+        "Analysis of associated 3D models",
+        "Creating and updating spare-parts catalogues",
+        "Integrating and managing references in databases"
+      ],
+      "tags": [
+        "CATIA",
+        "SolidWorks",
+        "Technical documentation",
+        "Parts cataloguing"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "left",
+      "period": "Feb 2019 — Oct 2019",
+      "role": "Aircraft Maintenance Consultant",
+      "company": "Takoma / Dassault Aviation",
+      "location": "Île-de-France",
+      "context": "FCA consultant for Dassault Aviation",
+      "desc": "Reviewing invoice coverage against warranty contracts for Dassault Aviation.",
+      "missions": [
+        "Reviewing invoice coverage under warranty contracts",
+        "Reporting and tracking warranty cases"
+      ],
+      "tags": [
+        "Aviation",
+        "Dassault",
+        "Warranty",
+        "Analysis"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "right",
+      "period": "Jun 2018 — Dec 2018",
+      "role": "Production Team Leader",
+      "company": "Sitour",
+      "location": "Île-de-France",
+      "context": "Production & logistics",
+      "desc": "Production planning and management of a materials-handling team.",
+      "missions": [
+        "Scheduling manufacturing orders",
+        "Managing a team of 8 to 10 materials handlers",
+        "Managing raw material stocks"
+      ],
+      "tags": [
+        "Management",
+        "Production",
+        "Planning"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "left",
+      "period": "Sep 2017 — Mar 2018",
+      "role": "Inventory Management Assistant",
+      "company": "Torregiani",
+      "location": "Île-de-France",
+      "context": "Inventory & material flows",
+      "desc": "Inventory management using Cegid, monitoring inbound and outbound flows and stocktaking.",
+      "missions": [
+        "Managing inventory using Cegid",
+        "Monitoring inbound and outbound flows",
+        "Store stocktaking"
+      ],
+      "tags": [
+        "Cegid",
+        "Inventory management",
+        "Stocktaking"
+      ]
+    },
+    {
+      "type": "salarie",
+      "side": "right",
+      "period": "Oct 2016 — Sep 2017",
+      "role": "Assistant Operations Manager",
+      "company": "Derichebourg Multiservices",
+      "location": "Île-de-France",
+      "context": "Multiservices & collection",
+      "desc": "Collection route planning and management of a team of drivers.",
+      "missions": [
+        "Planning collection routes",
+        "Tracking routes and waste collected",
+        "Managing a team of drivers"
+      ],
+      "tags": [
+        "Management",
+        "Planning",
+        "Operations"
+      ]
+    }
+  ],
+  "FORMATIONS": [
+    {
+      "featured": true,
+      "year": "Oct 2025 — Jun 2026",
+      "title": "DevOps Systems Administrator",
+      "school": "La Capsule · Paris · RNCP level 6 qualification",
+      "desc": "Intensive hands-on training covering Linux environments, containerisation, orchestration, CI/CD, monitoring and infrastructure security.",
+      "missions": [
+        "Linux system administration",
+        "Containerisation with Docker and Docker Compose",
+        "Kubernetes orchestration",
+        "CI/CD pipelines with GitHub Actions and GitLab",
+        "Infrastructure as Code with Ansible and Terraform",
+        "Monitoring with Prometheus, Loki and Grafana",
+        "Security with BunkerWeb and CrowdSec",
+        "Reverse proxies Nginx and Traefik"
+      ],
+      "skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Ansible",
+        "Terraform",
+        "Vagrant",
+        "AWS",
+        "Prometheus",
+        "Loki",
+        "Grafana",
+        "Nginx",
+        "Traefik",
+        "GitHub Actions",
+        "BunkerWeb",
+        "CrowdSec",
+        "DevContainers",
+        "Shell scripting"
+      ]
+    },
+    {
+      "featured": true,
+      "year": "Oct 2024 — Jan 2025",
+      "title": "Data Analyst",
+      "school": "DataBird",
+      "desc": "Data training focused on modelling, storage and database administration, from advanced SQL to visualisation.",
+      "missions": [
+        "Advanced SQL and query optimisation",
+        "Data modelling (Merise, logical and physical data models)",
+        "PostgreSQL administration",
+        "Python for data (Pandas, NumPy)",
+        "Visualisation with Power BI",
+        "Introduction to Dataverse",
+        "Exploratory analysis and dashboards"
+      ],
+      "skills": [
+        "Advanced SQL",
+        "PostgreSQL",
+        "Data modelling",
+        "Pandas",
+        "Python for data",
+        "Power BI",
+        "Dataverse",
+        "Visualisation"
+      ]
+    },
+    {
+      "featured": false,
+      "year": "2020 — 2021",
+      "title": "Professional Bachelor’s Degree in Communication & Technical Writing",
+      "school": "Université de Paris · SNCF work-study placement",
+      "desc": "Professional bachelor’s degree focused on structured technical writing, specialised tools and industrial documentation standards.",
+      "missions": [
+        "Writing and structuring technical documents",
+        "S1000D standard for maintenance documentation",
+        "MadCap Flare and Adobe FrameMaker tools",
+        "XPath for XML manipulation",
+        "Final-year project during SNCF work-study placement"
+      ],
+      "skills": [
+        "XML/S1000D",
+        "MadCap Flare",
+        "FrameMaker",
+        "Technical writing",
+        "XPath",
+        "Document structuring"
+      ]
+    },
+    {
+      "featured": false,
+      "year": "2014 — 2016",
+      "title": "BTS (Higher Technical Diploma) in Engineering Technical Assistance",
+      "school": "Lycée Jacquard · Paris",
+      "desc": "Technical diploma focused on industry and engineering design, with foundations in 3D modelling, project management and technical analysis.",
+      "missions": [
+        "3D modelling with SolidWorks and CATIA",
+        "Technical and systems analysis",
+        "Project management and industrial documentation"
+      ],
+      "skills": [
+        "SolidWorks",
+        "CATIA",
+        "Technical analysis",
+        "Project management"
+      ]
+    },
+    {
+      "featured": false,
+      "year": "2011 — 2013",
+      "title": "STI2D Technological Baccalaureate — Digital Information Systems",
+      "school": "Lycée Le Corbusier · Aubervilliers",
+      "desc": "Technological baccalaureate focused on digital systems, electronics and sustainable development.",
+      "missions": [
+        "Digital systems",
+        "Applied electronics",
+        "Sustainable development and eco-design"
+      ],
+      "skills": [
+        "Digital systems",
+        "Electronics",
+        "Sustainable development"
+      ]
+    }
+  ],
+  "PROJETS_FREELANCE": [
+    {
+      "wide": true,
+      "badge": "freelance",
+      "category": "Freelance assignment",
+      "icon": "🌐",
+      "type": "Freelance · Client brochure website",
+      "name": "MPA2S — Brochure website",
+      "desc": "Brochure website for an automatic-door installation company. Challenge: contact forms do not work natively on static sites. Bespoke solution using a Google Apps Script web app.",
+      "stack": [
+        "GitHub Pages",
+        "Google Apps Script",
+        "Google Workspace",
+        "Squarespace",
+        "DNS"
+      ],
+      "missions": [
+        "Static brochure website hosted on GitHub Pages (source versioned on GitHub), with a custom domain",
+        "Handling the static-site limitation via a Google Apps Script web app",
+        "Processing form submissions and sending them to the contact mailbox",
+        "Google Workspace: creation of the contact email alias",
+        "DNS configuration on Squarespace: client domain points to GitHub Pages for the website and Google Workspace for email (MX, SPF, DKIM)"
+      ],
+      "status": "Delivered · live",
+      "proof": [
+        "Website in production",
+        "Working contact form",
+        "Operational domain and email"
+      ]
+    },
+    {
+      "wide": true,
+      "badge": "freelance",
+      "category": "Freelance assignment",
+      "icon": "🤖",
+      "type": "Freelance · Customer support & applied AI",
+      "name": "Orosound — After-sales management & tailored AI",
+      "desc": "Customer support and service assignment, progressively automated using AI supported by a product-specific knowledge base. A knowledge base, decision tree and n8n automation use that knowledge to process tickets with a controlled response tone. Humans retain control of complex cases.",
+      "stack": [
+        "n8n",
+        "Knowledge base",
+        "Freshdesk",
+        "Python",
+        "SQLite"
+      ],
+      "missions": [
+        "Daily B2B/B2C customer after-sales support",
+        "Structured product knowledge base (decision tree)",
+        "n8n automation using the knowledge base to process tickets",
+        "Customising response tone and style",
+        "Centralised dashboard (tickets, shipments, actions)"
+      ],
+      "status": "In production · ongoing assignment",
+      "proof": [
+        "AI-assisted handling of routine tickets",
+        "Living and continuously enriched knowledge base",
+        "Human-in-the-loop approach for complex cases"
+      ]
+    },
+    {
+      "wide": false,
+      "badge": "freelance",
+      "category": "Freelance assignment",
+      "icon": "📘",
+      "type": "Freelance · Training",
+      "name": "FrameMaker training",
+      "desc": "Adobe FrameMaker training for structured technical documentation. Teaching a demanding tool used in industrial environments.",
+      "stack": [
+        "Adobe FrameMaker",
+        "Technical documentation"
+      ],
+      "missions": [
+        "Delivering training sessions",
+        "Getting familiar with the interface",
+        "Document templates and styles",
+        "Publishing workflows"
+      ],
+      "status": "Assignments completed",
+      "proof": [
+        "Sessions delivered to professionals",
+        "Structured teaching materials"
+      ]
+    },
+    {
+      "wide": false,
+      "badge": "freelance",
+      "category": "Freelance assignment",
+      "icon": "📐",
+      "type": "Freelance · Specialist training",
+      "name": "S1000D training",
+      "desc": "Training in S1000D, the documentation standard used in aviation, defence and heavy industry. Knowledge gained through a work-study placement at SNCF and passed on in training through practical exercises.",
+      "stack": [
+        "S1000D",
+        "XML",
+        "MadCap Flare",
+        "XPath"
+      ],
+      "missions": [
+        "The S1000D standard and its context (aviation / defence / railway)",
+        "Structure of Data Modules and Publications",
+        "S1000D-compliant XML markup",
+        "Practical exercises using maintenance documents"
+      ],
+      "status": "Assignments completed",
+      "proof": [
+        "Training sessions delivered",
+        "Exercises on Data Modules and maintenance documents"
+      ]
+    }
+  ],
+  "PROJETS_PERSO": [
+    {
+      "featured": true,
+      "wide": true,
+      "icon": "📄",
+      "category": "Personal project",
+      "type": "Interoperability · E-invoicing",
+      "name": "Electronic invoice reader",
+      "desc": "A free tool that makes the data in a Factur-X, UBL or CII invoice readable. The core work: understanding formats, structuring information and testing reading scenarios.",
+      "stack": [
+        "XML",
+        "Factur-X",
+        "UBL",
+        "CII",
+        "JavaScript",
+        "QA"
+      ],
+      "missions": [
+        "Reading Factur-X PDF or XML invoices in the browser",
+        "Structured display of parties, lines, amounts and taxes",
+        "Testing reading scenarios with sample files"
+      ],
+      "status": "Public reader · no regulatory validation",
+      "proof": [
+        "Local browser processing: no document upload",
+        "Test suites and acceptance testing using fictional invoices",
+        "The separate validation engine remains undistributed"
+      ],
+      "url": "https://facture.ppr-solution.fr/",
+      "linkLabel": "Try the reader"
+    },
+    {
+      "featured": true,
+      "wide": false,
+      "icon": "🧩",
+      "category": "Personal project",
+      "type": "XML · Data integration",
+      "name": "PPR-XML — Integration workbench",
+      "desc": "Local workbench for checking, transforming and extracting XML data. It explores real needs in ERP integration, documentation and improving the reliability of data exchanges.",
+      "stack": [
+        "XML",
+        "XSD",
+        "XPath",
+        "XSLT",
+        "Python",
+        "CSV/XLSX"
+      ],
+      "missions": [
+        "Structural validation, mapping and transformations",
+        "Extraction and issue reports before import",
+        "Traceability of runs and deliverables, local processing"
+      ],
+      "status": "Local workbench · tested demonstrations",
+      "proof": [
+        "Demonstration on ten fictional rows: five usable candidates and five issues set aside",
+        "Price import into an Odoo test database: one update and four creations; repeated run without duplicates",
+        "No client deployment or certification claimed"
+      ]
+    },
+    {
+      "featured": true,
+      "wide": false,
+      "icon": "🌍",
+      "category": "Personal project",
+      "type": "Cultural data · Heritage",
+      "name": "PPR-Culture — Atlas & heritage",
+      "desc": "Cultural discovery atlas connecting territory, geography and heritage. The documentation component is a practical application of XML interoperability to museum records.",
+      "stack": [
+        "XML",
+        "LIDO",
+        "XSLT",
+        "SVG",
+        "Mapping",
+        "Next.js"
+      ],
+      "missions": [
+        "Exploring territories on an interactive globe",
+        "Transforming public heritage records into LIDO and checking their structure",
+        "Distinguishing places of creation, conservation and documented movements"
+      ],
+      "status": "Web prototype · evolving",
+      "proof": [
+        "Pilot on a sample of public records that were checked or quarantined",
+        "SVG visualisations of provenance and place roles, without inventing coordinates",
+        "The globe and provenance diagrams remain complementary views"
+      ],
+      "url": "https://ppr-culture.vercel.app/patrimoine",
+      "linkLabel": "Explore the heritage atlas"
+    },
+    {
+      "featured": true,
+      "wide": false,
+      "icon": "🛠️",
+      "category": "Personal project",
+      "type": "Web · Infrastructure & teaching",
+      "name": "PPR-Solution — Technical assistance",
+      "desc": "Website and educational content about hosting, domains, DNS, HTTPS and simple web solutions. Showing both how to solve a problem and how to understand it.",
+      "stack": [
+        "GitHub Pages",
+        "DNS",
+        "HTTPS",
+        "Apps Script",
+        "SVG"
+      ],
+      "missions": [
+        "Creating and maintaining a static technical-assistance website",
+        "Documenting hosting problems and their solutions",
+        "Explaining architectures and alternatives through reusable diagrams"
+      ],
+      "status": "Public website · evolving services and content",
+      "proof": [
+        "Published technical articles",
+        "Static-site form and automated delivery",
+        "Focus on simplicity, reliability and operating cost"
+      ],
+      "url": "https://ppr-solution.fr/",
+      "linkLabel": "Explore the website"
+    },
+    {
+      "featured": true,
+      "wide": false,
+      "icon": "📚",
+      "category": "Learning tool",
+      "type": "Training · Documentation",
+      "name": "Coursite — Training materials",
+      "desc": "Library of structured technical content designed for learning, practising and teaching. It builds on my training assignments and my interest in educational diagrams and animations.",
+      "stack": [
+        "Jekyll",
+        "Markdown",
+        "Python",
+        "GitHub Pages"
+      ],
+      "missions": [
+        "Structuring progressive learning paths and modules",
+        "Organising course materials and reusable examples",
+        "Exploring visual teaching: SVG diagrams and animation to support explanations"
+      ],
+      "status": "Educational website · ongoing evolution",
+      "proof": [
+        "Structured learning paths and training materials",
+        "Static publishing and modular organisation",
+        "Advanced animation and diagrams are an area for further development"
+      ],
+      "url": "https://github.com/Gooseppr/GevOps_LC",
+      "linkLabel": "View the public repository"
+    },
+    {
+      "wide": true,
+      "icon": "☁️",
+      "category": "Training project",
+      "type": "Cloud · DevOps",
+      "name": "QuickData / NocoDB on AWS",
+      "desc": "Automated infrastructure for a data- and automation-oriented cloud environment, covering provisioning, containers, routing, databases and observability. A training lab, distinct from professional DevOps experience.",
+      "stack": [
+        "AWS",
+        "Terraform",
+        "Ansible",
+        "Docker Swarm",
+        "Traefik",
+        "PostgreSQL",
+        "S3",
+        "Prometheus",
+        "Grafana"
+      ],
+      "missions": [
+        "Automated provisioning on AWS",
+        "Containerised deployment and routing",
+        "PostgreSQL database and S3 backups",
+        "Observability with Prometheus/Grafana"
+      ],
+      "status": "Infrastructure deployed and verified on AWS",
+      "proof": [
+        "AWS resources provisioned with Terraform",
+        "Machine configuration through Ansible roles",
+        "NocoDB/PostgreSQL orchestration with Docker Swarm",
+        "Automated PostgreSQL backups to S3",
+        "Monitoring with Prometheus / Grafana / Loki",
+        "GitLab CI/CD pipeline"
+      ]
+    },
+    {
+      "wide": true,
+      "icon": "🗂️",
+      "category": "Personal project",
+      "type": "Desktop App · QA",
+      "name": "AppOrgappr",
+      "desc": "PySide6 desktop application for file management, with automated sorting, moving, deletion and archiving; FTP/SFTP transfers are integrated as a move option.",
+      "stack": [
+        "Python",
+        "PySide6",
+        "FastAPI",
+        "FTP/SFTP",
+        "PyTest",
+        "Windows"
+      ],
+      "missions": [
+        "Local file management: sorting, moving, deletion and archiving",
+        "Configurable processing rules based on folders and file types",
+        "Optional FTP/SFTP transfers as part of file moves",
+        "Protection against deletion and overwriting"
+      ],
+      "status": "Usable version",
+      "proof": [
+        "Built-in sorting and archiving rules",
+        "Built-in safety protection",
+        "Windows Task Scheduler",
+        "78 automated tests"
+      ]
+    },
+    {
+      "wide": false,
+      "icon": "📄",
+      "category": "Personal project",
+      "type": "Technical documentation",
+      "name": "S1000D / XML pipeline",
+      "desc": "Document production pipeline based on XML/S1000D standards, with XSD validation, BREX/Schematron rules, HTML/PDF generation and a consultation API.",
+      "stack": [
+        "XML",
+        "XSD",
+        "Schematron",
+        "FastAPI",
+        "Python",
+        "HTML/PDF"
+      ],
+      "missions": [
+        "XML structure validation",
+        "Document compliance rules",
+        "Document generation",
+        "Consultation API and document statuses"
+      ],
+      "status": "Working prototype",
+      "proof": [
+        "XSD validation and BREX rules",
+        "HTML/PDF outputs",
+        "Document API",
+        "Business-oriented use"
+      ]
+    },
+    {
+      "wide": false,
+      "icon": "🧰",
+      "category": "Personal project",
+      "type": "DevOps Tooling",
+      "name": "devlauncher",
+      "desc": "Local control panel for launching and monitoring development commands using a local agent, Docker and a reproducible environment.",
+      "stack": [
+        "Docker",
+        "Docker Compose",
+        "Python",
+        "Flask",
+        "SQLite"
+      ],
+      "missions": [
+        "Multi-service orchestration",
+        "Local monitoring agent",
+        "Project and pipeline management",
+        "Tool import/export"
+      ],
+      "status": "Working prototype",
+      "proof": [
+        "Clear local architecture",
+        "Docker orchestration",
+        "Dedicated agent",
+        "User documentation"
+      ]
+    },
+    {
+      "wide": false,
+      "icon": "🎵",
+      "category": "Prototype",
+      "type": "Web prototype",
+      "name": "Music App",
+      "desc": "Web prototype around the music experience (interface, authentication, third-party service integration). Development stopped because operating costs became too high.",
+      "stack": [
+        "Node.js",
+        "Express",
+        "React",
+        "MySQL"
+      ],
+      "missions": [
+        "Music web interface",
+        "Authentication and sessions",
+        "Third-party API integration",
+        "Content visualisation"
+      ],
+      "status": "Stopped · too costly",
+      "proof": [
+        "Working web application",
+        "Organised routes and back end",
+        "Iterated versions"
+      ]
+    }
+  ],
+  "SKILL_DATA": [
+    {
+      "name": "Scaleway",
+      "family": "devops",
+      "domain": "Cloud",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise"
+      ],
+      "contexts": [
+        "Cloud support and dedicated servers",
+        "Diagnosis and customer guidance"
+      ]
+    },
+    {
+      "name": "Networking & connectivity",
+      "family": "devops",
+      "domain": "Infrastructure",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise",
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "Cloud support",
+        "IP, DNS, connectivity"
+      ]
+    },
+    {
+      "name": "Cloud storage",
+      "family": "devops",
+      "domain": "Infrastructure",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise",
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "Cloud support",
+        "Block / object storage"
+      ]
+    },
+    {
+      "name": "Incident diagnosis",
+      "family": "itsm",
+      "domain": "Technical support",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise"
+      ],
+      "contexts": [
+        "Scaleway",
+        "Delsey",
+        "Orosound",
+        "CPI Software"
+      ]
+    },
+    {
+      "name": "XSD / Schematron",
+      "family": "doc",
+      "domain": "XML validation",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "PPR-XML",
+        "E-invoicing",
+        "LIDO"
+      ]
+    },
+    {
+      "name": "XPath / XSLT",
+      "family": "doc",
+      "domain": "XML transformation",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets",
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "S1000D",
+        "PPR-XML",
+        "LIDO transformation"
+      ]
+    },
+    {
+      "name": "Factur-X / UBL / CII",
+      "family": "doc",
+      "domain": "Interoperability",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "Electronic invoice reader",
+        "Technical checks in a lab"
+      ]
+    },
+    {
+      "name": "Odoo",
+      "family": "erp",
+      "domain": "ERP",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets",
+        "En apprentissage"
+      ],
+      "contexts": [
+        "Price import demonstration",
+        "Mapping and repeat runs"
+      ]
+    },
+    {
+      "name": "Technical training",
+      "family": "pedago",
+      "domain": "Knowledge sharing",
+      "level": "Missions freelance",
+      "tags": [
+        "Missions freelance",
+        "Utilisé en entreprise"
+      ],
+      "contexts": [
+        "S1000D and FrameMaker training",
+        "User support and guidance"
+      ]
+    },
+    {
+      "name": "Documentation & teaching",
+      "family": "pedago",
+      "domain": "Knowledge sharing",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise",
+        "Missions freelance",
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "SNCF",
+        "Delsey",
+        "S1000D training",
+        "Coursite"
+      ]
+    },
+    {
+      "name": "SVG & visualisation",
+      "family": "pedago",
+      "domain": "Visual learning",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets",
+        "En apprentissage"
+      ],
+      "contexts": [
+        "PPR-Solution",
+        "PPR-Culture: documentation diagrams",
+        "Further animation learning"
+      ]
+    },
+    {
+      "name": "Interface animation",
+      "family": "pedago",
+      "domain": "Visual exploration",
+      "level": "En apprentissage",
+      "tags": [
+        "En apprentissage"
+      ],
+      "contexts": [
+        "Interest in explanatory motion",
+        "Exploring SVG animations"
+      ]
+    },
+    {
+      "name": "Business Central",
+      "family": "erp",
+      "domain": "ERP",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise",
+        "En apprentissage"
+      ],
+      "contexts": [
+        "Support / business use (Delsey)",
+        "Self-directed study of development (AL, tables, reports)"
+      ]
+    },
+    {
+      "name": "PowerShell",
+      "family": "dev",
+      "domain": "Automation",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise"
+      ],
+      "contexts": [
+        "Support automation",
+        "Ops scripts"
+      ]
+    },
+    {
+      "name": "Python",
+      "family": "dev",
+      "domain": "Scripting",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets",
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "Personal projects",
+        "APIs",
+        "Automation"
+      ]
+    },
+    {
+      "name": "Linux",
+      "family": "devops",
+      "domain": "Systems",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise",
+        "Utilisé en formation",
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "Scaleway (diagnosis)",
+        "La Capsule",
+        "DevOps projects"
+      ]
+    },
+    {
+      "name": "Docker",
+      "family": "devops",
+      "domain": "Containerisation",
+      "level": "Utilisé en formation",
+      "tags": [
+        "Utilisé en formation",
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "DevOps projects",
+        "devlauncher"
+      ]
+    },
+    {
+      "name": "Docker Compose",
+      "family": "devops",
+      "domain": "Containerisation",
+      "level": "Utilisé en formation",
+      "tags": [
+        "Utilisé en formation",
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "Local dev",
+        "devlauncher"
+      ]
+    },
+    {
+      "name": "Docker Swarm",
+      "family": "devops",
+      "domain": "Containerisation",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "QuickData"
+      ]
+    },
+    {
+      "name": "Ansible",
+      "family": "devops",
+      "domain": "IaC",
+      "level": "Utilisé en formation",
+      "tags": [
+        "Utilisé en formation",
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "QuickData",
+        "infra automation"
+      ]
+    },
+    {
+      "name": "Terraform",
+      "family": "devops",
+      "domain": "IaC",
+      "level": "Utilisé en formation",
+      "tags": [
+        "Utilisé en formation",
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "QuickData",
+        "AWS provisioning"
+      ]
+    },
+    {
+      "name": "AWS",
+      "family": "devops",
+      "domain": "Cloud",
+      "level": "Utilisé en formation",
+      "tags": [
+        "Utilisé en formation",
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "QuickData",
+        "S3 backups"
+      ]
+    },
+    {
+      "name": "Traefik",
+      "family": "devops",
+      "domain": "Infra",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "Routing",
+        "QuickData"
+      ]
+    },
+    {
+      "name": "Prometheus",
+      "family": "devops",
+      "domain": "Monitoring",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets",
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "QuickData monitoring"
+      ]
+    },
+    {
+      "name": "Grafana",
+      "family": "devops",
+      "domain": "Monitoring",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets",
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "QuickData dashboards"
+      ]
+    },
+    {
+      "name": "GitLab CI/CD",
+      "family": "devops",
+      "domain": "CI/CD",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets",
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "QuickData"
+      ]
+    },
+    {
+      "name": "Git and GitLab",
+      "family": "devops",
+      "domain": "VCS",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "QuickData",
+        "Personal projects",
+        "Introduced at Delsey"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "family": "dev",
+      "domain": "Data",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets",
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "QuickData",
+        "Project DBs"
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "family": "dev",
+      "domain": "API",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "AppOrgappr API",
+        "S1000D API"
+      ]
+    },
+    {
+      "name": "n8n",
+      "family": "dev",
+      "domain": "Automation",
+      "level": "Missions freelance",
+      "tags": [
+        "Missions freelance",
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "Orosound freelance (after-sales automation)",
+        "Coursite"
+      ]
+    },
+    {
+      "name": "Google Apps Script",
+      "family": "dev",
+      "domain": "Automation",
+      "level": "Missions freelance",
+      "tags": [
+        "Missions freelance",
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "MPA2S freelance (form to email)",
+        "PPR-Solution"
+      ]
+    },
+    {
+      "name": "PyTest",
+      "family": "dev",
+      "domain": "Tests",
+      "level": "Utilisé dans mes projets",
+      "tags": [
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "AppOrgappr tests",
+        "CI pipelines"
+      ]
+    },
+    {
+      "name": "SQL",
+      "family": "dev",
+      "domain": "Data",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise",
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "CPI Software",
+        "Delsey (SQL Server)",
+        "DataBird",
+        "QuickData (PostgreSQL)"
+      ]
+    },
+    {
+      "name": "XML",
+      "family": "doc",
+      "domain": "Markup",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise",
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "SNCF (work-study placement)",
+        "S1000D project"
+      ]
+    },
+    {
+      "name": "S1000D",
+      "family": "doc",
+      "domain": "Documentation",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise",
+        "Utilisé dans mes projets"
+      ],
+      "contexts": [
+        "SNCF (work-study placement)",
+        "S1000D project"
+      ]
+    },
+    {
+      "name": "Freshdesk",
+      "family": "itsm",
+      "domain": "ITSM",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise"
+      ],
+      "contexts": [
+        "Orosound (ticketing)"
+      ]
+    },
+    {
+      "name": "Functional testing",
+      "family": "itsm",
+      "domain": "QA",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise"
+      ],
+      "contexts": [
+        "Delsey",
+        "Orosound"
+      ]
+    },
+    {
+      "name": "Log analysis",
+      "family": "itsm",
+      "domain": "Diagnosis",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise"
+      ],
+      "contexts": [
+        "L1/L2 support",
+        "Delsey",
+        "Orosound",
+        "Production troubleshooting"
+      ]
+    },
+    {
+      "name": "Inter-application flows (FTP/SFTP/EDI)",
+      "family": "itsm",
+      "domain": "Integration",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise"
+      ],
+      "contexts": [
+        "Delsey (EDI/FTP)",
+        "Flow monitoring",
+        "Batch processing"
+      ]
+    },
+    {
+      "name": "Power Platform",
+      "family": "erp",
+      "domain": "Power Platform",
+      "level": "Utilisé en entreprise",
+      "tags": [
+        "Utilisé en entreprise",
+        "En apprentissage"
+      ],
+      "contexts": [
+        "Delsey (Power Apps creation)",
+        "Self-directed learning"
+      ]
+    },
+    {
+      "name": "Power BI",
+      "family": "erp",
+      "domain": "Power Platform",
+      "level": "Utilisé en formation",
+      "tags": [
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "DataBird"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "family": "devops",
+      "domain": "CI/CD",
+      "level": "Utilisé en formation",
+      "tags": [
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "La Capsule (training)"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "family": "devops",
+      "domain": "Orchestration",
+      "level": "Utilisé en formation",
+      "tags": [
+        "Utilisé en formation"
+      ],
+      "contexts": [
+        "La Capsule (training)"
+      ]
+    }
+  ],
+  "FAMILIES": [
+    {
+      "id": "devops",
+      "label": "Cloud & Infrastructure",
+      "color": "#2D6A4F"
+    },
+    {
+      "id": "dev",
+      "label": "Languages & Automation",
+      "color": "#C8A96E"
+    },
+    {
+      "id": "itsm",
+      "label": "Support & QA",
+      "color": "#C1440E"
+    },
+    {
+      "id": "erp",
+      "label": "ERP & Business",
+      "color": "#4A6A8A"
+    },
+    {
+      "id": "doc",
+      "label": "XML & Standards",
+      "color": "#6A4A8A"
+    },
+    {
+      "id": "pedago",
+      "label": "Teaching & Visualisation",
+      "color": "#87663C"
+    }
+  ]
+}

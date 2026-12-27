@@ -17,7 +17,7 @@ const get = id => {
   return nodes.get(id);
 };
 const scope = vm.createContext({
-  document: {
+  document: {documentElement:{lang:"fr"},
     getElementById: get, addEventListener() {}, querySelectorAll: ()=>[],
     createElement: ()=>({ innerHTML:'', setAttribute(){} })
   },
@@ -76,4 +76,61 @@ test('competence families and freelance/apprentissage context are rendered', () 
   assert.match(markup,/Apprentissage/);
   evaluate("activeFilters.clear();renderSkills()");
   assert.match(get('skill-grid').innerHTML,/Scaleway/);
+});
+
+test('language switch, complete English view and corresponding SVG assets', () => {
+  const enSource=fs.readFileSync(path.join(__dirname,'..','index.en.html'),'utf8');
+  assert.match(source,/<html lang="fr">/);
+  assert.match(enSource,/<html lang="en">/);
+  assert.match(source,/class="lang-switch" href="index.en.html"/);
+  assert.match(enSource,/class="lang-switch" href="index.html"/);
+  assert.match(enSource,/rel="canonical" href="https:\/\/gooseppr.github.io\/portfolio-it\/index.en.html"/);
+  const local=new Map();
+  const g=id=>{
+    if(!local.has(id))local.set(id,{innerHTML:'',textContent:'',style:{},children:[],
+      classList:{add(){},remove(){},contains(){return true}},
+      querySelectorAll:()=>[], setAttribute(){}, focus(){}, appendChild(e){this.children.push(e)}});
+    return local.get(id);
+  };
+  const doc={
+    documentElement:{lang:'en'},body:{style:{}},getElementById:g,
+    querySelector:()=>g('focus-target'),querySelectorAll:()=>[],
+    addEventListener(){},createElement:()=>({innerHTML:'',setAttribute(){}})
+  };
+  const ctx=vm.createContext({document:doc,window:{innerWidth:390,addEventListener(){}},
+    IntersectionObserver:class{observe(){} unobserve(){}},setTimeout,clearTimeout});
+  vm.runInContext(enSource.match(/<script>([\s\S]*?)<\/script>/)[1],ctx);
+  assert.equal(vm.runInContext('XP.length',ctx),evaluate('XP.length'));
+  assert.equal(vm.runInContext('SKILL_DATA.length',ctx),evaluate('SKILL_DATA.length'));
+  assert.match(g('tl-xp').children[0].innerHTML,/Cloud Support Technician/);
+  assert.match(g('proj-featured-grid').innerHTML,/Electronic invoice reader/);
+  assert.match(g('proj-featured-grid').innerHTML,/invoice\.en\.svg/);
+  assert.match(g('skill-legend').innerHTML,/Professional experience/);
+  assert.doesNotMatch(g('skill-legend').innerHTML,/Utilisé en entreprise/);
+  vm.runInContext("openModal('projet',PROJETS_PERSO[1])",ctx);
+  assert.match(g('modal-body').innerHTML,/Verified demonstration result/);
+  assert.match(g('modal-body').innerHTML,/odoo-result\.en\.svg/);
+  assert.match(g('modal-body').innerHTML,/assets\/evidence\/odoo-demo\.json/);
+  assert.match(g('modal-body').innerHTML,/Illustration of the workflow, not a screenshot/);
+  vm.runInContext("openModal('projet',PROJETS_PERSO.find(p=>p.galleryId==='quickdata'))",ctx);
+  assert.match(g('modal-body').innerHTML,/<button type="button" class="modal-gallery-item"/);
+  assert.match(g('modal-body').innerHTML,/assets\/projects\/quickdata\/quickdata-grafana.png/);
+  assert.match(g('modal-body').innerHTML,/Open screenshot 1/);
+  assert.match(source,/galleryId:'quickdata'/);
+  assert.match(source,/Agrandir la capture/);
+
+  for(const lang of ['fr','en']){
+    for(const id of ['invoice','xml','culture','solution','coursite','odoo-result']){
+      const svg=fs.readFileSync(path.join(__dirname,'..','assets','diagrams',id+'.'+lang+'.svg'),'utf8');
+      assert.match(svg,/viewBox="/);
+      assert.match(svg,/<title id="/);
+      assert.match(svg,/<desc id="/);
+      assert.doesNotMatch(svg,/<script\b|\bhref="https?:/);
+    }
+  }
+  const p=JSON.parse(fs.readFileSync(path.join(__dirname,'..','assets','evidence','odoo-demo.json'),'utf8'));
+  assert.equal(p.input_rows,p.accepted_rows+p.held_rows);
+  assert.equal(p.after_import,p.after_replay);
+  assert.equal(p.duplicates_on_replay,0);
+  assert.equal(p.replay_equal,true);
 });
