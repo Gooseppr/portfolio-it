@@ -64,18 +64,31 @@ test('projects render in the intended independent groups', () => {
   assert.ok(!links.some(link=>/github.com\/Gooseppr\/(ppr-xml|e-facturation$|ppr-culture)/i.test(link)));
 });
 
-test('competence families and freelance/apprentissage context are rendered', () => {
-  assert.equal(evaluate('new Set(SKILL_DATA.map(s=>s.name)).size===SKILL_DATA.length'),true);
-  assert.equal(evaluate('SKILL_DATA.every(s=>FAMILIES.some(f=>f.id===s.family))'),true);
-  evaluate("activeFilters.add('pedago');renderSkills()");
+test('six compact practice areas, with real experience distinct from learning', () => {
+  assert.equal(evaluate('SKILL_DATA.length'),6);
+  assert.equal(evaluate('new Set(SKILL_DATA.map(s=>s.id)).size'),6);
+  assert.equal(evaluate('SKILL_DATA.filter(s=>s.kind==="learning").length'),1);
+  assert.ok(evaluate('SKILL_DATA.every(s=>s.context && s.description && s.evidence)'));
   const markup=get('skill-grid').innerHTML;
-  assert.equal((markup.match(/class="skill-card/g)||[]).length,4);
-  assert.match(markup,/Formation technique/);
-  assert.match(markup,/class="skill-tag mission"/);
-  assert.match(markup,/Animation d’interfaces/);
-  assert.match(markup,/Apprentissage/);
-  evaluate("activeFilters.clear();renderSkills()");
-  assert.match(get('skill-grid').innerHTML,/Scaleway/);
+  assert.equal((markup.match(/class="skill-card/g)||[]).length,6);
+  assert.match(markup,/Scaleway/);
+  assert.match(markup,/Business Central/);
+  assert.match(markup,/MPA2S/);
+  assert.match(markup,/FrameMaker/);
+  assert.match(markup,/skill-card learning/);
+  assert.match(markup,/Formation \+ pratique personnelle/);
+  assert.doesNotMatch(source,/skill-families|skill-stats|skill-legend|activeFilters/);
+  assert.match(source,/Autodidacte/);
+});
+
+test('current Scaleway role and Orosound freelance information are up to date', () => {
+  assert.equal(evaluate('XP[0].role'),'Technicien support cloud');
+  assert.match(get('tl-xp').children[0].innerHTML,/Scaleway/);
+  assert.match(evaluate('XP[0].missions.join(" ")'),/DNS/);
+  assert.match(evaluate('XP[0].missions.join(" ")'),/stockage bloc et objet/);
+  assert.match(get('proj-freelance-grid').innerHTML,/Orosound/);
+  assert.match(evaluate('PROJETS_FREELANCE[1].desc'),/assistance IA/i);
+  assert.doesNotMatch(source,/n8n/i);
 });
 
 test('language switch, complete English view and corresponding SVG assets', () => {
@@ -102,11 +115,14 @@ test('language switch, complete English view and corresponding SVG assets', () =
   vm.runInContext(enSource.match(/<script>([\s\S]*?)<\/script>/)[1],ctx);
   assert.equal(vm.runInContext('XP.length',ctx),evaluate('XP.length'));
   assert.equal(vm.runInContext('SKILL_DATA.length',ctx),evaluate('SKILL_DATA.length'));
-  assert.match(g('tl-xp').children[0].innerHTML,/Cloud Support Technician/);
+  assert.match(g('tl-xp').children[0].innerHTML,/Cloud Support Specialist/);
   assert.match(g('proj-featured-grid').innerHTML,/Electronic invoice reader/);
   assert.match(g('proj-featured-grid').innerHTML,/invoice\.en\.svg/);
-  assert.match(g('skill-legend').innerHTML,/Professional experience/);
-  assert.doesNotMatch(g('skill-legend').innerHTML,/Utilisé en entreprise/);
+  assert.match(g('skill-grid').innerHTML,/Professional experience/);
+  assert.match(g('skill-grid').innerHTML,/Training \+ personal practice/);
+  assert.equal((g('skill-grid').innerHTML.match(/class="skill-card/g)||[]).length,6);
+  assert.doesNotMatch(enSource,/n8n/i);
+  assert.match(g('proj-freelance-grid').innerHTML,/After-sales support & AI assistance/);
   vm.runInContext("openModal('projet',PROJETS_PERSO[1])",ctx);
   assert.match(g('modal-body').innerHTML,/Verified demonstration result/);
   assert.match(g('modal-body').innerHTML,/odoo-result\.en\.svg/);

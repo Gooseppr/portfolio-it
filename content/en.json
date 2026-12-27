@@ -4,25 +4,26 @@
       "type": "salarie",
       "side": "left",
       "period": "Oct 2026 — Present",
-      "role": "Cloud Support Technician",
+      "role": "Cloud Support Specialist",
       "company": "Scaleway",
       "location": "France",
-      "context": "Elite Support · Cloud infrastructure and dedicated servers",
-      "desc": "Technical customer support for cloud services and dedicated infrastructure. Incident investigation, context clarification and coordination with technical teams.",
+      "context": "Elite Support · Cloud and dedicated hosting",
+      "desc": "Technical support for Scaleway customers using cloud infrastructure and dedicated servers. Incident troubleshooting, customer guidance and coordination with product teams when needed.",
       "missions": [
-        "Incident diagnosis and follow-up for instances, dedicated servers, networks and storage services",
-        "Analysis of symptoms, configuration, logs and metrics to isolate possible causes",
-        "Guiding customers through checks and resolution of technical issues",
-        "Documented escalation and follow-up with technical teams when necessary",
-        "Knowledge capture and deeper understanding of cloud products"
+        "Diagnose and follow up on incidents involving cloud instances and dedicated servers",
+        "Investigate networking issues: IP, DNS, connectivity and configuration",
+        "Investigate block and object storage incidents and system configurations",
+        "Analyse logs and metrics to isolate possible causes",
+        "Guide customers, document escalations and follow up with technical teams",
+        "Document troubleshooting methods and deepen cloud product knowledge"
       ],
       "tags": [
-        "Scaleway",
         "Cloud",
         "Linux",
-        "Networking",
+        "Networking & DNS",
         "Storage",
-        "Technical support"
+        "Dedicated servers",
+        "Customer support"
       ]
     },
     {
@@ -391,29 +392,27 @@
       "wide": true,
       "badge": "freelance",
       "category": "Freelance assignment",
-      "icon": "🤖",
-      "type": "Freelance · Customer support & applied AI",
-      "name": "Orosound — After-sales management & tailored AI",
-      "desc": "Customer support and service assignment, progressively automated using AI supported by a product-specific knowledge base. A knowledge base, decision tree and n8n automation use that knowledge to process tickets with a controlled response tone. Humans retain control of complex cases.",
+      "icon": "🎧",
+      "type": "Freelance · Customer support & AI assistance",
+      "name": "Orosound — After-sales support & AI assistance",
+      "desc": "After-sales support for professional audio headsets. I combine customer support, product documentation and AI assistance to help handle routine requests. Complex cases remain handled by people.",
       "stack": [
-        "n8n",
-        "Knowledge base",
         "Freshdesk",
-        "Python",
-        "SQLite"
+        "Knowledge base",
+        "AI assistance"
       ],
       "missions": [
-        "Daily B2B/B2C customer after-sales support",
-        "Structured product knowledge base (decision tree)",
-        "n8n automation using the knowledge base to process tickets",
-        "Customising response tone and style",
-        "Centralised dashboard (tickets, shipments, actions)"
+        "Daily B2B/B2C after-sales support",
+        "Structure and maintain product knowledge and troubleshooting decision trees",
+        "Assist with drafting responses based on product documentation",
+        "Adapt responses to the customer context and service tone",
+        "Follow up on requests and after-sales operations"
       ],
-      "status": "In production · ongoing assignment",
+      "status": "Ongoing freelance assignment",
       "proof": [
-        "AI-assisted handling of routine tickets",
-        "Living and continuously enriched knowledge base",
-        "Human-in-the-loop approach for complex cases"
+        "Customer support and after-sales follow-up",
+        "Structured product documentation",
+        "Human handling of complex cases"
       ]
     },
     {
@@ -445,7 +444,7 @@
       "badge": "freelance",
       "category": "Freelance assignment",
       "icon": "📐",
-      "type": "Freelance · Specialist training",
+      "type": "Freelance · Technical training",
       "name": "S1000D training",
       "desc": "Training in S1000D, the documentation standard used in aviation, defence and heavy industry. Knowledge gained through a work-study placement at SNCF and passed on in training through practical exercises.",
       "stack": [
@@ -762,629 +761,52 @@
   ],
   "SKILL_DATA": [
     {
-      "name": "Scaleway",
-      "family": "devops",
-      "domain": "Cloud",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise"
-      ],
-      "contexts": [
-        "Cloud support and dedicated servers",
-        "Diagnosis and customer guidance"
-      ]
-    },
-    {
-      "name": "Networking & connectivity",
-      "family": "devops",
-      "domain": "Infrastructure",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise",
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "Cloud support",
-        "IP, DNS, connectivity"
-      ]
-    },
-    {
-      "name": "Cloud storage",
-      "family": "devops",
-      "domain": "Infrastructure",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise",
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "Cloud support",
-        "Block / object storage"
-      ]
-    },
-    {
-      "name": "Incident diagnosis",
-      "family": "itsm",
-      "domain": "Technical support",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise"
-      ],
-      "contexts": [
-        "Scaleway",
-        "Delsey",
-        "Orosound",
-        "CPI Software"
-      ]
-    },
-    {
-      "name": "XSD / Schematron",
-      "family": "doc",
-      "domain": "XML validation",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "PPR-XML",
-        "E-invoicing",
-        "LIDO"
-      ]
-    },
-    {
-      "name": "XPath / XSLT",
-      "family": "doc",
-      "domain": "XML transformation",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets",
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "S1000D",
-        "PPR-XML",
-        "LIDO transformation"
-      ]
-    },
-    {
-      "name": "Factur-X / UBL / CII",
-      "family": "doc",
-      "domain": "Interoperability",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "Electronic invoice reader",
-        "Technical checks in a lab"
-      ]
-    },
-    {
-      "name": "Odoo",
-      "family": "erp",
-      "domain": "ERP",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets",
-        "En apprentissage"
-      ],
-      "contexts": [
-        "Price import demonstration",
-        "Mapping and repeat runs"
-      ]
-    },
-    {
-      "name": "Technical training",
-      "family": "pedago",
-      "domain": "Knowledge sharing",
-      "level": "Missions freelance",
-      "tags": [
-        "Missions freelance",
-        "Utilisé en entreprise"
-      ],
-      "contexts": [
-        "S1000D and FrameMaker training",
-        "User support and guidance"
-      ]
-    },
-    {
-      "name": "Documentation & teaching",
-      "family": "pedago",
-      "domain": "Knowledge sharing",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise",
-        "Missions freelance",
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "SNCF",
-        "Delsey",
-        "S1000D training",
-        "Coursite"
-      ]
-    },
-    {
-      "name": "SVG & visualisation",
-      "family": "pedago",
-      "domain": "Visual learning",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets",
-        "En apprentissage"
-      ],
-      "contexts": [
-        "PPR-Solution",
-        "PPR-Culture: documentation diagrams",
-        "Further animation learning"
-      ]
-    },
-    {
-      "name": "Interface animation",
-      "family": "pedago",
-      "domain": "Visual exploration",
-      "level": "En apprentissage",
-      "tags": [
-        "En apprentissage"
-      ],
-      "contexts": [
-        "Interest in explanatory motion",
-        "Exploring SVG animations"
-      ]
-    },
-    {
-      "name": "Business Central",
-      "family": "erp",
-      "domain": "ERP",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise",
-        "En apprentissage"
-      ],
-      "contexts": [
-        "Support / business use (Delsey)",
-        "Self-directed study of development (AL, tables, reports)"
-      ]
-    },
-    {
-      "name": "PowerShell",
-      "family": "dev",
-      "domain": "Automation",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise"
-      ],
-      "contexts": [
-        "Support automation",
-        "Ops scripts"
-      ]
-    },
-    {
-      "name": "Python",
-      "family": "dev",
-      "domain": "Scripting",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets",
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "Personal projects",
-        "APIs",
-        "Automation"
-      ]
-    },
-    {
-      "name": "Linux",
-      "family": "devops",
-      "domain": "Systems",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise",
-        "Utilisé en formation",
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "Scaleway (diagnosis)",
-        "La Capsule",
-        "DevOps projects"
-      ]
-    },
-    {
-      "name": "Docker",
-      "family": "devops",
-      "domain": "Containerisation",
-      "level": "Utilisé en formation",
-      "tags": [
-        "Utilisé en formation",
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "DevOps projects",
-        "devlauncher"
-      ]
-    },
-    {
-      "name": "Docker Compose",
-      "family": "devops",
-      "domain": "Containerisation",
-      "level": "Utilisé en formation",
-      "tags": [
-        "Utilisé en formation",
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "Local dev",
-        "devlauncher"
-      ]
-    },
-    {
-      "name": "Docker Swarm",
-      "family": "devops",
-      "domain": "Containerisation",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "QuickData"
-      ]
-    },
-    {
-      "name": "Ansible",
-      "family": "devops",
-      "domain": "IaC",
-      "level": "Utilisé en formation",
-      "tags": [
-        "Utilisé en formation",
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "QuickData",
-        "infra automation"
-      ]
-    },
-    {
-      "name": "Terraform",
-      "family": "devops",
-      "domain": "IaC",
-      "level": "Utilisé en formation",
-      "tags": [
-        "Utilisé en formation",
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "QuickData",
-        "AWS provisioning"
-      ]
-    },
-    {
-      "name": "AWS",
-      "family": "devops",
-      "domain": "Cloud",
-      "level": "Utilisé en formation",
-      "tags": [
-        "Utilisé en formation",
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "QuickData",
-        "S3 backups"
-      ]
-    },
-    {
-      "name": "Traefik",
-      "family": "devops",
-      "domain": "Infra",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "Routing",
-        "QuickData"
-      ]
-    },
-    {
-      "name": "Prometheus",
-      "family": "devops",
-      "domain": "Monitoring",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets",
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "QuickData monitoring"
-      ]
-    },
-    {
-      "name": "Grafana",
-      "family": "devops",
-      "domain": "Monitoring",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets",
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "QuickData dashboards"
-      ]
-    },
-    {
-      "name": "GitLab CI/CD",
-      "family": "devops",
-      "domain": "CI/CD",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets",
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "QuickData"
-      ]
-    },
-    {
-      "name": "Git and GitLab",
-      "family": "devops",
-      "domain": "VCS",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "QuickData",
-        "Personal projects",
-        "Introduced at Delsey"
-      ]
-    },
-    {
-      "name": "PostgreSQL",
-      "family": "dev",
-      "domain": "Data",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets",
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "QuickData",
-        "Project DBs"
-      ]
-    },
-    {
-      "name": "FastAPI",
-      "family": "dev",
-      "domain": "API",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "AppOrgappr API",
-        "S1000D API"
-      ]
-    },
-    {
-      "name": "n8n",
-      "family": "dev",
-      "domain": "Automation",
-      "level": "Missions freelance",
-      "tags": [
-        "Missions freelance",
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "Orosound freelance (after-sales automation)",
-        "Coursite"
-      ]
-    },
-    {
-      "name": "Google Apps Script",
-      "family": "dev",
-      "domain": "Automation",
-      "level": "Missions freelance",
-      "tags": [
-        "Missions freelance",
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "MPA2S freelance (form to email)",
-        "PPR-Solution"
-      ]
-    },
-    {
-      "name": "PyTest",
-      "family": "dev",
-      "domain": "Tests",
-      "level": "Utilisé dans mes projets",
-      "tags": [
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "AppOrgappr tests",
-        "CI pipelines"
-      ]
-    },
-    {
-      "name": "SQL",
-      "family": "dev",
-      "domain": "Data",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise",
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "CPI Software",
-        "Delsey (SQL Server)",
-        "DataBird",
-        "QuickData (PostgreSQL)"
-      ]
-    },
-    {
-      "name": "XML",
-      "family": "doc",
-      "domain": "Markup",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise",
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "SNCF (work-study placement)",
-        "S1000D project"
-      ]
-    },
-    {
-      "name": "S1000D",
-      "family": "doc",
-      "domain": "Documentation",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise",
-        "Utilisé dans mes projets"
-      ],
-      "contexts": [
-        "SNCF (work-study placement)",
-        "S1000D project"
-      ]
-    },
-    {
-      "name": "Freshdesk",
-      "family": "itsm",
-      "domain": "ITSM",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise"
-      ],
-      "contexts": [
-        "Orosound (ticketing)"
-      ]
-    },
-    {
-      "name": "Functional testing",
-      "family": "itsm",
-      "domain": "QA",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise"
-      ],
-      "contexts": [
-        "Delsey",
-        "Orosound"
-      ]
-    },
-    {
-      "name": "Log analysis",
-      "family": "itsm",
-      "domain": "Diagnosis",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise"
-      ],
-      "contexts": [
-        "L1/L2 support",
-        "Delsey",
-        "Orosound",
-        "Production troubleshooting"
-      ]
-    },
-    {
-      "name": "Inter-application flows (FTP/SFTP/EDI)",
-      "family": "itsm",
-      "domain": "Integration",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise"
-      ],
-      "contexts": [
-        "Delsey (EDI/FTP)",
-        "Flow monitoring",
-        "Batch processing"
-      ]
-    },
-    {
-      "name": "Power Platform",
-      "family": "erp",
-      "domain": "Power Platform",
-      "level": "Utilisé en entreprise",
-      "tags": [
-        "Utilisé en entreprise",
-        "En apprentissage"
-      ],
-      "contexts": [
-        "Delsey (Power Apps creation)",
-        "Self-directed learning"
-      ]
-    },
-    {
-      "name": "Power BI",
-      "family": "erp",
-      "domain": "Power Platform",
-      "level": "Utilisé en formation",
-      "tags": [
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "DataBird"
-      ]
-    },
-    {
-      "name": "GitHub Actions",
-      "family": "devops",
-      "domain": "CI/CD",
-      "level": "Utilisé en formation",
-      "tags": [
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "La Capsule (training)"
-      ]
-    },
-    {
-      "name": "Kubernetes",
-      "family": "devops",
-      "domain": "Orchestration",
-      "level": "Utilisé en formation",
-      "tags": [
-        "Utilisé en formation"
-      ],
-      "contexts": [
-        "La Capsule (training)"
-      ]
-    }
-  ],
-  "FAMILIES": [
-    {
-      "id": "devops",
-      "label": "Cloud & Infrastructure",
-      "color": "#2D6A4F"
-    },
-    {
-      "id": "dev",
-      "label": "Languages & Automation",
-      "color": "#C8A96E"
-    },
-    {
-      "id": "itsm",
-      "label": "Support & QA",
-      "color": "#C1440E"
+      "id": "cloud",
+      "title": "Cloud, networking & systems",
+      "context": "Professional experience",
+      "kind": "work",
+      "description": "Troubleshoot cloud infrastructure and dedicated server incidents: Linux, IP, DNS, connectivity and storage.",
+      "evidence": "Scaleway · Elite Support"
     },
     {
       "id": "erp",
-      "label": "ERP & Business",
-      "color": "#4A6A8A"
+      "title": "Business applications & ERP",
+      "context": "Professional experience",
+      "kind": "work",
+      "description": "Support users, investigate issues, monitor EDI/FTP flows and carry out functional testing.",
+      "evidence": "Delsey · Business Central, SQL Server"
     },
     {
-      "id": "doc",
-      "label": "XML & Standards",
-      "color": "#6A4A8A"
+      "id": "xml",
+      "title": "XML & structured data",
+      "context": "Experience + projects",
+      "kind": "work",
+      "description": "Structure documents, understand schemas, transform and check XML data. Developing skills in electronic invoicing.",
+      "evidence": "SNCF · S1000D · PPR-XML"
     },
     {
-      "id": "pedago",
-      "label": "Teaching & Visualisation",
-      "color": "#87663C"
+      "id": "web",
+      "title": "Web & hosting",
+      "context": "Freelance + projects",
+      "kind": "mission",
+      "description": "Build and publish brochure websites, configure domains, DNS, HTTPS, email and contact forms.",
+      "evidence": "MPA2S · PPR-Solution"
+    },
+    {
+      "id": "training",
+      "title": "Training & documentation",
+      "context": "Freelance + experience",
+      "kind": "mission",
+      "description": "Explain tools, structure learning materials, deliver technical training and share troubleshooting methods.",
+      "evidence": "FrameMaker · S1000D · Coursite"
+    },
+    {
+      "id": "learning",
+      "title": "Areas I am developing",
+      "context": "Training + personal practice",
+      "kind": "learning",
+      "description": "Automation and scripting (Python, PowerShell), DevOps (Docker, Terraform), ERP integration and SVG animation.",
+      "evidence": "Labs · personal projects"
     }
   ]
 }

@@ -8,14 +8,14 @@ Mon parcours relie le diagnostic d’incidents, les infrastructures cloud, les E
 
 - **Parcours** — expérience professionnelle, formations et missions.
 - **Réalisations** — projets phares, missions freelance et expérimentations ; statuts et preuves distincts.
-- **Compétences** — cartographie par famille et contexte : entreprise, freelance, projets, formation ou apprentissage.
+- **Compétences** — six domaines de pratique en synthèse : expériences réelles, missions indépendantes et sujets en progression.
 - **Contact** — email, LinkedIn et GitHub.
 
 Site statique en un fichier ([index.html](index.html)), sans build. Les données de parcours, projets et compétences sont centralisées dans les tableaux JavaScript du fichier.
 
 ## Développement
 
-Ouvrir directement `index.html` dans un navigateur. Vérifier la navigation, les cartes, les filtres et les modales sur ordinateur et mobile.
+Ouvrir directement `index.html` dans un navigateur. Vérifier la navigation, les cartes, les domaines de pratique et les modales sur ordinateur et mobile.
 
 Contrôle de la structure et des rendus JavaScript (Node.js, sans dépendance) :
 

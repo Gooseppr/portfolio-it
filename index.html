@@ -97,9 +97,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .project-intro{max-width:72ch;margin:-1.3rem 0 2rem;color:#59564e;font-size:.92rem}
 .project-link{display:inline-flex;align-items:center;gap:.35rem;border-bottom:1px solid var(--jade);color:var(--jade);font-weight:500;font-size:.86rem;padding:.3rem 0;margin-top:1rem}
 .project-link:focus-visible{outline:2px solid var(--jade);outline-offset:3px}
-.skill-tag.mission{color:#5d477e;background:rgba(106,74,138,.09);border-color:rgba(106,74,138,.25)}
-.skill-card.priority{min-width:0}
-@media(max-width:480px){.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-card.priority{grid-column:span 2}.skill-name{overflow-wrap:anywhere}}
 /* SECTIONS */
 section{padding:5.5rem 0}
 .s-label{font-family:var(--mono);font-size:.67rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem}
@@ -178,47 +175,22 @@ hr.sdiv{border:none;height:1px;margin-bottom:2.5rem;background:linear-gradient(t
 .proj-card.pro .ppill{border-color:rgba(45,106,79,.2);color:var(--jade)}
 .proj-placeholder{border:1px dashed rgba(200,169,110,.25);border-radius:4px;padding:1.4rem;display:flex;align-items:center;justify-content:center;gap:.6rem;color:var(--muted);font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;background:rgba(200,169,110,.02)}
 
-/* COMPÉTENCES */
-#competences{background:rgba(26,26,24,.02)}
-.skill-families{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem}
-.family-btn{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:rgba(255,255,255,.4);border:1px solid var(--border);border-radius:2px;padding:.5rem 1rem;transition:color .2s,border-color .2s,background .2s,transform .15s}
-.family-btn:hover{transform:translateY(-2px);color:var(--ink)}
-.family-btn.active{color:#fff}
-.fam-dot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
-.fam-count{opacity:.6}
-.skill-stats{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;color:var(--muted);margin-bottom:1.5rem}
-.skill-stats span{color:var(--gold)}
-.skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:.85rem;margin-bottom:2rem}
-.skill-card{position:relative;border:1px solid var(--border);border-radius:4px;padding:1rem 1rem .9rem;background:var(--card-bg);overflow:hidden;transition:transform .2s,box-shadow .2s}
-.skill-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,26,24,.06)}
-.skill-card.professional{border-color:rgba(45,106,79,.28);background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(45,106,79,.07));box-shadow:0 10px 24px rgba(45,106,79,.08)}
-.skill-card.professional .skill-name{font-size:1.03rem}
-.skill-card.professional .skill-level-badge{font-weight:600;box-shadow:inset 0 0 0 1px rgba(45,106,79,.15)}
-.skill-card.featured{border-color:rgba(200,169,110,.34);box-shadow:0 10px 24px rgba(200,169,110,.12)}
-.skill-card.featured::before{content:'';position:absolute;inset:0 auto auto 0;height:3px;width:100%;background:linear-gradient(90deg,var(--gold),transparent)}
-.skill-card.priority{grid-column:span 2;border-color:rgba(45,106,79,.24);box-shadow:0 4px 12px rgba(26,26,24,.04)}
-.skill-card.priority .skill-name{font-size:1rem}
-.skill-card.priority .skill-level-badge{font-size:.56rem}
-.skill-card.project{background:rgba(255,255,255,.64)}
-.skill-card.learning{opacity:.78;filter:saturate(.86)}
-.skill-card.learning .skill-name{font-size:.95rem}
-.skill-name{font-family:var(--serif);font-size:1rem;line-height:1.2;margin-bottom:.55rem}
-.skill-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
-.skill-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.5rem}
-.skill-tag{font-family:var(--mono);font-size:.56rem;letter-spacing:.08em;text-transform:uppercase;padding:.14rem .44rem;border-radius:2px;border:1px solid transparent;display:inline-flex;align-items:center}
-.skill-tag.entreprise{color:#2D6A4F;background:rgba(45,106,79,.1);border-color:rgba(45,106,79,.2)}
-.skill-tag.formation{color:#C8A96E;background:rgba(200,169,110,.1);border-color:rgba(200,169,110,.25)}
-.skill-tag.projets{color:#4A6A8A;background:rgba(74,106,138,.09);border-color:rgba(74,106,138,.18)}
-.skill-tag.apprentissage{color:#8A8578;background:rgba(138,133,120,.11);border-color:rgba(138,133,120,.2)}
-.skill-domain{font-family:var(--mono);font-size:.58rem;letter-spacing:.06em;color:var(--muted)}
-.skill-legend{display:flex;flex-wrap:wrap;gap:1rem;margin-top:.5rem}
-.legend-item{display:flex;align-items:center;gap:.4rem;font-family:var(--mono);font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.legend-dot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
-
-/* Contexte affiché en clair sous les badges (visible desktop + mobile) */
-.skill-context{margin-top:.55rem;padding-top:.5rem;border-top:1px dashed var(--border);font-family:var(--mono);font-size:.6rem;line-height:1.5;color:var(--muted)}
-.skill-context:empty{display:none}
-
+/* COMPÉTENCES — domaines de pratique, pas des niveaux d'expertise */
+#competences{background:rgba(26,26,24,.02);padding:3.75rem 0}
+#competences .s-title{margin-bottom:1rem}
+.skills-intro{max-width:68ch;font-size:.92rem;color:#59564e;margin-bottom:1.55rem}
+.skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}
+.skill-card{min-width:0;display:flex;flex-direction:column;gap:.45rem;background:var(--card-bg);border:1px solid var(--border);border-left:3px solid var(--jade);border-radius:4px;padding:1rem 1.15rem;overflow-wrap:anywhere}
+.skill-card.mission{border-left-color:#A07C3C}
+.skill-card.learning{border-left-color:#8A8578;background:transparent;border-top-style:dashed;border-right-style:dashed;border-bottom-style:dashed}
+.skill-context-label{font-family:var(--mono);font-size:.64rem;letter-spacing:.04em;color:var(--jade);font-weight:500;line-height:1.4}
+.skill-card.mission .skill-context-label{color:#765923}
+.skill-card.learning .skill-context-label{color:#59564e}
+.skill-name{font-family:var(--serif);font-size:1.16rem;font-weight:400;line-height:1.25}
+.skill-description{font-size:.84rem;color:#59564e;line-height:1.55}
+.skill-evidence{margin-top:auto;padding-top:.45rem;border-top:1px solid var(--border);font-size:.73rem;color:#59564e;font-weight:500;line-height:1.4}
+@media(max-width:850px){.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#competences{padding:3rem 0}.skill-grid{grid-template-columns:minmax(0,1fr);gap:.65rem}.skill-card{padding:.85rem 1rem}}
 /* CONTACT */
 #contact{background:var(--ink);color:var(--cream);text-align:center}
 #contact .s-label{color:var(--gold)}
@@ -293,8 +265,6 @@ footer{background:var(--ink);color:rgba(245,240,232,.2);text-align:center;paddin
   .tl-col-l{display:none}
   .tl-col-r{padding-left:1rem;padding-right:0;text-align:left}
   .tl-chips{justify-content:flex-start}
-  .skill-families{gap:.5rem}
-  .family-btn{font-size:.65rem;padding:.45rem .8rem}
 }
 /* Also fix timeline for medium screens where alternation starts to break */
 @media(max-width:1000px) and (min-width:821px){
@@ -308,9 +278,8 @@ footer{background:var(--ink);color:rgba(245,240,232,.2);text-align:center;paddin
 .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem}
 .hero-secondary{font-family:var(--mono);font-size:.77rem;color:var(--jade);font-weight:500;padding:.75rem .4rem}
 .hero-cta:focus-visible,.hero-secondary:focus-visible,.modal-close:focus-visible{outline:2px solid var(--jade);outline-offset:3px}
-.proj-desc,.skill-context{color:#59564e}
+.proj-desc{color:#59564e}
 @media(max-width:820px){#hero{padding-top:4.5rem;min-height:auto}.hero-inner{padding:3rem 0 2.5rem;gap:1.75rem}}
-@media(max-width:480px){.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-card.priority{grid-column:span 2}}
 
 .nav-actions{display:flex;align-items:center;gap:.65rem;order:3}
 .lang-switch{font-family:var(--mono);font-size:.72rem;color:var(--jade);font-weight:500;letter-spacing:.08em;border:1px solid rgba(45,106,79,.24);padding:.38rem .55rem;border-radius:3px;white-space:nowrap}
@@ -351,13 +320,11 @@ footer{background:var(--ink);color:rgba(245,240,232,.2);text-align:center;paddin
     <div class="hero-text">
       <p class="hero-eyebrow">// Support cloud · Applications métier · XML</p>
       <h1 class="hero-name">Grégoire<br/><em>Elmacin</em></h1>
-      <p class="hero-current"><span class="current-dot" aria-hidden="true"></span> Actuellement : support cloud chez Scaleway</p>
-      <p class="hero-role">Je m’intéresse au fonctionnement des systèmes autant qu’à leurs usages. Mon expérience en support cloud et applicatif, ERP, flux de données et documentation technique me permet de diagnostiquer des problèmes, d’intégrer des solutions et de transmettre des connaissances. J’utilise le code et l’automatisation comme des outils au service de ces objectifs.</p>
+      <p class="hero-current"><span class="current-dot" aria-hidden="true"></span> Technicien support cloud chez Scaleway</p>
+      <p class="hero-role">Mon parcours va du support ERP et des flux XML aux infrastructures cloud. En parallèle, je réalise des sites, accompagne des clients et j’ai animé des formations techniques. Autodidacte, j’utilise le code et l’automatisation pour résoudre des problèmes concrets et approfondir mes connaissances.</p>
       <div class="hero-tags">
         <span class="tag gr">Support cloud</span><span class="tag gr">ERP · Applications métier</span>
         <span class="tag hi">XML · EDI</span><span class="tag hi">Formation technique</span>
-        <span class="tag">SQL · Python · PowerShell</span><span class="tag">Diagnostic & QA</span>
-        <span class="tag">SVG & visualisation</span>
         <span class="tag-break"></span>
         <span class="tag lang">🇫🇷 Français natif</span><span class="tag lang">🇬🇧 Anglais B2</span>
       </div>
@@ -372,7 +339,7 @@ footer{background:var(--ink);color:rgba(245,240,232,.2);text-align:center;paddin
       <div class="profile-axis"><span class="axis-num">01</span><div><h3>Infrastructures & applications</h3><p>Support cloud, réseau, stockage, ERP et résolution d’incidents.</p></div></div>
       <div class="profile-axis"><span class="axis-num">02</span><div><h3>Données & interopérabilité</h3><p>XML, SQL, EDI, transformations, contrôle et traçabilité.</p></div></div>
       <div class="profile-axis"><span class="axis-num">03</span><div><h3>Pédagogie & visualisation</h3><p>Formation technique, documentation, schémas SVG et exploration de l’animation.</p></div></div>
-      <p class="profile-caption">Je privilégie la compréhension, la validation et la preuve d’usage.</p>
+      <p class="profile-caption">J’apprends par la pratique, je documente et je vérifie ce que je réalise.</p>
     </aside>
   </div>
 </div>
@@ -434,14 +401,11 @@ footer{background:var(--ink);color:rgba(245,240,232,.2);text-align:center;paddin
 <section id="competences">
 <div class="wrapper">
   <div class="reveal">
-    <p class="s-label">// 03 — Cartographie</p>
+    <p class="s-label">// 03 — Mes domaines de pratique</p>
     <h2 class="s-title">Compé<em>tences</em></h2>
+    <p class="skills-intro">Mes domaines de pratique, du travail quotidien aux expérimentations personnelles. Chaque domaine est relié à un contexte concret.</p>
   </div>
-  <hr class="sdiv"/>
-  <div class="skill-families reveal" id="skill-families"></div>
-  <div class="skill-stats reveal" id="skill-stats"></div>
   <div class="skill-grid reveal" id="skill-grid"></div>
-  <div class="skill-legend reveal" id="skill-legend"></div>
 </div>
 </section>
 
@@ -494,7 +458,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
 // DATA
 // ══════════════════════════════════════════════
 const XP = [
-  {type:'salarie',side:'left',period:'Oct 2026 — Aujourd’hui',role:'Technicien support cloud',company:'Scaleway',location:'France',context:'Support Elite · Infrastructures cloud et serveurs dédiés',desc:'Accompagnement technique des clients sur les services cloud et les infrastructures dédiées. Investigation des incidents, clarification du contexte et coordination avec les équipes techniques.',missions:['Diagnostic et suivi des incidents sur les instances, serveurs dédiés, réseaux et services de stockage','Analyse des symptômes, configuration, logs et métriques pour isoler les causes possibles','Accompagnement des clients dans les vérifications et la résolution de leurs difficultés techniques','Escalade documentée et suivi auprès des équipes techniques lorsque nécessaire','Capitalisation des connaissances et approfondissement des produits cloud'],tags:['Scaleway','Cloud','Linux','Réseau','Stockage','Support technique']},
+  {"type": "salarie", "side": "left", "period": "Oct 2026 — Aujourd’hui", "role": "Technicien support cloud", "company": "Scaleway", "location": "France", "context": "Support Elite · Cloud et hébergement dédié", "desc": "Support technique auprès des clients Scaleway sur des infrastructures cloud et serveurs dédiés. Diagnostic des incidents, accompagnement des clients et coordination avec les équipes produits lorsque nécessaire.", "missions": ["Diagnostic et suivi des incidents sur les instances cloud et serveurs dédiés", "Investigations réseau : IP, DNS, connectivité et configuration", "Analyse des incidents de stockage bloc et objet et des configurations systèmes", "Analyse de logs et de métriques pour isoler les causes possibles", "Accompagnement des clients, escalade documentée et suivi avec les équipes techniques", "Documentation des diagnostics et approfondissement des produits cloud"], "tags": ["Cloud", "Linux", "Réseau & DNS", "Stockage", "Serveurs dédiés", "Support client"]},
   {type:'salarie',side:'right',period:'Juin 2023 — Août 2025',role:'Technicien Support Applicatif',company:'Delsey Paris',location:'Survilliers',context:'Groupe international · bagagerie · France, Espagne, Italie, Chine',desc:'Support N1/N2 sur Microsoft Dynamics 365 Business Central pour ~100 utilisateurs sur 4 pays (10 à 30 tickets/jour). Interface entre métiers, IT et partenaires externes, avec une forte dimension gestion documentaire (bases de connaissances, procédures).',missions:['Support fonctionnel et technique N1/N2 pour ~100 utilisateurs (France, Espagne, Italie, Chine)','Analyse d\'incidents, reproduction de bugs et diagnostic avec les développeurs','Tests fonctionnels, recette et TNR des évolutions (jobs batch : commandes, stock, tracking)','Interventions sur les serveurs applicatifs et bases SQL Server','Supervision des flux FTP/SFTP, EDI, échanges inter-applicatifs','Réplication de référentiels (société tampon → sociétés opérationnelles FR/ES/IT/CN) et transferts interco avec ajustements de stock','Supervision des imports PIM/PDM produits (alimentés depuis la fabrication en Chine) : suivi des anomalies et fiabilisation des données','Interfaçage avec l\'outil de gestion des pièces détachées (GStock)','Gestion des accès, configurations et paramétrage applicatif','Débogage de plugins et analyse de comportements applicatifs','Automatisation PowerShell : archivage, reporting depuis les logs, génération de données de test','Coordination entre équipes métiers, techniques et partenaires externes','Collaboration avec les équipes magasin (hors périmètre Business Central) sur l\'outil de caisse Cegid : stocks, remontées de caisse, communication Cegid ↔ ERP','Participation à la restructuration des espaces SharePoint du support (procédures, documentation)','Formation et accompagnement utilisateurs'],tags:['Business Central','PowerShell','SQL Server','ERP','Gestion documentaire','Support N1/N2']},
   {type:'salarie',side:'left',period:'Fév 2023 — Juin 2023',role:'Responsable Support & SAV',company:'Orosound',location:'Paris',context:'Fabricant français de casques audio professionnels',desc:'Support technique complet sur casque audio professionnel et son logiciel (Windows/macOS). Ticketing, reproduction de bugs, gestion SAV logistique.',missions:['Ticketing & incidents B2B/B2C via Freshdesk','Tests fonctionnels et de compatibilité (Teams, Zoom, softphones)','Analyse de logs et diagnostic hardware vs software','Pilotage SAV & logistique retours produits','Reconstruction de la documentation support sur Notion (internalisation : procédures, suivi des problèmes, Kanban)'],tags:['Freshdesk','Tests fonctionnels','SAV','Notion','Windows/macOS']},
   {type:'salarie',side:'right',period:'Oct 2022 — Fév 2023',role:'Technicien Support Logiciel',company:'CPI Software',location:'Croissy-sur-Seine',context:'Éditeur de logiciels financiers et solutions bancaires',desc:'Support N1 sur solution de gestion de trésorerie Cubicus. Analyse de logs, requêtes SQL, sécurisation des échanges bancaires.',missions:['Support client & résolution d\'incidents à distance','Diagnostic via analyse de logs et requêtes SQL','Paramétrage modules paiements/trésorerie','Gestion des certificats et clés de sécurité pour les échanges bancaires (EBICS, SWIFT)','Formation clients, rédaction documentation'],tags:['SQL','Analyse logs','Finance','Cubicus','EBICS/SWIFT']},
@@ -516,9 +480,9 @@ const FORMATIONS = [
 
 const PROJETS_FREELANCE = [
   {wide:true,badge:'freelance',category:'Mission freelance',icon:'🌐',type:'Freelance · Site vitrine client',name:'MPA2S — Site vitrine',desc:'Site vitrine pour une entreprise d\'installation de portes automatiques. Contrainte rencontrée : les formulaires de contact ne fonctionnent pas nativement sur un site statique. Solution sur mesure via une web app Google Apps Script.',stack:['GitHub Pages','Google Apps Script','Google Workspace','Squarespace','DNS'],missions:['Site vitrine statique hébergé sur GitHub Pages (code versionné sur GitHub), avec domaine custom','Contournement de la limite du statique via une web app Google Apps Script','Traitement des soumissions du formulaire → envoi vers la messagerie de contact','Google Workspace : création de l\'alias mail contact','Configuration DNS sur Squarespace : domaine client pointé vers GitHub Pages (site) et Google Workspace (messagerie : MX, SPF, DKIM)'],status:'Livré · en ligne',proof:['Site en production','Formulaire de contact fonctionnel','Domaine et messagerie opérationnels']},
-  {wide:true,badge:'freelance',category:'Mission freelance',icon:'🤖',type:'Freelance · Support client & IA métier',name:'Orosound — Gestion SAV & IA sur mesure',desc:'Mission de support et service client, progressivement automatisée par une IA alimentée par une base de connaissances adaptée au produit. Base de connaissance + arbre de décision + automatisation n8n qui exploite cette base pour traiter les tickets, avec un ton de réponse maîtrisé. L\'humain garde la main sur les cas complexes.',stack:['n8n','Base de connaissance','Freshdesk','Python','SQLite'],missions:['Support SAV client B2B/B2C au quotidien','Base de connaissance produit structurée (arbre de décision)','Automatisation n8n exploitant la base pour traiter les tickets','Personnalisation du ton et du style de réponse','Cockpit de centralisation (tickets, expéditions, actions)'],status:'En production · activité en cours',proof:['IA de traitement des tickets courants','Base de connaissance vivante et enrichie','Approche human-in-the-loop sur les cas complexes']},
+  {"wide": true, "badge": "freelance", "category": "Mission freelance", "icon": "🎧", "type": "Freelance · Support client & assistance IA", "name": "Orosound — Support SAV & assistance IA", "desc": "Accompagnement du service après-vente de casques audio professionnels. J’associe support client, documentation produit et assistance IA pour faciliter le traitement des demandes courantes. Les cas complexes restent traités par l’humain.", "stack": ["Freshdesk", "Base de connaissances", "Assistance IA"], "missions": ["Support SAV client B2B/B2C au quotidien", "Structuration et mise à jour des connaissances produit et arbres de diagnostic", "Assistance à la préparation des réponses à partir de la documentation produit", "Adaptation des réponses au contexte et au ton du service client", "Suivi des demandes et des opérations SAV"], "status": "Mission en cours", "proof": ["Support client et suivi SAV", "Documentation produit structurée", "Intervention humaine pour les cas complexes"]},
   {wide:false,badge:'freelance',category:'Mission freelance',icon:'📘',type:'Freelance · Formation',name:'Formation FrameMaker',desc:'Formation au logiciel Adobe FrameMaker pour la documentation technique structurée. Transmission d\'un outil exigeant utilisé en environnement industriel.',stack:['Adobe FrameMaker','Documentation technique'],missions:['Animation de sessions de formation','Prise en main de l\'interface','Templates et styles documentaires','Workflows de publication'],status:'Missions réalisées',proof:['Sessions animées auprès de professionnels','Support pédagogique structuré']},
-  {wide:false,badge:'freelance',category:'Mission freelance',icon:'📐',type:'Freelance · Formation experte',name:'Formation S1000D',desc:'Formation à la norme S1000D — standard documentaire de l\'aéronautique, de la défense et de l\'industrie lourde. Connaissances acquises en alternance SNCF et transmises en formation avec des exercices pratiques.',stack:['S1000D','XML','MadCap Flare','XPath'],missions:['La norme S1000D et son contexte (aéro / défense / ferroviaire)','Structure des Data Modules et des Publications','Balisage XML conforme S1000D','Cas pratiques sur documents de maintenance'],status:'Missions réalisées',proof:['Sessions de formation réalisées','Exercices sur des Data Modules et documents de maintenance']}
+  {wide:false,badge:'freelance',category:'Mission freelance',icon:'📐',type:'Freelance · Formation technique',name:'Formation S1000D',desc:'Formation à la norme S1000D — standard documentaire de l\'aéronautique, de la défense et de l\'industrie lourde. Connaissances acquises en alternance SNCF et transmises en formation avec des exercices pratiques.',stack:['S1000D','XML','MadCap Flare','XPath'],missions:['La norme S1000D et son contexte (aéro / défense / ferroviaire)','Structure des Data Modules et des Publications','Balisage XML conforme S1000D','Cas pratiques sur documents de maintenance'],status:'Missions réalisées',proof:['Sessions de formation réalisées','Exercices sur des Data Modules et documents de maintenance']}
 ];
 
 const PROJETS_PERSO = [
@@ -535,137 +499,64 @@ const PROJETS_PERSO = [
 ];
 
 const SKILL_DATA = [
-  {"name":"Scaleway","family":"devops","domain":"Cloud","level":"Utilisé en entreprise","tags":["Utilisé en entreprise"],"contexts":["Support cloud et serveurs dédiés","Diagnostic et accompagnement client"]},
-  {"name":"Réseau & connectivité","family":"devops","domain":"Infrastructure","level":"Utilisé en entreprise","tags":["Utilisé en entreprise","Utilisé en formation"],"contexts":["Support cloud","IP, DNS, connectivité"]},
-  {"name":"Stockage cloud","family":"devops","domain":"Infrastructure","level":"Utilisé en entreprise","tags":["Utilisé en entreprise","Utilisé en formation"],"contexts":["Support cloud","Stockage bloc / objet"]},
-  {"name":"Diagnostic d’incidents","family":"itsm","domain":"Support technique","level":"Utilisé en entreprise","tags":["Utilisé en entreprise"],"contexts":["Scaleway","Delsey","Orosound","CPI Software"]},
-  {"name":"XSD / Schematron","family":"doc","domain":"Contrôle XML","level":"Utilisé dans mes projets","tags":["Utilisé dans mes projets"],"contexts":["PPR-XML","Facturation électronique","LIDO"]},
-  {"name":"XPath / XSLT","family":"doc","domain":"Transformation XML","level":"Utilisé dans mes projets","tags":["Utilisé dans mes projets","Utilisé en formation"],"contexts":["S1000D","PPR-XML","Transformation LIDO"]},
-  {"name":"Factur-X / UBL / CII","family":"doc","domain":"Interopérabilité","level":"Utilisé dans mes projets","tags":["Utilisé dans mes projets"],"contexts":["Lecteur de factures électroniques","Contrôles techniques en laboratoire"]},
-  {"name":"Odoo","family":"erp","domain":"ERP","level":"Utilisé dans mes projets","tags":["Utilisé dans mes projets","En apprentissage"],"contexts":["Démonstration d’import de tarifs","Mapping et rejeu"]},
-  {"name":"Formation technique","family":"pedago","domain":"Transmission","level":"Missions freelance","tags":["Missions freelance","Utilisé en entreprise"],"contexts":["Formations S1000D et FrameMaker","Accompagnement utilisateurs"]},
-  {"name":"Documentation & pédagogie","family":"pedago","domain":"Transmission","level":"Utilisé en entreprise","tags":["Utilisé en entreprise","Missions freelance","Utilisé dans mes projets"],"contexts":["SNCF","Delsey","Formation S1000D","Coursite"]},
-  {"name":"SVG & visualisation","family":"pedago","domain":"Pédagogie visuelle","level":"Utilisé dans mes projets","tags":["Utilisé dans mes projets","En apprentissage"],"contexts":["PPR-Solution","PPR-Culture : schémas documentaires","Animation à approfondir"]},
-  {"name":"Animation d’interfaces","family":"pedago","domain":"Exploration visuelle","level":"En apprentissage","tags":["En apprentissage"],"contexts":["Intérêt pour le mouvement explicatif","Exploration des animations SVG"]},
-  {name:'Business Central',family:'erp',domain:'ERP',level:'Utilisé en entreprise',tags:['Utilisé en entreprise','En apprentissage'],contexts:['Support / usage métier (Delsey)','Approfondissement côté dev en autodidacte (AL, tables, rapports)']},
-  {name:'PowerShell',family:'dev',domain:'Automatisation',level:'Utilisé en entreprise',tags:['Utilisé en entreprise'],contexts:['Support automation','Ops scripts']},
-  {name:'Python',family:'dev',domain:'Scripting',level:'Utilisé dans mes projets',tags:['Utilisé dans mes projets','Utilisé en formation'],contexts:['Projets perso','APIs','Automation']},
-  {name:'Linux',family:'devops',domain:'Système',level:'Utilisé en entreprise',tags:['Utilisé en entreprise','Utilisé en formation','Utilisé dans mes projets'],contexts:['Scaleway (diagnostic)','La Capsule','Projets DevOps']},
-  {name:'Docker',family:'devops',domain:'Conteneurisation',level:'Utilisé en formation',tags:['Utilisé en formation','Utilisé dans mes projets'],contexts:['Projets DevOps','devlauncher']},
-  {name:'Docker Compose',family:'devops',domain:'Conteneurisation',level:'Utilisé en formation',tags:['Utilisé en formation','Utilisé dans mes projets'],contexts:['Local dev','devlauncher']},
-  {name:'Docker Swarm',family:'devops',domain:'Conteneurisation',level:'Utilisé dans mes projets',tags:['Utilisé dans mes projets'],contexts:['QuickData']},
-  {name:'Ansible',family:'devops',domain:'IaC',level:'Utilisé en formation',tags:['Utilisé en formation','Utilisé dans mes projets'],contexts:['QuickData','infra automation']},
-  {name:'Terraform',family:'devops',domain:'IaC',level:'Utilisé en formation',tags:['Utilisé en formation','Utilisé dans mes projets'],contexts:['QuickData','AWS provisioning']},
-  {name:'AWS',family:'devops',domain:'Cloud',level:'Utilisé en formation',tags:['Utilisé en formation','Utilisé dans mes projets'],contexts:['QuickData','S3 backups']},
-  {name:'Traefik',family:'devops',domain:'Infra',level:'Utilisé dans mes projets',tags:['Utilisé dans mes projets'],contexts:['Routing','QuickData']},
-  {name:'Prometheus',family:'devops',domain:'Monitoring',level:'Utilisé dans mes projets',tags:['Utilisé dans mes projets','Utilisé en formation'],contexts:['QuickData monitoring']},
-  {name:'Grafana',family:'devops',domain:'Monitoring',level:'Utilisé dans mes projets',tags:['Utilisé dans mes projets','Utilisé en formation'],contexts:['QuickData dashboards']},
-  {name:'GitLab CI/CD',family:'devops',domain:'CI/CD',level:'Utilisé dans mes projets',tags:['Utilisé dans mes projets','Utilisé en formation'],contexts:['QuickData']},
-  {name:'Git et GitLab',family:'devops',domain:'VCS',level:'Utilisé dans mes projets',tags:['Utilisé dans mes projets'],contexts:['QuickData','Projets perso','Découvert chez Delsey']},
-  {name:'PostgreSQL',family:'dev',domain:'Data',level:'Utilisé dans mes projets',tags:['Utilisé dans mes projets','Utilisé en formation'],contexts:['QuickData','Project DBs']},
-  {name:'FastAPI',family:'dev',domain:'API',level:'Utilisé dans mes projets',tags:['Utilisé dans mes projets'],contexts:['AppOrgappr API','S1000D API']},
-  {name:'n8n',family:'dev',domain:'Automatisation',level:'Missions freelance',tags:['Missions freelance','Utilisé dans mes projets'],contexts:['Freelance Orosound (automatisation SAV)','Coursite']},
-  {name:'Google Apps Script',family:'dev',domain:'Automatisation',level:'Missions freelance',tags:['Missions freelance','Utilisé dans mes projets'],contexts:['Freelance MPA2S (formulaire → mail)','PPR-Solution']},
-  {name:'PyTest',family:'dev',domain:'Tests',level:'Utilisé dans mes projets',tags:['Utilisé dans mes projets'],contexts:['AppOrgappr tests','CI pipelines']},
-  {name:'SQL',family:'dev',domain:'Data',level:'Utilisé en entreprise',tags:['Utilisé en entreprise','Utilisé en formation'],contexts:['CPI Software','Delsey (SQL Server)','DataBird','QuickData (PostgreSQL)']},
-  {name:'XML',family:'doc',domain:'Balisage',level:'Utilisé en entreprise',tags:['Utilisé en entreprise','Utilisé dans mes projets'],contexts:['SNCF (alternance)','Projet S1000D']},
-  {name:'S1000D',family:'doc',domain:'Documentation',level:'Utilisé en entreprise',tags:['Utilisé en entreprise','Utilisé dans mes projets'],contexts:['SNCF (alternance)','Projet S1000D']},
-  {name:'Freshdesk',family:'itsm',domain:'ITSM',level:'Utilisé en entreprise',tags:['Utilisé en entreprise'],contexts:['Orosound (ticketing)']},
-  {name:'Tests fonctionnels',family:'itsm',domain:'QA',level:'Utilisé en entreprise',tags:['Utilisé en entreprise'],contexts:['Delsey','Orosound']},
-  {name:'Analyse logs',family:'itsm',domain:'Diagnostic',level:'Utilisé en entreprise',tags:['Utilisé en entreprise'],contexts:['Support N1/N2','Delsey','Orosound','Production troubleshooting']},
-  {name:'Flux inter-applicatifs (FTP/SFTP/EDI)',family:'itsm',domain:'Intégration',level:'Utilisé en entreprise',tags:['Utilisé en entreprise'],contexts:['Delsey (EDI/FTP)','Supervision de flux','Batch processing']},
-  {name:'Power Platform',family:'erp',domain:'Power Platform',level:'Utilisé en entreprise',tags:['Utilisé en entreprise','En apprentissage'],contexts:['Delsey (création d\'apps PowerApps)','Apprentissage autodidacte']},
-  {name:'Power BI',family:'erp',domain:'Power Platform',level:'Utilisé en formation',tags:['Utilisé en formation'],contexts:['DataBird']},
-  {name:'GitHub Actions',family:'devops',domain:'CI/CD',level:'Utilisé en formation',tags:['Utilisé en formation'],contexts:['La Capsule (formation)']},
-  {name:'Kubernetes',family:'devops',domain:'Orchestration',level:'Utilisé en formation',tags:['Utilisé en formation'],contexts:['La Capsule (formation)']}
+  {
+    "id": "cloud",
+    "title": "Cloud, réseau & systèmes",
+    "context": "Expérience professionnelle",
+    "kind": "work",
+    "description": "Diagnostiquer les incidents sur des infrastructures cloud et des serveurs dédiés : Linux, IP, DNS, connectivité, stockage.",
+    "evidence": "Scaleway · Support Elite"
+  },
+  {
+    "id": "erp",
+    "title": "Applications métier & ERP",
+    "context": "Expérience professionnelle",
+    "kind": "work",
+    "description": "Accompagner les utilisateurs, analyser les anomalies, superviser les flux EDI/FTP et faire de la recette fonctionnelle.",
+    "evidence": "Delsey · Business Central, SQL Server"
+  },
+  {
+    "id": "xml",
+    "title": "XML & données structurées",
+    "context": "Expérience + projets",
+    "kind": "work",
+    "description": "Structurer des documents, comprendre les schémas, transformer et contrôler des données XML. Approfondissement de la facturation électronique.",
+    "evidence": "SNCF · S1000D · PPR-XML"
+  },
+  {
+    "id": "web",
+    "title": "Web & hébergement",
+    "context": "Missions freelance + projets",
+    "kind": "mission",
+    "description": "Créer et mettre en ligne des sites vitrines, configurer domaines, DNS, HTTPS, messagerie et formulaires.",
+    "evidence": "MPA2S · PPR-Solution"
+  },
+  {
+    "id": "training",
+    "title": "Formation & documentation",
+    "context": "Missions freelance + expérience",
+    "kind": "mission",
+    "description": "Expliquer un outil, structurer des supports, animer des formations techniques et transmettre une méthode de diagnostic.",
+    "evidence": "FrameMaker · S1000D · Coursite"
+  },
+  {
+    "id": "learning",
+    "title": "Sujets que j’approfondis",
+    "context": "Formation + pratique personnelle",
+    "kind": "learning",
+    "description": "Automatisation et scripting (Python, PowerShell), DevOps (Docker, Terraform), intégration ERP et animation SVG.",
+    "evidence": "Laboratoires · projets personnels"
+  }
 ];
-
-const FAMILIES = [
-  {id:'devops', label:'Cloud & Infrastructure',          color:'#2D6A4F'},
-  {id:'dev',    label:'Langages & Automatisation',   color:'#C8A96E'},
-  {id:'itsm',   label:'Support & QA',          color:'#C1440E'},
-  {id:'erp',    label:'ERP & Métier',             color:'#4A6A8A'},
-  {id:'doc',    label:'XML & Normes',   color:'#6A4A8A'},
-  {id:'pedago', label:'Pédagogie & Visualisation',color:'#87663C'}
-];
-
-const LEVEL_COLORS={'Utilisé en entreprise':'#2D6A4F','Utilisé en formation':'#C8A96E','Utilisé dans mes projets':'#4A6A8A','En apprentissage':'#8A8578','Missions freelance':'#6A4A8A'};
-const LEVEL_BG={'Utilisé en entreprise':'rgba(45,106,79,.12)','Utilisé en formation':'rgba(200,169,110,.1)','Utilisé dans mes projets':'rgba(74,106,138,.1)','En apprentissage':'rgba(138,133,120,.1)'};
-
-let activeFilters = new Set();
 
 function renderSkills() {
-  // Family buttons
-  const famWrap = document.getElementById('skill-families');
-  famWrap.innerHTML = FAMILIES.map(f => {
-    const count = SKILL_DATA.filter(s => s.family === f.id).length;
-    return `<button class="family-btn${activeFilters.has(f.id)?' active':''}" 
-      style="${activeFilters.has(f.id)?`background:${f.color};border-color:${f.color}`:''}"
-      onclick="toggleFamily('${f.id}')" data-fam="${f.id}" aria-pressed="${activeFilters.has(f.id)}">
-      <span class="fam-dot" style="background:${f.color}"></span>
-      ${f.label}
-      <span class="fam-count">(${count})</span>
-    </button>`;
-  }).join('');
-
-  // Stats
-  const visible = activeFilters.size === 0
-    ? SKILL_DATA
-    : SKILL_DATA.filter(s => activeFilters.has(s.family));
-  document.getElementById('skill-stats').innerHTML =
-    `<span>${visible.length}</span> compétence${visible.length>1?'s':''} affichée${visible.length>1?'s':''}
-     ${activeFilters.size>0 ? '&nbsp;·&nbsp;<a href="#" onclick="clearFilters(event)" style="color:var(--gold);text-decoration:none;font-family:var(--mono);font-size:.68rem;letter-spacing:.1em">✕ Tout afficher</a>' : '&nbsp;·&nbsp;Cliquer sur une famille pour filtrer'}`;
-
-  // Cards — only render visible ones for clean layout
-  const grid = document.getElementById('skill-grid');
-  const filtered = activeFilters.size === 0
-    ? SKILL_DATA
-    : SKILL_DATA.filter(s => activeFilters.has(s.family));
-
-  grid.innerHTML = filtered.map((skill, i) => {
-    const famColor = FAMILIES.find(f=>f.id===skill.family)?.color || '#888';
-    const tags = Array.isArray(skill.tags) && skill.tags.length ? skill.tags : [skill.level];
-    const levelClass = (tags.includes('Utilisé en entreprise')||tags.includes('Missions freelance')) ? 'professional' : tags.includes('En apprentissage') ? 'learning' : 'project';
-    const ctx = (skill.contexts||[]).join(' · ');
-    const priorityNames = ['Scaleway','Diagnostic d’incidents','Business Central','SQL','XML','Flux inter-applicatifs (FTP/SFTP/EDI)','Formation technique'];
-    const featuredNames = ['S1000D','XML','Freshdesk','Ansible','Terraform','PyTest','FastAPI','GitLab CI/CD'];
-    const isPriority = priorityNames.includes(skill.name);
-    const isFeatured = featuredNames.includes(skill.name);
-    const cardClass = `skill-card ${levelClass}${isPriority ? ' priority' : ''}${isFeatured && !isPriority ? ' featured' : ''}`;
-    return `<div class="${cardClass}" style="border-color:${famColor}33;animation:fadeCard .25s ${i*0.02}s ease both">
-      <div style="position:absolute;top:0;left:0;right:0;height:2px;background:${famColor};border-radius:2px 2px 0 0"></div>
-      <div class="skill-name">${skill.name}</div>
-      <div class="skill-meta">
-        <span class="skill-domain">${skill.domain}</span>
-      </div>
-      <div class="skill-tags">${tags.map(tag=>{
-        const tagKey = tag === 'Utilisé en entreprise' ? 'entreprise' : tag === 'Utilisé en formation' ? 'formation' : tag === 'Utilisé dans mes projets' ? 'projets' : tag === 'Missions freelance' ? 'mission' : 'apprentissage';
-        const short = tag === 'Utilisé en entreprise' ? 'Entreprise' : tag === 'Utilisé en formation' ? 'Formation' : tag === 'Utilisé dans mes projets' ? 'Projets' : tag === 'Missions freelance' ? 'Freelance' : 'Apprentissage';
-        return `<span class="skill-tag ${tagKey}" title="${tag}">${short}</span>`;
-      }).join('')}</div>
-      <div class="skill-context">${ctx}</div>
-    </div>`;
-  }).join('');
-
-  // Legend
-  document.getElementById('skill-legend').innerHTML = Object.entries(LEVEL_COLORS).map(([l,c])=>`
-    <div class="legend-item"><div class="legend-dot" style="background:${c}"></div><span>${l}</span></div>`).join('');
-}
-
-function toggleFamily(id) {
-  if(activeFilters.has(id)) activeFilters.delete(id);
-  else activeFilters.add(id);
-  renderSkills();
-  // animate grid
-  document.querySelectorAll('.skill-card').forEach((card,i)=>{
-    card.style.transitionDelay = (i%8 * .02)+'s';
-  });
-}
-
-function clearFilters(e) {
-  e.preventDefault();
-  activeFilters.clear();
-  renderSkills();
+  document.getElementById('skill-grid').innerHTML = SKILL_DATA.map(skill=>`
+    <article class="skill-card ${skill.kind}">
+      <p class="skill-context-label">${skill.context}</p>
+      <h3 class="skill-name">${skill.title}</h3>
+      <p class="skill-description">${skill.description}</p>
+      <p class="skill-evidence">${skill.evidence}</p>
+    </article>`).join('');
 }
 
 // ══════════════════════════════════════════════

@@ -8,10 +8,10 @@ const root = path.join(__dirname, '..');
 let h = fs.readFileSync(path.join(root,'index.html'),'utf8');
 const en=JSON.parse(fs.readFileSync(path.join(root,'content/en.json'),'utf8'));
 const start=h.indexOf('const XP = [');
-const end=h.indexOf('const LEVEL_COLORS=',start);
+const end=h.indexOf('function renderSkills()',start);
 if(start<0||end<0)throw Error('Missing data boundaries');
 const scope=vm.createContext({});
-const keys=['XP','FORMATIONS','PROJETS_FREELANCE','PROJETS_PERSO','SKILL_DATA','FAMILIES'];
+const keys=['XP','FORMATIONS','PROJETS_FREELANCE','PROJETS_PERSO','SKILL_DATA'];
 vm.runInContext(h.slice(start,end)+'\nthis.data={'+keys.join(',')+'}',scope);
 const fr=scope.data;
 for(const key of keys){
@@ -48,14 +48,12 @@ const labels=[
 ['>Réalisations</a>','>Projects</a>'],
 ['>Compétences</a>','>Skills</a>'],
 ['// Support cloud · Applications métier · XML','// Cloud support · Business applications · XML'],
-['Actuellement : support cloud chez Scaleway','Currently: cloud support at Scaleway'],
-['Je m’intéresse au fonctionnement des systèmes autant qu’à leurs usages. Mon expérience en support cloud et applicatif, ERP, flux de données et documentation technique me permet de diagnostiquer des problèmes, d’intégrer des solutions et de transmettre des connaissances. J’utilise le code et l’automatisation comme des outils au service de ces objectifs.','I care about how systems work and how people use them. My background in cloud and application support, ERP, data flows and technical documentation helps me diagnose problems, integrate solutions and share knowledge. I use code and automation as practical tools to achieve these goals.'],
+['Technicien support cloud chez Scaleway','Cloud Support Specialist at Scaleway'],
+['Mon parcours va du support ERP et des flux XML aux infrastructures cloud. En parallèle, je réalise des sites, accompagne des clients et j’ai animé des formations techniques. Autodidacte, j’utilise le code et l’automatisation pour résoudre des problèmes concrets et approfondir mes connaissances.','My background spans ERP support and XML data flows through to cloud infrastructure. Alongside my job, I build websites, support clients and have delivered technical training. As a self-directed learner, I use code and automation to solve practical problems and deepen my knowledge.'],
 ['>Support cloud</span>','>Cloud support</span>'],
 ['>ERP · Applications métier</span>','>ERP · Business applications</span>'],
 ['>XML · EDI</span>','>XML · EDI</span>'],
 ['>Formation technique</span>','>Technical training</span>'],
-['>Diagnostic & QA</span>','>Troubleshooting & QA</span>'],
-['>SVG & visualisation</span>','>SVG & visualisation</span>'],
 ['🇫🇷 Français natif','🇫🇷 Native French'],
 ['🇬🇧 Anglais B2','🇬🇧 English (B2)'],
 ['Voir mon parcours','View my experience'],
@@ -69,7 +67,7 @@ const labels=[
 ['XML, SQL, EDI, transformations, contrôle et traçabilité.','XML, SQL, EDI, transformation, validation and traceability.'],
 ['Pédagogie & visualisation','Teaching & visualisation'],
 ['Formation technique, documentation, schémas SVG et exploration de l’animation.','Technical training, documentation, SVG diagrams and exploring animation.'],
-['Je privilégie la compréhension, la validation et la preuve d’usage.','I value understanding, testing and evidence that things work.'],
+['J’apprends par la pratique, je documente et je vérifie ce que je réalise.','I learn by doing, document my work and check that it works.'],
 ['// 01 — Mon parcours','// 01 — My background'],
 ['Expé<em>rience</em> & formations','Expe<em>rience</em> & education'],
 ['>Expériences</button>','>Experience</button>'],
@@ -84,17 +82,14 @@ const labels=[
 ['// Projets phares · preuves de savoir-faire','// Featured projects · evidence of skills'],
 ['// Missions freelance','// Freelance engagements'],
 ['// Autres projets et expérimentations','// Other projects and experiments'],
-['// 03 — Cartographie','// 03 — Skills map'],
+['// 03 — Mes domaines de pratique','// 03 — Areas of practice'],
 ['Compé<em>tences</em>','Ski<em>lls</em>'],
+['Mes domaines de pratique, du travail quotidien aux expérimentations personnelles. Chaque domaine est relié à un contexte concret.','My areas of practice, from day-to-day work to personal experiments. Each is connected to a concrete context.'],
 ['// 04 — Me contacter','// 04 — Get in touch'],
 ['Travaillons <em>ensemble</em>','Let’s work <em>together</em>'],
 ['Échanger autour du support cloud, de l’intégration des applications métier, de la documentation XML ou de la formation technique.','Let’s talk about cloud support, business application integration, XML documentation or technical training.'],
 ['Fermer le détail','Close details'],['✕ fermer','✕ close'],['← Prec','← Previous'],['Suiv →','Next →'],
 ['Ouvrir le menu','Open menu'],['Fermer le menu','Close menu'],
-[' compétence${visible.length>1?\'s\':\'\'} affichée${visible.length>1?\'s\':\'\'}',' skill${visible.length>1?\'s\':\'\'} shown'],
-['✕ Tout afficher','✕ Show all'],['Cliquer sur une famille pour filtrer','Select a category to filter'],
-['title="${tag}"','title="${displayLevel(tag)}"'],['<span>${l}</span>','<span>${displayLevel(l)}</span>'],
-["? 'Entreprise'","? 'Professional'"],["? 'Formation'","? 'Training'"],["? 'Projets'","? 'Projects'"],[": 'Apprentissage';",": 'Learning';"],
 ['voir le détail','view details'],['Salarié','Employee'],['↑ Réduire','↑ Show less'],['↗ cliquer pour le détail','↗ view details'],
 ['>Schéma de fonctionnement</figcaption>','>How it works</figcaption>'],
 ['>Missions</p>','>Responsibilities</p>'],
@@ -122,18 +117,6 @@ const labels=[
 ['||"Voir le projet"','||"View the project"']
 ];
 for(const [a,b] of labels){if(a!==b)rep(a,b)}
-const legend = { 'Utilisé en entreprise':'Professional experience','Utilisé en formation':'Training','Utilisé dans mes projets':'Personal projects','En apprentissage':'Currently learning','Missions freelance':'Freelance engagements' };
-rep('let activeFilters = new Set();','const LEVEL_LABELS_EN='+JSON.stringify(legend)+';\nfunction displayLevel(level){return LEVEL_LABELS_EN[level]||level;}\nlet activeFilters = new Set();');
-for(const key of ['priorityNames','featuredNames']){
-  const re=new RegExp('const '+key+' = (\\[[^\\n]+\\]);');
-  const match=h.match(re);if(!match)throw Error('Missing '+key);
-  const originals=vm.runInNewContext(match[1]);
-  const translated=originals.map(name=>{
-    const i=fr.SKILL_DATA.findIndex(s=>s.name===name);
-    return i<0?name:en.SKILL_DATA[i].name;
-  });
-  h=h.replace(match[0],'const '+key+' = '+JSON.stringify(translated)+';');
-}
 const out=path.join(root,'index.en.html');
 if(process.argv.includes('--check')){
   if(!fs.existsSync(out)||fs.readFileSync(out,'utf8')!==h)throw Error('English page needs rebuilding.');
