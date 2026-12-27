@@ -10,6 +10,8 @@ def text(x,y,s,size=23,weight=500,fill='ink',anchor='start'):
     return f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="system-ui, -apple-system, sans-serif" font-size="{size}" font-weight="{weight}" fill="{C[fill]}">{escape(s)}</text>'
 def rect(x,y,w,h,fill='white',stroke='border',rx=9):
     return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{C[fill]}" stroke="{C[stroke]}" stroke-width="2"/>'
+def group(x,y,w,h,fill='white',stroke='border'):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="{C[fill]}" stroke="{C[stroke]}" stroke-width="1.8" stroke-dasharray="7 5"/>'
 def line(x1,y1,x2,y2,arrow=False,dash=False,color='jade'):
     return f'<path d="M{x1} {y1} L{x2} {y2}" stroke="{C[color]}" stroke-width="2.6" fill="none" stroke-linecap="round"'+(' marker-end="url(#arrow)"' if arrow else '')+(' stroke-dasharray="6 6"' if dash else '')+'/>'
 def path(d,arrow=False,color='jade'):
@@ -35,8 +37,11 @@ def icon(x,y,kind,col='jade'):
 def box(x,y,w,h,label,sub,kind,fill='white',col='jade'):
     s=rect(x,y,w,h,fill)
     s+=icon(x+15,y+(h-32)//2,kind,col)
-    s+=text(x+58,y+30,label,22,650)
-    s+=text(x+58,y+52,sub,17,470,'muted')
+    if sub:
+        s+=text(x+58,y+28,label,22,650)
+        s+=text(x+58,y+50,sub,17,470,'muted')
+    else:
+        s+=text(x+58,y+h/2+7,label,20,650)
     return s
 def chip(x,y,w,label):
     return rect(x,y,w,42,'white','border',21)+text(x+w/2,y+27,label,20,600,'ink','middle')
@@ -61,51 +66,63 @@ def reader(L):
     title='Du fichier à la facture lisible' if fr else 'From file to readable invoice'
     sub='Lecture locale • navigateur' if fr else 'Local reading • in the browser'
     b=titlebar(title,sub)
-    b+=chip(64,106,184,'Factur-X PDF')+chip(267,106,146,'UBL XML')+chip(432,106,184,'CII XML')
-    b+=path('M156 148 V171 H524 V148')+line(340,148,340,199,True)
-    b+=rect(40,205,600,257,'pale','jade',15)
-    b+=icon(60,221,'browser')+text(104,245,'Navigateur • traitement local' if fr else 'Browser • local processing',23,650,'jade')
-    b+=box(70,264,540,70,'Extraction des données' if fr else 'Data extraction','Identification des champs' if fr else 'Identify invoice fields','code')
-    b+=line(340,334,340,360,True)
-    b+=box(70,366,540,70,'Facture lisible' if fr else 'Readable invoice','Parties, lignes, montants, taxes' if fr else 'Parties, lines, totals and taxes','report')
-    b+=rect(40,484,600,70,'amber','border')+icon(58,503,'warn','gold')
-    b+=text(105,513,'Lecture uniquement' if fr else 'Reading only',22,650)+text(105,537,'Ni envoi de fichier ni validation réglementaire' if fr else 'No file upload or regulatory validation',17,450,'muted')
+    b+=group(40,104,600,100)
+    b+=text(340,130,'Un fichier au choix' if fr else 'Choose one input file',20,650,'ink','middle')
+    b+=chip(56,145,192,'Factur-X PDF')+chip(267,145,146,'UBL XML')+chip(432,145,192,'CII XML')
+    b+=line(340,204,340,243,True)
+    b+=rect(40,250,600,277,'pale','jade',15)
+    b+=icon(60,266,'browser')+text(104,290,'Navigateur • traitement local' if fr else 'Browser • local processing',23,650,'jade')
+    b+=box(70,309,540,70,'Extraction des données' if fr else 'Data extraction','Identification des champs' if fr else 'Identify invoice fields','code')
+    b+=line(340,379,340,423,True)
+    b+=box(70,430,540,70,'Facture lisible' if fr else 'Readable invoice','Parties, lignes, montants, taxes' if fr else 'Parties, lines, totals and taxes','report')
+    b+=rect(40,549,600,70,'amber','border')+icon(58,568,'warn','gold')
+    b+=text(105,578,'Lecture uniquement' if fr else 'Reading only',22,650)+text(105,602,'Ni envoi de fichier ni validation réglementaire' if fr else 'No file upload or regulatory validation',17,450,'muted')
     desc='Factur-X, UBL et CII sont lus dans le navigateur, où les champs sont extraits puis présentés. Aucun envoi de fichier ni validation réglementaire.' if fr else 'Factur-X, UBL and CII are read in the browser. Fields are extracted and displayed. No file upload or regulatory validation.'
-    save('invoice-reader',L,title,desc,b,579)
+    save('invoice-reader',L,title,desc,b,644)
 def xml(L):
     fr=L=='fr'; title='Du catalogue XML à l’ERP' if fr else 'From XML catalogue to ERP'
     b=titlebar(title,'Transformation, contrôle et traçabilité' if fr else 'Transformation, checks and traceability')
-    b+=box(99,104,482,70,'Catalogue fournisseur XML' if fr else 'Supplier XML catalogue','Échantillon fictif' if fr else 'Synthetic sample','file')+line(340,174,340,194,True)
-    b+=box(99,201,482,70,'Mapping et contrôles' if fr else 'Mapping and checks','Correspondances et règles' if fr else 'Field matching and rules','code','pale')
-    b+=path('M340 271 V290 H169 V309',True)+path('M340 290 H506 V309',True)
-    b+=box(30,316,285,70,'CSV accepté' if fr else 'Accepted CSV','Lignes exploitables' if fr else 'Usable rows','check','pale')
-    b+=box(365,316,285,70,'Rapport d’écarts' if fr else 'Exception report','Lignes mises à part' if fr else 'Rows set aside','warn','amber','gold')
-    b+=line(169,386,169,415,True)
-    b+=box(30,422,285,70,'Odoo (test)' if fr else 'Odoo (sandbox)','Import des tarifs' if fr else 'Price import','data')
-    b+=line(169,492,169,521,True)
-    b+=box(30,528,285,70,'Rejeu contrôlé' if fr else 'Controlled replay','Sans doublon' if fr else 'No duplicates','replay','pale')
-    b+=text(368,442,'Traitement des écarts' if fr else 'Review exceptions',20,650,'muted')
-    b+=text(368,469,'avant un nouvel import' if fr else 'before any new import',17,450,'muted')
-    b+=path('M506 386 V416',False,'gold')
-    b+=text(369,565,'Démonstration locale' if fr else 'Local demonstration',18,600,'jade')
-    b+=text(369,590,'Pas de données client' if fr else 'No client data',17,450,'muted')
+    b+=box(99,104,482,70,'Catalogue fournisseur XML' if fr else 'Supplier XML catalogue','Échantillon fictif' if fr else 'Synthetic sample','file')+line(340,174,340,209,True)
+    b+=box(99,216,482,70,'Mapping et contrôles' if fr else 'Mapping and checks','Correspondances et règles' if fr else 'Field matching and rules','code','pale')
+    b+=path('M340 286 V310 H190 V344',True)+path('M340 310 H512 V344',True)
+    b+=group(24,350,330,293,'pale','jade')+group(376,350,280,293,'amber','gold')
+    b+=text(189,378,'À IMPORTER' if fr else 'IMPORT PATH',17,700,'jade','middle')
+    b+=text(516,378,'À REVOIR' if fr else 'REVIEW PATH',17,700,'ink','middle')
+    b+=box(41,392,296,65,'CSV accepté' if fr else 'Accepted CSV','Lignes exploitables' if fr else 'Usable rows','check')
+    b+=line(189,457,189,480,True)
+    b+=box(41,486,296,65,'Odoo (test)' if fr else 'Odoo (sandbox)','Import des tarifs' if fr else 'Price import','data')
+    b+=line(189,551,189,574,True)
+    b+=box(41,580,296,48,'Rejeu sans doublon' if fr else 'Replay: 0 duplicates','','replay')
+    b+=icon(501,406,'warn','gold')
+    b+=text(516,465,'Rapport d’écarts' if fr else 'Exception report',22,650,'ink','middle')
+    b+=text(516,493,'Lignes mises à part' if fr else 'Rows set aside',19,500,'muted','middle')
+    b+=line(405,516,627,516,color='gold')
+    b+=text(516,551,'Aucun import' if fr else 'Not imported',20,700,'ink','middle')
+    b+=text(516,577,'avant correction' if fr else 'until corrected',18,500,'muted','middle')
+    b+=text(340,674,'Démonstration locale • pas de données client' if fr else 'Local demonstration • no client data',18,500,'muted','middle')
     desc='Un catalogue XML fictif passe par un mapping et des contrôles. Les lignes acceptées sont exportées en CSV puis importées dans Odoo de test; le rejeu ne crée pas de doublon. Les anomalies sont séparées dans un rapport.' if fr else 'A synthetic XML catalogue goes through mapping and checks. Accepted rows are exported as CSV and imported into sandbox Odoo; replay creates no duplicates. Exceptions are reported separately.'
-    save('ppr-xml',L,title,desc,b,623)
+    save('ppr-xml',L,title,desc,b,700)
 def culture(L):
     fr=L=='fr'; title='Des notices à l’atlas culturel' if fr else 'From records to cultural atlas'
     b=titlebar(title,'Interopérabilité et provenance' if fr else 'Interoperability and provenance')
     b+=box(99,104,482,70,'Notices publiques' if fr else 'Public records','Données de patrimoine' if fr else 'Cultural heritage data','file')+line(340,174,340,194,True)
     b+=box(99,201,482,70,'Transformation XSLT' if fr else 'XSLT transformation','Structure LIDO' if fr else 'LIDO structure','code')+line(340,271,340,291,True)
     b+=box(99,298,482,70,'Contrôles LIDO' if fr else 'LIDO checks','XSD & règles documentaires' if fr else 'XSD and record rules','check','pale')
-    b+=path('M340 368 V387 H153 V405',True)+path('M340 387 H512 V405',True)
-    b+=box(30,412,285,70,'Atlas / notices' if fr else 'Atlas / records','Notices qualifiées' if fr else 'Accepted records','map','pale')
-    b+=box(365,412,285,70,'Mise à part' if fr else 'Quarantine','Notices à revoir' if fr else 'Records for review','warn','amber','gold')
-    b+=line(173,482,173,508,True)
-    b+=rect(30,514,620,97,'white','border')+text(48,543,'Relations de lieux attestées' if fr else 'Documented place relations',22,650)
-    b+=chip(48,556,174,'Création' if fr else 'Creation')+chip(250,556,178,'Provenance')+chip(456,556,178,'Conservation' if fr else 'Holding place')
-    b+=line(222,577,247,577,True)+line(428,577,453,577,True)
+    b+=path('M340 368 V392 H212 V425',True)+path('M340 392 H535 V425',True)
+    b+=group(24,431,378,243,'pale','jade')+group(421,431,235,243,'amber','gold')
+    b+=text(213,459,'NOTICES ACCEPTÉES' if fr else 'ACCEPTED RECORDS',17,700,'jade','middle')
+    b+=box(41,474,344,66,'Atlas / notices' if fr else 'Atlas / records','Vue accessible' if fr else 'Accessible view','map')
+    b+=line(213,540,213,561,True)
+    b+=rect(41,568,344,90,'white')+text(213,594,'Lieux documentés sur la fiche' if fr else 'Documented places on record',19,650,'ink','middle')
+    b+=text(213,621,'Création · conservation' if fr else 'Creation · holding place',18,500,'ink','middle')
+    b+=text(213,644,'Déplacements attestés' if fr else 'Attested movements',17,500,'muted','middle')
+    b+=text(538,459,'À REVOIR' if fr else 'REVIEW',17,700,'ink','middle')
+    b+=icon(522,482,'warn','gold')
+    b+=text(538,546,'Mise à part' if fr else 'Quarantine',22,650,'ink','middle')
+    b+=text(538,573,'Notices à corriger' if fr else 'Records to correct',18,500,'muted','middle')
+    b+=text(538,609,'Non publiées' if fr else 'Not published',19,650,'ink','middle')
     desc='Les notices publiques sont transformées avec XSLT au format LIDO, contrôlées puis publiées dans l’atlas si elles sont qualifiées. Les notices problématiques restent à part. La provenance relie les lieux documentés, sans inventer des coordonnées.' if fr else 'Public records are transformed into LIDO using XSLT, checked and shown in the atlas when accepted. Problem records remain separate. Provenance connects documented places without inventing coordinates.'
-    save('ppr-culture',L,title,desc,b,635)
+    save('ppr-culture',L,title,desc,b,700)
 def solution(L):
     fr=L=='fr'; title='Un formulaire sans serveur dédié' if fr else 'A form without a dedicated server'
     b=titlebar(title,'Schéma de fonctionnement' if fr else 'Illustrative workflow')
@@ -135,7 +152,8 @@ def coursite(L):
         y=105+i*110
         b+=box(90,y,500,78,label,sub,kind,'pale' if i==3 else 'white')
         if i<3:b+=line(340,y+78,340,y+103,True)
-    b+=path('M590 474 H627 V254 H595',True)
+    b+=path('M590 474 H632 V254 H595',True)
+    b+=f'<g transform="translate(650 367) rotate(-90)">'+text(0,0,'Approfondir' if fr else 'Revisit',16,600,'jade','middle')+'</g>'
     b+=text(90,557,'Parcours illustratif • contenu en évolution' if fr else 'Illustrative learning path • evolving content',18,450,'muted')
     desc='Une progression pédagogique commence par un objectif, puis des modules, des exemples et exercices, et enfin la révision. Le cycle encourage à revenir aux modules pour approfondir.' if fr else 'An illustrative learning pathway begins with a goal, proceeds through modules, examples and exercises, and ends with revision. The cycle encourages revisiting modules.'
     save('coursite',L,title,desc,b,582)
@@ -147,22 +165,40 @@ def odoo_result(L):
     assert r['replay_equal'] and r['duplicates_on_replay']==0
     title='Import Odoo : résultat observé' if fr else 'Odoo import: observed result'
     sub='09/12/2026 • base locale de test' if fr else '9 Dec 2026 • local test database'
+    assert r['input_rows']==r['accepted_rows']+r['held_rows'] and r['accepted_rows']==r['created']+1
+    assert r['after_import']==r['after_replay']==r['accepted_rows']
     b=titlebar(title,sub)
-    b+=rect(40,105,600,62,'white')+text(60,144,f"{r['input_rows']} "+('lignes XML fictives' if fr else 'synthetic XML rows'),24,650)
-    b+=line(340,167,340,188,True)
-    b+=rect(30,194,300,88,'pale')+text(52,230,str(r['accepted_rows']),34,700,'jade')+text(52,258,'Lignes importables' if fr else 'Importable rows',19,550)
-    b+=rect(350,194,300,88,'amber')+text(372,230,str(r['held_rows']),34,700,'gold')+text(372,258,'Lignes à revoir' if fr else 'Rows held for review',19,550)
-    b+=rect(30,303,620,108,'white')+text(52,333,e['reference']+' • '+('mise à jour' if fr else 'update'),23,650)
+    b+=rect(135,104,410,70,'white')+text(340,133,f"{r['input_rows']} "+('lignes XML fictives' if fr else 'synthetic XML rows'),24,700,'ink','middle')
+    b+=text(340,157,'Contrôle avant import' if fr else 'Pre-import checks',17,500,'muted','middle')
+    b+=path('M340 174 V198 H218 V233',True)+path('M340 198 H539 V233',True)
+    # Only the left branch continues into the actual Odoo test.
+    b+=group(24,240,390,367,'pale','jade')+group(435,240,221,367,'amber','gold')
+    b+=text(219,274,f"{r['accepted_rows']} "+('lignes importables' if fr else 'importable rows'),24,700,'jade','middle')
+    b+=text(545,273,f"{r['held_rows']} "+('lignes à revoir' if fr else 'rows for review'),21,700,'ink','middle')
+    b+=text(545,303,'Écartées du CSV' if fr else 'Excluded from CSV',18,500,'muted','middle')
+    b+=line(219,286,219,315,True)
+    b+=rect(42,321,354,174,'white','jade')+text(219,350,'1. Import Odoo' if fr else '1. Odoo import',23,700,'ink','middle')
+    b+=line(58,362,380,362,color='border')
     old=e['before'].replace('.',',')+' €' if fr else '€'+e['before']
     new=e['after'].replace('.',',')+' €' if fr else '€'+e['after']
-    b+=text(52,370,old,27,600)+line(184,361,240,361,True)+text(264,370,new,27,700,'jade')
-    b+=text(52,396,'Même identifiant de tarif' if fr else 'Same price record ID',17,450,'muted')
-    b+=rect(30,430,300,88,'pale')+text(52,466,str(r['created']),34,700,'jade')+text(52,494,'Tarifs créés' if fr else 'New price records',19,550)
-    b+=rect(350,430,300,88,'pale')+text(372,466,str(r['duplicates_on_replay']),34,700,'jade')+text(372,494,'Doublon au rejeu' if fr else 'Duplicates on replay',19,550)
-    b+=text(32,552,'Données fictives · aucune écriture en production' if fr else 'Synthetic data · no production writes',17,550,'muted')
-    b+=text(32,577,'Synthèse du rapport de test, pas une capture.' if fr else 'Summary of the test report, not a screenshot.',17,450,'muted')
+    b+=text(58,385,'1 tarif mis à jour' if fr else '1 price updated',19,650)
+    b+=text(58,414,old,23,600)+line(155,407,209,407,True)+text(225,414,new,23,700,'jade')
+    b+=text(58,437,e['reference']+' · '+('même identifiant' if fr else 'same record ID'),16,500,'muted')
+    b+=line(58,450,380,450,color='border')
+    b+=text(58,477,f"{r['created']} "+('nouveaux tarifs' if fr else 'new price records'),22,650,'jade')
+    b+=line(219,495,219,522,True)
+    b+=rect(42,528,354,62,'white','jade')+text(219,553,'2. Rejeu du même CSV' if fr else '2. Replay the same CSV',20,700,'ink','middle')
+    b+=text(219,577,f"{r['after_replay']} "+('tarifs • 0 doublon' if fr else 'prices • 0 duplicates'),19,650,'jade','middle')
+    b+=icon(529,359,'warn','gold')
+    b+=text(545,416,'Rapport d’écarts' if fr else 'Exception report',19,650,'ink','middle')
+    b+=text(545,443,'À corriger' if fr else 'Review needed',18,500,'muted','middle')
+    b+=line(459,469,632,469,color='gold')
+    b+=text(545,499,'Aucune ligne' if fr else '0 imported',23,700,'ink','middle')
+    b+=text(545,526,'importée dans Odoo' if fr else 'into Odoo',18,500,'muted','middle')
+    b+=text(32,639,'Données fictives · aucune écriture en production' if fr else 'Synthetic data · no production writes',17,550,'muted')
+    b+=text(32,663,'Synthèse du rapport de test, pas une capture.' if fr else 'Summary of the test report, not a screenshot.',17,450,'muted')
     desc=f"{r['input_rows']} lignes fictives : {r['accepted_rows']} acceptées, {r['held_rows']} écartées. Un tarif est mis à jour avec le même identifiant et quatre sont créés. Le rejeu ne crée aucun doublon." if fr else f"{r['input_rows']} synthetic rows: {r['accepted_rows']} accepted, {r['held_rows']} held. One price is updated with the same record ID and four are created. Replay creates no duplicates."
-    save('odoo-result',L,title,desc,b,600)
+    save('odoo-result',L,title,desc,b,685)
 
 for L in ('fr','en'):
     for maker in (reader,xml,culture,solution,coursite,odoo_result):
